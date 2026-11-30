@@ -19,6 +19,8 @@ namespace DShotgun
 
         [SerializeField] private float _maxheight = 4f;
         [SerializeField] private AnimationCurve _heightCurve;
+        public static event Action<Vector2> OnTryHit;
+        
 
         public void Init(Vector2 from, Vector2 to) {
             _from = from;
@@ -28,7 +30,6 @@ namespace DShotgun
             _scaleCurve = data.BackToFrontCurve;
             transform.position = _from;
             _isInit = true;
-            Destroy(gameObject, _duration);
         }
 
         private void Update() {
@@ -39,10 +40,19 @@ namespace DShotgun
             float scale = Mathf.Lerp(_scaleRange.x, _scaleRange.y, scaleP);
             transform.localScale = new Vector3(scale, scale, scale);
             _current += Time.deltaTime;
+            if (_current > _duration) {
+                TryHit();
+                Destroy(gameObject, 0.1f);
+            }
         }
 
         public void WasShot() {
             Destroy(gameObject);
+        }
+        
+        private void TryHit()
+        {
+            OnTryHit?.Invoke(transform.position);
         }
     }
 }

@@ -20,6 +20,8 @@ namespace DShotgun
         
         [SerializeField, MinMaxSlider(0.02f, 10f)]
         private Vector2 _scaleRange;
+
+        public static event Action<Vector2> OnTryHit;
         
         private float _current = 0f;
         
@@ -31,7 +33,6 @@ namespace DShotgun
             _persp = persp;
             _maxPercent = Random.Range(_maxPercentRange.x, _maxPercentRange.y);
             _isInit = true;
-            Destroy(gameObject, _duration);
         }
 
         private void Update() {
@@ -51,6 +52,12 @@ namespace DShotgun
             transform.localScale = new Vector3(scale, scale, scale);
             
             _current += Time.deltaTime;
+            
+            
+            if (_current > _duration) {
+                TryHit();
+                Destroy(gameObject, 0.1f);
+            }
         }
 
         private Vector2 GetTo(float p) {
@@ -59,6 +66,11 @@ namespace DShotgun
 
         private Vector2 GetFrom(float p) { 
             return Vector2.Lerp(_persp.P2, _persp.P3, p);
+        }
+
+        private void TryHit()
+        {
+            OnTryHit?.Invoke(transform.position);
         }
     }
 }

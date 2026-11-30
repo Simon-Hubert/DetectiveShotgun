@@ -32,18 +32,16 @@ namespace DShotgun.Dialogs
                 if (_displayState == TextDisplayState.Closed)
                     ShowCanvas = true;
                 
-                for (_index = 0; _index < _listOfTextID.Count; _index++) {
-                    a_dialogData = _listOfTextID[_index].dialogData;
-                    if (_speakersName) _speakersName.text = "Détective Shotgun";
-                    DisplaySpeaker(a_dialogData);
-                
-                    _displayState = TextDisplayState.Writing;
-                    await _dumbReader.ComputeTextAsync(a_dialogData.Text, GetProfile(a_dialogData), a_cancel);
+                a_dialogData = _listOfTextID[0].dialogData;
+                if (_speakersName) _speakersName.text = "Détective Shotgun";
+                DisplaySpeaker(a_dialogData);
+            
+                _displayState = TextDisplayState.Writing;
+                await _dumbReader.ComputeTextAsync(a_dialogData.Text, GetProfile(a_dialogData), a_cancel);
 
-                    if (!_dumbReader.HasAutoPassed) {
-                        _displayState = TextDisplayState.Idle;
-                        await Awaitable.WaitForSecondsAsync(_defaultTimeToHide, a_cancel);
-                    }
+                if (!_dumbReader.HasAutoPassed) {
+                    _displayState = TextDisplayState.Idle;
+                    await Awaitable.WaitForSecondsAsync(_defaultTimeToHide, a_cancel);
                 }
 
                 GroupID = 0;
@@ -96,6 +94,11 @@ namespace DShotgun.Dialogs
             }
             
             _textBox.sprite = profile.TextBoxSprite;
+        }
+
+        public override void AddNewComment(CharacterDialogData a_dialogData, int a_id)
+        {
+            _listOfTextID.Add(new CommentData(a_dialogData, a_id));
         }
     }
 }

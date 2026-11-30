@@ -59,7 +59,7 @@ namespace DShotgun.Dialogs
             }
         }
 
-        public void AddNewComment(CharacterDialogData a_dialogData, int a_id) {
+        public virtual void AddNewComment(CharacterDialogData a_dialogData, int a_id) {
             foreach (CommentData var in _listOfTextID) {
                 if (a_id == var.id) return;
             }
