@@ -58,8 +58,14 @@ namespace DShotgun
             IsLoading = true;
             try
             {
+                GameManager.SwitchState(GameState.Transition);
+                await OverlaySingleton.instance.FadeToBlackTransitionAsync(2);
+
                 await SceneManager.LoadSceneAsync(buildIndexTableau, LoadSceneMode.Single);
                 await SceneManager.LoadSceneAsync(buildIndexState, LoadSceneMode.Additive);
+                
+                await OverlaySingleton.instance.FadeInTransitionAsync(2);
+                GameManager.SwitchState(GameState.Playing);
             }
             finally
             {
