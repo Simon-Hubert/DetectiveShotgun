@@ -8,6 +8,7 @@ Shader "CustomRenderTexture/CRTEffect"
         _Vignette ("Vignette", Range(0, 1)) = 0.2
         
         _RefreshSpeed ("Refresh Speed", Float) = 0.5
+        _RefreshCycle ("Refresh Speed", Range(1, 5)) = 2
         _RefreshStrength ("Refresh Strength", Range(0, 0.1)) = 0.02
         _RefreshWidth ("Refresh Width", Range(0.001, 0.2)) = 0.04
     }
@@ -41,6 +42,7 @@ Shader "CustomRenderTexture/CRTEffect"
                 float _Zoom;
                 float _Vignette;
                 float _RefreshSpeed;
+                float _RefreshCycle;
                 float _RefreshStrength;
                 float _RefreshWidth;
             CBUFFER_END
@@ -84,7 +86,7 @@ Shader "CustomRenderTexture/CRTEffect"
                 float refreshPos = frac(_Time.y * _RefreshSpeed);
 
                 // Distance entre le balayage et le pixel actuel
-                float distanceToRefresh = abs(input.uv.y - refreshPos);
+                float distanceToRefresh = abs((input.uv.y / _RefreshCycle) - refreshPos);
 
                 // Intensité de la déformation autour du balayage
                 float refreshEffect = 1.0 - smoothstep(

@@ -6,23 +6,13 @@ using UnityEngine.UI;
 
 namespace DShotgun
 {
-    [Serializable]
-    public struct TVChannel
-    {
-        [SerializeField] private string _label;
-        public string Label { get => _label; }
-
-        [SerializeField] private GameObject[] _associatedGameobjects;
-        public GameObject[] AssociatedGameObjects { get => _associatedGameobjects; }
-    }
-    
     public class CRTChannelSwitching : MonoBehaviour
     {
         [Header("Parameters")]
         [SerializeField] private float _waitBetweenChannels = 1.0f;
         
         [Header("Channels")]
-        [SerializeField] private TVChannel[] _channelsList = Array.Empty<TVChannel>();
+        [SerializeField] private SubMenuData[] _channelsList = Array.Empty<SubMenuData>();
         [SerializeField, ReadOnly] private int _index = 0; 
         [Space(10)]
         [SerializeField] private GameObject _staticVideo;
