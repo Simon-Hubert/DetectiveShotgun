@@ -96,7 +96,7 @@ namespace DShotgun.Dialogs
 
             string text = RichTextCompiler.Correct(_text.Text, RichTextTagRegistry.Default);
             if (_moveNextAutomatically) {
-                text += "<pass>"; //TODO mettre la bonne Balise
+                text += RichTextCompiler.Correct("<pass>", RichTextTagRegistry.Default);
             }
 
             SOCharacterDialogProfile profile = _characterDialogProfile;

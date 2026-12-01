@@ -19,9 +19,12 @@ namespace DShotgun.RichText
         private readonly bool _runtimeSupported;
         private readonly bool _endsDialogue;
         private readonly string[] _choices;
+        private readonly string _runtimeOpen; //pour les anims
+        private readonly string _runtimeClose;
 
         public DialogueTag(string name, TagClosing closing, DialogueValueKind valueKind, string previewOpen = null, string previewClose = null,
-            bool runtimeSupported = true, bool endsDialogue = false, string[] choices = null) {
+            bool runtimeSupported = true, bool endsDialogue = false, string[] choices = null,
+            string runtimeOpen = null, string runtimeClose = null) {
             _name = name;
             _closing = closing;
             _valueKind = valueKind;
@@ -30,6 +33,8 @@ namespace DShotgun.RichText
             _runtimeSupported = runtimeSupported;
             _endsDialogue = endsDialogue;
             _choices = choices;
+            _runtimeOpen = runtimeOpen;
+            _runtimeClose = runtimeClose;
         }
 
         /// <summary>
@@ -59,6 +64,7 @@ namespace DShotgun.RichText
         public override string Open(RichTextTarget target, string value) {
             if (target == RichTextTarget.Tagged) {
                 if (!_runtimeSupported) return string.Empty;
+                if (_runtimeOpen != null) return string.Format(_runtimeOpen, Normalize(value));
                 return FormatOpen(Normalize(value));
             }
             if (target == RichTextTarget.Preview && _previewOpen != null) return string.Format(_previewOpen, value);
@@ -67,7 +73,10 @@ namespace DShotgun.RichText
 
         public override string Close(RichTextTarget target) {
             if (_closing == TagClosing.None) return string.Empty;
-            if (target == RichTextTarget.Tagged && _runtimeSupported) return FormatClose();
+            if (target == RichTextTarget.Tagged && _runtimeSupported) {
+                if (_runtimeClose != null) return _runtimeClose;
+                return FormatClose();
+            }
             if (target == RichTextTarget.Preview && _previewClose != null) return _previewClose;
             return string.Empty;
         }

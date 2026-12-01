@@ -1,3 +1,4 @@
+using DShotgun.RichText;
 using HierarchySequences;
 using UnityEngine;
 
@@ -10,7 +11,8 @@ namespace DShotgun
         {
             TransitionSingleton.Show();
             TransitionSingleton.HidePanel();
-            await TransitionSingleton.ShowTextAsync(RichTextFormatter.GenerateTaggedText(_data));
+            string text = RichTextCompiler.Correct(RichTextFormatter.GenerateTaggedText(_data), RichTextTagRegistry.Default);
+            await TransitionSingleton.ShowTextAsync(text);
             await Awaitable.WaitForSecondsAsync(1f); //TODO replace with player input
             TransitionSingleton.Hide();
         }
