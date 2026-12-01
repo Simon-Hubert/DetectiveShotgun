@@ -117,7 +117,8 @@ MonoBehaviour:
     _spriteId: 18
   _speakingCharacterID: 2
   _text:
-    _text: "J\u2019en doute pas Shotgun, je la sens d\u2019ici ta m\xE9ditation..."
+    _text: "J\u2019en doute pas Shotgun, je la <fear><color=#4B4D22FF>sens</color></fear>
+      d\u2019ici ta m\xE9ditation..."
     _styles: []
   _moveNextAutomatically: 0
   _useCustomName: 1
@@ -334,7 +335,8 @@ MonoBehaviour:
     _spriteId: 18
   _speakingCharacterID: 2
   _text:
-    _text: Tu sais que tu pourrais juste me parler pour attirer mon attention ?
+    _text: <i><b>Pfff...</b></i> <whisper>T'aurais pas pu juste me parler pour attirer
+      mon attention ?</whisper>
     _styles: []
   _moveNextAutomatically: 0
   _useCustomName: 0
@@ -595,9 +597,8 @@ MonoBehaviour:
     _spriteId: 18
   _speakingCharacterID: 0
   _text:
-    _text: "Comment \xE7a ? Bien s\xFBr que non attends, on parle bien d\u2019un
-      meurtre au couteau. C\u2019est quelque chose de compl\xE8tement <b>INCONCEVABLE</b>
-      et tu penses que trouver le coupable sera aussi simple ?"
+    _text: "Comment \xE7a ? Bien s\xFBr que non Sally, garde en t\xEAte qu'on parle
+      d\u2019un <br><big><fear>Meurtre Au Couteau !</fear></big>"
     _styles: []
   _moveNextAutomatically: 0
   _useCustomName: 0
@@ -703,7 +704,7 @@ MonoBehaviour:
     _spriteId: 18
   _speakingCharacterID: 1
   _text:
-    _text: "Sally lui remet la [Bo\xEEte d\u2019allumettes]"
+    _text: "Sally vous donne une <gold>Bo\xEEte d\u2019allumettes</gold>"
     _styles: []
   _moveNextAutomatically: 0
   _useCustomName: 1
@@ -2042,8 +2043,9 @@ MonoBehaviour:
   _speakingCharacterID: 0
   _text:
     _text: "On parle de quelle copine ? <wait=0,25>La m\xEAme que lors de la derni\xE8re
-      affaire que tu as couverte ? C\u2019\xE9tait quoi son nom d\xE9j\xE0...? <wait=0,25>Lola
-      ?<wait=0,25> Brigitte ? <wait=0,25>Ah non je confonds avec A\xEFsha je crois."
+      affaire que tu as couverte ? C\u2019\xE9tait quoi son nom d\xE9j\xE0...?<br>
+      <wait=0,25>Lola ?<wait=0,25> <size=120%>Brigitte ?</size> <wait=0,25>Ah non
+      je confonds avec <size=150%>A\xEFsha</size> je crois."
     _styles: []
   _moveNextAutomatically: 0
   _useCustomName: 0
@@ -2441,8 +2443,8 @@ MonoBehaviour:
     _spriteId: 18
   _speakingCharacterID: 0
   _text:
-    _text: "Ca me para\xEEt tir\xE9 par les cartouches tout \xE7a. <wait=0,5>J\u2019irais
-      voir sa boutique demain et me faire mon propre opinion."
+    _text: "Ca me para\xEEt tir\xE9 par les <big>cartouches</big> tout \xE7a. <wait=0,5>J\u2019irai
+      voir sa boutique demain et me faire mon propre <gold>opinion</gold>."
     _styles: []
   _moveNextAutomatically: 0
   _useCustomName: 0
@@ -2558,6 +2560,69 @@ MonoBehaviour:
   m_EditorClassIdentifier: DShotgun::DShotgun.RaiseFlagSequence
   _flag:
     _flagName: Can1_Aimed
+--- !u!1 &3167120960852167591
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8740610202472762515}
+  - component: {fileID: 7759789015069418652}
+  m_Layer: 0
+  m_Name: "D\xE9tective Shotgun Speaking (1)"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8740610202472762515
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3167120960852167591}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5302891540809660488}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7759789015069418652
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3167120960852167591}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bda3114c086f2c47bc6c89832dc4511, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun.Dialogs::DShotgun.Dialogs.DialogFrame
+  _leftRef:
+    _characterId: 3
+    _spriteId: 7
+  _middleRef:
+    _characterId: 0
+    _spriteId: 0
+  _rightRef:
+    _characterId: 7
+    _spriteId: 18
+  _speakingCharacterID: 0
+  _text:
+    _text: "C\u2019est quelque chose de compl\xE8tement <b><burst><b><speed=6>INCONCEVABLE</speed></b></burst></b>
+      et toi tu penses que trouver le coupable sera aussi simple ?"
+    _styles: []
+  _moveNextAutomatically: 0
+  _useCustomName: 0
+  _name: 
+  _useCustomDialogProfile: 0
+  _characterDialogProfile: {fileID: 0}
 --- !u!1 &3180168312788193630
 GameObject:
   m_ObjectHideFlags: 0
@@ -3119,8 +3184,8 @@ MonoBehaviour:
     _spriteId: 18
   _speakingCharacterID: 2
   _text:
-    _text: "Allez, passes une bonne soir\xE9e et on se croise demain soir <b>sans
-      faute !</b>"
+    _text: "Allez, passe une bonne soir\xE9e et on se croise demain soir <burst>sans
+      faute !</burst>"
     _styles: []
   _moveNextAutomatically: 0
   _useCustomName: 1
@@ -3694,6 +3759,69 @@ MonoBehaviour:
   _onCountReached:
     m_PersistentCalls:
       m_Calls: []
+--- !u!1 &5262724905349697527
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7794252395051271249}
+  - component: {fileID: 9106803524166070850}
+  m_Layer: 0
+  m_Name: Sniper Sally Speaking (2)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7794252395051271249
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5262724905349697527}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5302891540809660488}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &9106803524166070850
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5262724905349697527}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bda3114c086f2c47bc6c89832dc4511, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun.Dialogs::DShotgun.Dialogs.DialogFrame
+  _leftRef:
+    _characterId: 3
+    _spriteId: 7
+  _middleRef:
+    _characterId: 0
+    _spriteId: 0
+  _rightRef:
+    _characterId: 7
+    _spriteId: 18
+  _speakingCharacterID: 2
+  _text:
+    _text: "Malheureusement, <wait=0.5><i><whisper><speed=15>mon gagne-pain d\xE9pend
+      du tien.</speed></whisper></i>"
+    _styles: []
+  _moveNextAutomatically: 0
+  _useCustomName: 0
+  _name: 
+  _useCustomDialogProfile: 0
+  _characterDialogProfile: {fileID: 0}
 --- !u!1 &5295517611995837888
 GameObject:
   m_ObjectHideFlags: 0
@@ -3998,7 +4126,7 @@ MonoBehaviour:
   _text:
     _text: "J\u2019ai vraiment besoin de t\u2019expliquer ?<wait=0,25> C\u2019est
       la seule personne qui en poss\xE8de et conna\xEEt les couteaux aussi bien.
-      <wait=0,25>Tu penses que la victime soit un armurier est si annodin que \xE7a
+      <wait=0,25>Tu penses que la victime soit un armurier est si anodin que \xE7a
       ? Je pense qu\u2019il cherche \xE0 faire passer un message et \xE0 se jouer
       de toi."
     _styles: []
@@ -4514,6 +4642,69 @@ MonoBehaviour:
   _tableau: 2
   _state: 4
   _useData: 1
+--- !u!1 &5823713668239283385
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4908433054733867377}
+  - component: {fileID: 2907521172742559284}
+  m_Layer: 0
+  m_Name: Sniper Sally Speaking (3)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4908433054733867377
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5823713668239283385}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5302891540809660488}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2907521172742559284
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5823713668239283385}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bda3114c086f2c47bc6c89832dc4511, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun.Dialogs::DShotgun.Dialogs.DialogFrame
+  _leftRef:
+    _characterId: 3
+    _spriteId: 7
+  _middleRef:
+    _characterId: 0
+    _spriteId: 0
+  _rightRef:
+    _characterId: 7
+    _spriteId: 18
+  _speakingCharacterID: 2
+  _text:
+    _text: "R\xE9fl\xE9chis, il intervient sur le m\xEAme plateau que toi et Pr\xE9sentateur
+      Patrice, mais \xE0 un autre cr\xE9neau."
+    _styles: []
+  _moveNextAutomatically: 0
+  _useCustomName: 0
+  _name: 
+  _useCustomDialogProfile: 0
+  _characterDialogProfile: {fileID: 0}
 --- !u!1 &5971860661929109105
 GameObject:
   m_ObjectHideFlags: 0
@@ -5168,10 +5359,10 @@ MonoBehaviour:
     _spriteId: 18
   _speakingCharacterID: 2
   _text:
-    _text: "D\u2019accord, retrouves moi demain soir au bar apr\xE8s ton service.
+    _text: "D\u2019accord, retrouve-moi demain soir au bar apr\xE8s ton service.
       <wait=0,25>Que je m\u2019assure que tu n\u2019aies pas encore une fois tout
-      compris de travers et que tu coin\xE7es la bonne personne. <wait=0,5>Souviens
-      toi, <wait=0,25>mon travail d\xE9pend de ton travail !"
+      compris de travers et que tu coinces la bonne personne. <wait=0,5>Souviens-toi,
+      <wait=0,25>mon travail d\xE9pend de <big>ton</big> travail !"
     _styles: []
   _moveNextAutomatically: 0
   _useCustomName: 0
@@ -5233,10 +5424,10 @@ MonoBehaviour:
     _spriteId: 18
   _speakingCharacterID: 2
   _text:
-    _text: "Eh ! Ok c\u2019est bon, t\u2019as gagn\xE9. Bref. Plus s\xE9rieusement,
-      on est d\u2019accord que le coupable est tout trouv\xE9 cette fois-ci non ?
-      Alors tu fais ce que t\u2019as \xE0 faire et comme d\u2019habitude, je suis
-      tout \xE7a de tr\xE8s pr\xE8s."
+    _text: "<big><i>Eh !</i></big> Ok c\u2019est bon, t\u2019as gagn\xE9. Bref. Plus
+      s\xE9rieusement, on est d\u2019accord que le coupable est tout trouv\xE9 cette
+      fois-ci non ? Alors fais ce que t\u2019as \xE0 faire et comme d\u2019habitude,
+      je suis tout \xE7a de tr\xE8s pr\xE8s."
     _styles: []
   _moveNextAutomatically: 0
   _useCustomName: 0
@@ -5532,9 +5723,8 @@ MonoBehaviour:
   _speakingCharacterID: 2
   _text:
     _text: "Shotgun. <wait=0,5>Il n\u2019y a qu\u2019\xE0 peu pr\xE8s une seule personne
-      s\u2019y connaissant autant sur le sujet des armes blanches et qui serait suspectible
-      d\u2019en avoir. R\xE9fl\xE9chis, il intervient sur le m\xEAme plateau que
-      toi et Pr\xE9sentateur Patrice, mais \xE0 un autre cr\xE9neau."
+      s\u2019y connaissant autant sur le sujet des armes <color=#FFFFFFFF>blanches</color>
+      et qui serait susceptible d\u2019en avoir."
     _styles: []
   _moveNextAutomatically: 0
   _useCustomName: 0
@@ -6231,9 +6421,9 @@ MonoBehaviour:
     _spriteId: 18
   _speakingCharacterID: 2
   _text:
-    _text: "Shotgun, tu pourrais faire un effort, tu n\u2019y es pas all\xE9 de main
-      morte sur la sc\xE8ne de crime, qu\u2019est-ce qu\u2019il me reste \xE0 photographier
-      pour le journal et la t\xE9l\xE9vision ?"
+    _text: "Shotgun...<wait=0.7> tu pourrais faire un effort, tu n\u2019y es pas
+      all\xE9 de main morte sur la sc\xE8ne de crime, il ne me reste rien \xE0 photographier
+      pour le journal."
     _styles: []
   _moveNextAutomatically: 0
   _useCustomName: 0
@@ -6388,8 +6578,7 @@ MonoBehaviour:
   _text:
     _text: "Tr\xE8s dr\xF4le. <wait=0,25>Ne crois-tu pas que je pr\xE9f\xE8rerais
       \xEAtre dans les bras de Morph\xE9e et de ma copine plut\xF4t que de croupir
-      sous la dalle pour quelques clich\xE9s ? Comme tu le sais, mon gagne-pain d\xE9pend
-      du tiens."
+      sous la dalle pour quelques clich\xE9s ?"
     _styles: []
   _moveNextAutomatically: 0
   _useCustomName: 0
@@ -6451,13 +6640,13 @@ MonoBehaviour:
     _spriteId: 18
   _speakingCharacterID: 0
   _text:
-    _text: "Damas ?<wait=0,25> Valentin Damas ?<wait=0,25> Le coutellier sp\xE9cialis\xE9
-      dans les armes blanches antiques ? Et pourquoi dont ?<wait=0,25> Je l\u2019ai
-      d\xE9j\xE0 crois\xE9 quelques fois en coulisses et il m\u2019a l\u2019air d\u2019\xEAtre
-      un brave type. Bon je te l\u2019accorde, il est super passionn\xE9 par son
-      sujet et \xE0 l\u2019air tout de m\xEAme de remettre en question souvent les
-      fondements de notre soci\xE9t\xE9 mais au del\xE0 de \xE7a. <wait=0,25>Un brave
-      type."
+    _text: "Damas ?<wait=0,25> <big>Valentin Damas ?</big><wait=0,25> Le coutelier
+      sp\xE9cialis\xE9 dans les armes blanches antiques ? Et pourquoi dont ?<wait=0,25>
+      Je l\u2019ai d\xE9j\xE0 crois\xE9 quelques fois en coulisses et il m\u2019a
+      l\u2019air d\u2019\xEAtre un brave type. Bon je te l\u2019accorde, il est super
+      passionn\xE9 par son sujet et \xE0 l\u2019air tout de m\xEAme de remettre en
+      question souvent les fondements de notre soci\xE9t\xE9 mais au del\xE0 de \xE7a.
+      <wait=0,25>Un brave type."
     _styles: []
   _moveNextAutomatically: 0
   _useCustomName: 0
@@ -6982,8 +7171,9 @@ MonoBehaviour:
     _spriteId: 18
   _speakingCharacterID: 0
   _text:
-    _text: "Sally ! <wait=0,5>Toujours un plaisir de te voir... tu devrais pas \xEAtre
-      au lit \xE0 cette heure-ci ? Les cernes ne te vont jamais tr\xE8s bien."
+    _text: "<b>Sally !</b> <wait=0,5>Toujours un plaisir de te voir... tu devrais
+      pas \xEAtre au lit \xE0 cette heure-ci ? Les cernes ne te vont jamais tr\xE8s
+      bien."
     _styles: []
   _moveNextAutomatically: 0
   _useCustomName: 0
@@ -10220,6 +10410,9 @@ PrefabInstance:
       addedObject: {fileID: 7197421179639227870}
     - targetCorrespondingSourceObject: {fileID: 2744869909411467770, guid: a6878fd5f8efe582195ff9cb82cf0959, type: 3}
       insertIndex: -1
+      addedObject: {fileID: 7794252395051271249}
+    - targetCorrespondingSourceObject: {fileID: 2744869909411467770, guid: a6878fd5f8efe582195ff9cb82cf0959, type: 3}
+      insertIndex: -1
       addedObject: {fileID: 8209732154660330869}
     - targetCorrespondingSourceObject: {fileID: 2744869909411467770, guid: a6878fd5f8efe582195ff9cb82cf0959, type: 3}
       insertIndex: -1
@@ -10229,7 +10422,13 @@ PrefabInstance:
       addedObject: {fileID: 6178787230460566030}
     - targetCorrespondingSourceObject: {fileID: 2744869909411467770, guid: a6878fd5f8efe582195ff9cb82cf0959, type: 3}
       insertIndex: -1
+      addedObject: {fileID: 8740610202472762515}
+    - targetCorrespondingSourceObject: {fileID: 2744869909411467770, guid: a6878fd5f8efe582195ff9cb82cf0959, type: 3}
+      insertIndex: -1
       addedObject: {fileID: 977925848838492554}
+    - targetCorrespondingSourceObject: {fileID: 2744869909411467770, guid: a6878fd5f8efe582195ff9cb82cf0959, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4908433054733867377}
     - targetCorrespondingSourceObject: {fileID: 2744869909411467770, guid: a6878fd5f8efe582195ff9cb82cf0959, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1109030786125550177}
