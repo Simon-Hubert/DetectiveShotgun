@@ -1,0 +1,82 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &2653349123032960436
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4944924139658283245}
+  - component: {fileID: 8197452309789852688}
+  - component: {fileID: 2822890894092163367}
+  - component: {fileID: 4484635443893955007}
+  m_Layer: 0
+  m_Name: Factories
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4944924139658283245
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2653349123032960436}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8197452309789852688
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2653349123032960436}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4ce9b6293e51d3fc5bc0e4390e6920b3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun::DShotgun.ProjectileFactory
+  _spawnInterval: 2.5
+  _projOriginal: {fileID: 0}
+  _persp: {fileID: 2822890894092163367}
+--- !u!114 &2822890894092163367
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2653349123032960436}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8db56fc290124ab59ab24a59fe86bd4d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun::DShotgun.Perspective
+  P0: {x: -1.57, y: 0}
+  P1: {x: -12, y: -6.1}
+  P2: {x: 1.57, y: 0}
+  P3: {x: 12, y: -6.1}
+--- !u!114 &4484635443893955007
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2653349123032960436}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3aa844a9558358a4b6d8d218dbaf2d6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun::DShotgun.PasserbyFactory
+  _persp: {fileID: 2822890894092163367}
+  _spawnInterval: 4
+  _passerbyPrefab: {fileID: 0}
