@@ -4,6 +4,7 @@ using System;
 using System.Text;
 using System.Threading;
 using DShotgun.Sound;
+using TMPEffects.Components;
 
 namespace DShotgun.Dialogs
 {
@@ -18,13 +19,16 @@ namespace DShotgun.Dialogs
             new PassTag()
         };
         #endregion
-            
+
         private TextMeshProUGUI _textBox;
+        private TMPAnimator _animator; //anim les lettres au runtime
         private CancellationTokenSource _internInstructionTokenSource = new CancellationTokenSource();
 
         private TextInstruction _instruction = new TextInstruction();
         public bool HasAutoPassed { get => _instruction.pass; }
-            
+
+        private bool UseAnimator { get => _animator != null && _animator.isActiveAndEnabled; }
+
         public async Awaitable ComputeTextAsync(string a_text, SOCharacterDialogProfile a_profile, CancellationToken a_cancel) {
             CharacterDialogProfile profileStruct = a_profile.ToStruct;
             _instruction.Reset();
@@ -32,27 +36,39 @@ namespace DShotgun.Dialogs
             try {
                 #region Init profile & TMP
                 float delay = Time.deltaTime;
-                _textBox.text = "";
-                StringBuilder a = new StringBuilder(_textBox.text);
-                
+
                 _textBox.color = profileStruct.DefaultProfile.DefaultTextColor(_textBox.color);
                 _textBox.font = profileStruct.DefaultProfile.DefaultFont;
                 _textBox.fontStyle = profileStruct.DefaultProfile.DefaultFontStyle(_textBox.fontStyle);
-                
+
                 TextSpacing spacing = new TextSpacing();
                 spacing = profileStruct.DefaultProfile.DefaultSpacing(spacing);
                 _textBox.characterSpacing = spacing.character;
                 _textBox.wordSpacing = spacing.word;
                 _textBox.lineSpacing = spacing.line;
                 _textBox.lineSpacing = spacing.paragraph;
-                #endregion
                 
+                _textBox.text = RemoveCustomTags(a_text);
+                _textBox.ForceMeshUpdate();
+                if (UseAnimator) {
+                    _textBox.maxVisibleCharacters = int.MaxValue;
+                    _animator.HideAll(true);
+                }
+                else {
+                    _textBox.maxVisibleCharacters = 0;
+                }
+                int shown = 0;
+                #endregion
+
                 // Text Reading Loop
                 for (int i = 0; i < a_text.Length; i++) {
                     _instruction.ResetLoop();
-                    
-                    if (a_text[i] == '<') a.Append(TagsTreatment(a_text, ref profileStruct, ref i));
-                    else if (string.IsNullOrWhiteSpace(a_text[i].ToString())) a.Append(a_text[i]);
+
+                    if (a_text[i] == '<') {
+                        string tag = TagsTreatment(a_text, ref profileStruct, ref i);
+                        if (tag == "<" || IsLineBreak(tag)) ShowNextCharacter(ref shown);
+                    }
+                    else if (string.IsNullOrWhiteSpace(a_text[i].ToString())) ShowNextCharacter(ref shown);
                     else {
                         while (profileStruct.typingDelay > delay) {
                             await Awaitable.NextFrameAsync(a_cancel);
@@ -61,15 +77,19 @@ namespace DShotgun.Dialogs
 
                         delay -= profileStruct.typingDelay;
 
-                        a.Append(a_text[i]);
-                        _textBox.text = a.ToString();
+                        ShowNextCharacter(ref shown);
 
                         if (!profileStruct.typingSound.GetLastValue.IsNull)
                             SoundManager.PlayOneShot(profileStruct.typingSound.GetLastValue);
                     }
 
-                    if (_instruction.wait > 0.0f) {
-                        await Awaitable.WaitForSecondsAsync(_instruction.wait, _instruction.internCancelTokenSource.Token);
+                    if (_instruction.wait > 0.0f && !_instruction.instantDisplay) {
+                        try {
+                            await Awaitable.WaitForSecondsAsync(_instruction.wait, _instruction.internCancelTokenSource.Token);
+                        }
+                        catch (OperationCanceledException) when (_instruction.instantDisplay) {
+                            // Clic du joueur : seule la pause est sautée, la suite du texte s'affiche
+                        }
                     }
                     if (_instruction.pass) break;
                     if (_instruction.instantDisplay && profileStruct.typingSpeed.GetLastValue != 0) {
@@ -85,14 +105,52 @@ namespace DShotgun.Dialogs
                 Debug.LogWarning($"'DumbReader' : TextTreatment Async was cancelled - {e}");
             }
             finally {
-                
+
             }
         }
-            
+
+        private void ShowNextCharacter(ref int r_shown) {
+            if (r_shown >= _textBox.textInfo.characterCount) return;
+
+            if (UseAnimator) {
+                _animator.Show(r_shown, 1, _instruction.instantDisplay);
+            }
+            else {
+                _textBox.maxVisibleCharacters = r_shown + 1;
+            }
+            r_shown++;
+        }
+
+        private bool IsLineBreak(string a_tag) => a_tag.Equals("<br>", StringComparison.OrdinalIgnoreCase);
+
+        private string RemoveCustomTags(string a_text) {
+            StringBuilder result = new StringBuilder();
+            for (int i = 0; i < a_text.Length; i++) {
+                if (a_text[i] == '<') {
+                    int end = a_text.IndexOf('>', i);
+                    if (end >= 0 && FindCustomTag(a_text.Substring(i, end - i + 1)) != null) {
+                        i = end;
+                        continue;
+                    }
+                }
+                result.Append(a_text[i]);
+            }
+            return result.ToString();
+        }
+
+        private CustomTag FindCustomTag(string a_tag) {
+            foreach (CustomTag check in _customTags) {
+                if (check != null && check.IsTag(a_tag)) {
+                    return check;
+                }
+            }
+            return null;
+        }
+
         private string TagsTreatment(string a_text, ref CharacterDialogProfile a_profile, ref int r_index){
             int startIndex = r_index;
             StringBuilder tagSB = new StringBuilder();
-                
+
             for (r_index = r_index; r_index < a_text.Length; r_index++) {
                 tagSB.Append(a_text[r_index]);
 
@@ -104,13 +162,7 @@ namespace DShotgun.Dialogs
             string tag = tagSB.ToString();
 
             if (tag[^1] == '>') {
-                CustomTag custom = null;
-                foreach (CustomTag check in _customTags) {
-                    if (check != null && check.IsTag(tag)) {
-                        custom = check;
-                        break;
-                    }
-                }
+                CustomTag custom = FindCustomTag(tag);
 
                 if (custom != null) {
                     switch (custom.GetType) {
@@ -120,8 +172,8 @@ namespace DShotgun.Dialogs
                         case CustomTagsType.InstructionTag :
                             custom.ChangeInstructionValue(tag, ref _instruction);
                             return "";
-                        
-                        
+
+
                         case CustomTagsType.None :
                         default :
                             r_index = startIndex;
@@ -143,6 +195,7 @@ namespace DShotgun.Dialogs
         }
         public TextDumbReader(TextMeshProUGUI a_textBox) {
             _textBox = a_textBox;
+            if (_textBox != null) _animator = _textBox.GetComponent<TMPAnimator>();
         }
 
         public void InstantDisplayAll() {
@@ -157,7 +210,7 @@ namespace DShotgun.Dialogs
         // Loop Reset values
         public bool pass;
         public float wait;
-        
+
         // Complete Reset values
         public bool instantDisplay;
         public CancellationTokenSource internCancelTokenSource;
@@ -168,7 +221,7 @@ namespace DShotgun.Dialogs
         }
         public void Reset() {
             ResetLoop();
-            
+
             instantDisplay = false;
             internCancelTokenSource = new CancellationTokenSource();
         }

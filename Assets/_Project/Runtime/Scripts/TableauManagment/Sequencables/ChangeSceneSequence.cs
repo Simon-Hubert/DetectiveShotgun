@@ -20,10 +20,18 @@ namespace DShotgun
         [SerializeField] private TransitionSceneData _data;
         [SerializeField, Scene] private int _tableau;
         [SerializeField, Scene] private int _state;
+        [SerializeField] private bool _useData = true;
         
         protected override async Awaitable OnPlay()
         {
-            TableauManager.LoadTableauWithTransition(_tableau, _state, _data);
+            if(_useData)
+            {
+                TableauManager.LoadTableauWithTransition(_tableau, _state, _data);
+            }
+            else
+            {
+                TableauManager.LoadTableau(_tableau, _state);
+            }
         }
     }
 }

@@ -43,6 +43,11 @@ namespace DShotgun
             instance._image.enabled = false;
         }
 
+        public static void HidePanel()
+        {
+            instance._image.enabled = false;
+        }
+
         public static void Clear()
         {
             instance._reader.Clear();

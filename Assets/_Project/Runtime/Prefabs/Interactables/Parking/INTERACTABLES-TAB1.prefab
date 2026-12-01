@@ -117,7 +117,8 @@ MonoBehaviour:
     _spriteId: 18
   _speakingCharacterID: 2
   _text:
-    _text: "J\u2019en doute pas Shotgun, je la sens d\u2019ici ta m\xE9ditation..."
+    _text: "J\u2019en doute pas Shotgun, je la <fear><color=#4B4D22FF>sens</color></fear>
+      d\u2019ici ta m\xE9ditation..."
     _styles: []
   _moveNextAutomatically: 0
   _useCustomName: 1
@@ -334,7 +335,8 @@ MonoBehaviour:
     _spriteId: 18
   _speakingCharacterID: 2
   _text:
-    _text: Tu sais que tu pourrais juste me parler pour attirer mon attention ?
+    _text: <i><b>Pfff...</b></i> <whisper>T'aurais pas pu juste me parler pour attirer
+      mon attention ?</whisper>
     _styles: []
   _moveNextAutomatically: 0
   _useCustomName: 0
@@ -595,9 +597,8 @@ MonoBehaviour:
     _spriteId: 18
   _speakingCharacterID: 0
   _text:
-    _text: "Comment \xE7a ? Bien s\xFBr que non attends, on parle bien d\u2019un
-      meurtre au couteau. C\u2019est quelque chose de compl\xE8tement <b>INCONCEVABLE</b>
-      et tu penses que trouver le coupable sera aussi simple ?"
+    _text: "Comment \xE7a ? Bien s\xFBr que non Sally, garde en t\xEAte qu'on parle
+      d\u2019un <br><big><fear>Meurtre Au Couteau !</fear></big>"
     _styles: []
   _moveNextAutomatically: 0
   _useCustomName: 0
@@ -703,7 +704,7 @@ MonoBehaviour:
     _spriteId: 18
   _speakingCharacterID: 1
   _text:
-    _text: "Sally lui remet la [Bo\xEEte d\u2019allumettes]"
+    _text: "Sally vous donne une <gold>Bo\xEEte d\u2019allumettes</gold>"
     _styles: []
   _moveNextAutomatically: 0
   _useCustomName: 1
@@ -2042,8 +2043,9 @@ MonoBehaviour:
   _speakingCharacterID: 0
   _text:
     _text: "On parle de quelle copine ? <wait=0,25>La m\xEAme que lors de la derni\xE8re
-      affaire que tu as couverte ? C\u2019\xE9tait quoi son nom d\xE9j\xE0...? <wait=0,25>Lola
-      ?<wait=0,25> Brigitte ? <wait=0,25>Ah non je confonds avec A\xEFsha je crois."
+      affaire que tu as couverte ? C\u2019\xE9tait quoi son nom d\xE9j\xE0...?<br>
+      <wait=0,25>Lola ?<wait=0,25> <size=120%>Brigitte ?</size> <wait=0,25>Ah non
+      je confonds avec <size=150%>A\xEFsha</size> je crois."
     _styles: []
   _moveNextAutomatically: 0
   _useCustomName: 0
@@ -2441,8 +2443,8 @@ MonoBehaviour:
     _spriteId: 18
   _speakingCharacterID: 0
   _text:
-    _text: "Ca me para\xEEt tir\xE9 par les cartouches tout \xE7a. <wait=0,5>J\u2019irais
-      voir sa boutique demain et me faire mon propre opinion."
+    _text: "Ca me para\xEEt tir\xE9 par les <big>cartouches</big> tout \xE7a. <wait=0,5>J\u2019irai
+      voir sa boutique demain et me faire mon propre <gold>opinion</gold>."
     _styles: []
   _moveNextAutomatically: 0
   _useCustomName: 0
@@ -2558,6 +2560,69 @@ MonoBehaviour:
   m_EditorClassIdentifier: DShotgun::DShotgun.RaiseFlagSequence
   _flag:
     _flagName: Can1_Aimed
+--- !u!1 &3167120960852167591
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8740610202472762515}
+  - component: {fileID: 7759789015069418652}
+  m_Layer: 0
+  m_Name: "D\xE9tective Shotgun Speaking (1)"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8740610202472762515
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3167120960852167591}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5302891540809660488}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7759789015069418652
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3167120960852167591}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bda3114c086f2c47bc6c89832dc4511, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun.Dialogs::DShotgun.Dialogs.DialogFrame
+  _leftRef:
+    _characterId: 3
+    _spriteId: 7
+  _middleRef:
+    _characterId: 0
+    _spriteId: 0
+  _rightRef:
+    _characterId: 7
+    _spriteId: 18
+  _speakingCharacterID: 0
+  _text:
+    _text: "C\u2019est quelque chose de compl\xE8tement <b><burst><b><speed=6>INCONCEVABLE</speed></b></burst></b>
+      et toi tu penses que trouver le coupable sera aussi simple ?"
+    _styles: []
+  _moveNextAutomatically: 0
+  _useCustomName: 0
+  _name: 
+  _useCustomDialogProfile: 0
+  _characterDialogProfile: {fileID: 0}
 --- !u!1 &3180168312788193630
 GameObject:
   m_ObjectHideFlags: 0
@@ -3119,8 +3184,8 @@ MonoBehaviour:
     _spriteId: 18
   _speakingCharacterID: 2
   _text:
-    _text: "Allez, passes une bonne soir\xE9e et on se croise demain soir <b>sans
-      faute !</b>"
+    _text: "Allez, passe une bonne soir\xE9e et on se croise demain soir <burst>sans
+      faute !</burst>"
     _styles: []
   _moveNextAutomatically: 0
   _useCustomName: 1
@@ -3694,6 +3759,69 @@ MonoBehaviour:
   _onCountReached:
     m_PersistentCalls:
       m_Calls: []
+--- !u!1 &5262724905349697527
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7794252395051271249}
+  - component: {fileID: 9106803524166070850}
+  m_Layer: 0
+  m_Name: Sniper Sally Speaking (2)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7794252395051271249
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5262724905349697527}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5302891540809660488}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &9106803524166070850
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5262724905349697527}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bda3114c086f2c47bc6c89832dc4511, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun.Dialogs::DShotgun.Dialogs.DialogFrame
+  _leftRef:
+    _characterId: 3
+    _spriteId: 7
+  _middleRef:
+    _characterId: 0
+    _spriteId: 0
+  _rightRef:
+    _characterId: 7
+    _spriteId: 18
+  _speakingCharacterID: 2
+  _text:
+    _text: "Malheureusement, <wait=0.5><i><whisper><speed=15>mon gagne-pain d\xE9pend
+      du tien.</speed></whisper></i>"
+    _styles: []
+  _moveNextAutomatically: 0
+  _useCustomName: 0
+  _name: 
+  _useCustomDialogProfile: 0
+  _characterDialogProfile: {fileID: 0}
 --- !u!1 &5295517611995837888
 GameObject:
   m_ObjectHideFlags: 0
@@ -3998,7 +4126,7 @@ MonoBehaviour:
   _text:
     _text: "J\u2019ai vraiment besoin de t\u2019expliquer ?<wait=0,25> C\u2019est
       la seule personne qui en poss\xE8de et conna\xEEt les couteaux aussi bien.
-      <wait=0,25>Tu penses que la victime soit un armurier est si annodin que \xE7a
+      <wait=0,25>Tu penses que la victime soit un armurier est si anodin que \xE7a
       ? Je pense qu\u2019il cherche \xE0 faire passer un message et \xE0 se jouer
       de toi."
     _styles: []
@@ -4511,8 +4639,72 @@ MonoBehaviour:
     Lieu: 
     Ville: 
     Background: {fileID: 0}
-  _tableau: 5
-  _state: 6
+  _tableau: 2
+  _state: 4
+  _useData: 1
+--- !u!1 &5823713668239283385
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4908433054733867377}
+  - component: {fileID: 2907521172742559284}
+  m_Layer: 0
+  m_Name: Sniper Sally Speaking (3)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4908433054733867377
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5823713668239283385}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5302891540809660488}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2907521172742559284
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5823713668239283385}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bda3114c086f2c47bc6c89832dc4511, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun.Dialogs::DShotgun.Dialogs.DialogFrame
+  _leftRef:
+    _characterId: 3
+    _spriteId: 7
+  _middleRef:
+    _characterId: 0
+    _spriteId: 0
+  _rightRef:
+    _characterId: 7
+    _spriteId: 18
+  _speakingCharacterID: 2
+  _text:
+    _text: "R\xE9fl\xE9chis, il intervient sur le m\xEAme plateau que toi et Pr\xE9sentateur
+      Patrice, mais \xE0 un autre cr\xE9neau."
+    _styles: []
+  _moveNextAutomatically: 0
+  _useCustomName: 0
+  _name: 
+  _useCustomDialogProfile: 0
+  _characterDialogProfile: {fileID: 0}
 --- !u!1 &5971860661929109105
 GameObject:
   m_ObjectHideFlags: 0
@@ -5167,10 +5359,10 @@ MonoBehaviour:
     _spriteId: 18
   _speakingCharacterID: 2
   _text:
-    _text: "D\u2019accord, retrouves moi demain soir au bar apr\xE8s ton service.
+    _text: "D\u2019accord, retrouve-moi demain soir au bar apr\xE8s ton service.
       <wait=0,25>Que je m\u2019assure que tu n\u2019aies pas encore une fois tout
-      compris de travers et que tu coin\xE7es la bonne personne. <wait=0,5>Souviens
-      toi, <wait=0,25>mon travail d\xE9pend de ton travail !"
+      compris de travers et que tu coinces la bonne personne. <wait=0,5>Souviens-toi,
+      <wait=0,25>mon travail d\xE9pend de <big>ton</big> travail !"
     _styles: []
   _moveNextAutomatically: 0
   _useCustomName: 0
@@ -5232,10 +5424,10 @@ MonoBehaviour:
     _spriteId: 18
   _speakingCharacterID: 2
   _text:
-    _text: "Eh ! Ok c\u2019est bon, t\u2019as gagn\xE9. Bref. Plus s\xE9rieusement,
-      on est d\u2019accord que le coupable est tout trouv\xE9 cette fois-ci non ?
-      Alors tu fais ce que t\u2019as \xE0 faire et comme d\u2019habitude, je suis
-      tout \xE7a de tr\xE8s pr\xE8s."
+    _text: "<big><i>Eh !</i></big> Ok c\u2019est bon, t\u2019as gagn\xE9. Bref. Plus
+      s\xE9rieusement, on est d\u2019accord que le coupable est tout trouv\xE9 cette
+      fois-ci non ? Alors fais ce que t\u2019as \xE0 faire et comme d\u2019habitude,
+      je suis tout \xE7a de tr\xE8s pr\xE8s."
     _styles: []
   _moveNextAutomatically: 0
   _useCustomName: 0
@@ -5531,9 +5723,8 @@ MonoBehaviour:
   _speakingCharacterID: 2
   _text:
     _text: "Shotgun. <wait=0,5>Il n\u2019y a qu\u2019\xE0 peu pr\xE8s une seule personne
-      s\u2019y connaissant autant sur le sujet des armes blanches et qui serait suspectible
-      d\u2019en avoir. R\xE9fl\xE9chis, il intervient sur le m\xEAme plateau que
-      toi et Pr\xE9sentateur Patrice, mais \xE0 un autre cr\xE9neau."
+      s\u2019y connaissant autant sur le sujet des armes <color=#FFFFFFFF>blanches</color>
+      et qui serait susceptible d\u2019en avoir."
     _styles: []
   _moveNextAutomatically: 0
   _useCustomName: 0
@@ -6230,9 +6421,9 @@ MonoBehaviour:
     _spriteId: 18
   _speakingCharacterID: 2
   _text:
-    _text: "Shotgun, tu pourrais faire un effort, tu n\u2019y es pas all\xE9 de main
-      morte sur la sc\xE8ne de crime, qu\u2019est-ce qu\u2019il me reste \xE0 photographier
-      pour le journal et la t\xE9l\xE9vision ?"
+    _text: "Shotgun...<wait=0.7> tu pourrais faire un effort, tu n\u2019y es pas
+      all\xE9 de main morte sur la sc\xE8ne de crime, il ne me reste rien \xE0 photographier
+      pour le journal."
     _styles: []
   _moveNextAutomatically: 0
   _useCustomName: 0
@@ -6387,8 +6578,7 @@ MonoBehaviour:
   _text:
     _text: "Tr\xE8s dr\xF4le. <wait=0,25>Ne crois-tu pas que je pr\xE9f\xE8rerais
       \xEAtre dans les bras de Morph\xE9e et de ma copine plut\xF4t que de croupir
-      sous la dalle pour quelques clich\xE9s ? Comme tu le sais, mon gagne-pain d\xE9pend
-      du tiens."
+      sous la dalle pour quelques clich\xE9s ?"
     _styles: []
   _moveNextAutomatically: 0
   _useCustomName: 0
@@ -6450,13 +6640,13 @@ MonoBehaviour:
     _spriteId: 18
   _speakingCharacterID: 0
   _text:
-    _text: "Damas ?<wait=0,25> Valentin Damas ?<wait=0,25> Le coutellier sp\xE9cialis\xE9
-      dans les armes blanches antiques ? Et pourquoi dont ?<wait=0,25> Je l\u2019ai
-      d\xE9j\xE0 crois\xE9 quelques fois en coulisses et il m\u2019a l\u2019air d\u2019\xEAtre
-      un brave type. Bon je te l\u2019accorde, il est super passionn\xE9 par son
-      sujet et \xE0 l\u2019air tout de m\xEAme de remettre en question souvent les
-      fondements de notre soci\xE9t\xE9 mais au del\xE0 de \xE7a. <wait=0,25>Un brave
-      type."
+    _text: "Damas ?<wait=0,25> <big>Valentin Damas ?</big><wait=0,25> Le coutelier
+      sp\xE9cialis\xE9 dans les armes blanches antiques ? Et pourquoi dont ?<wait=0,25>
+      Je l\u2019ai d\xE9j\xE0 crois\xE9 quelques fois en coulisses et il m\u2019a
+      l\u2019air d\u2019\xEAtre un brave type. Bon je te l\u2019accorde, il est super
+      passionn\xE9 par son sujet et \xE0 l\u2019air tout de m\xEAme de remettre en
+      question souvent les fondements de notre soci\xE9t\xE9 mais au del\xE0 de \xE7a.
+      <wait=0,25>Un brave type."
     _styles: []
   _moveNextAutomatically: 0
   _useCustomName: 0
@@ -6981,8 +7171,9 @@ MonoBehaviour:
     _spriteId: 18
   _speakingCharacterID: 0
   _text:
-    _text: "Sally ! <wait=0,5>Toujours un plaisir de te voir... tu devrais pas \xEAtre
-      au lit \xE0 cette heure-ci ? Les cernes ne te vont jamais tr\xE8s bien."
+    _text: "<b>Sally !</b> <wait=0,5>Toujours un plaisir de te voir... tu devrais
+      pas \xEAtre au lit \xE0 cette heure-ci ? Les cernes ne te vont jamais tr\xE8s
+      bien."
     _styles: []
   _moveNextAutomatically: 0
   _useCustomName: 0
@@ -7463,6 +7654,26 @@ PrefabInstance:
       propertyPath: m_Name
       value: Extincteur
       objectReference: {fileID: 0}
+    - target: {fileID: 2909814586297558953, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 5d60fc6d3cdb39146826c32f383b6245, type: 3}
+    - target: {fileID: 3641045602485225898, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 3641045602485225898, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 3641045602485225898, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 3641045602485225898, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4560361835583902696, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
       propertyPath: _impactVfxs.Array.size
       value: 1
@@ -7471,17 +7682,33 @@ PrefabInstance:
       propertyPath: '_impactVfxs.Array.data[0]'
       value: 
       objectReference: {fileID: 8926484042661614526, guid: cdb350d23bcbe364ba92ea4a7e5f9eb3, type: 3}
+    - target: {fileID: 6002434109267867107, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
+      propertyPath: m_Size.x
+      value: 1.881566
+      objectReference: {fileID: 0}
+    - target: {fileID: 6002434109267867107, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
+      propertyPath: m_Size.y
+      value: 3.635024
+      objectReference: {fileID: 0}
+    - target: {fileID: 6002434109267867107, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
+      propertyPath: m_Offset.x
+      value: 0.67190695
+      objectReference: {fileID: 0}
+    - target: {fileID: 6002434109267867107, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
+      propertyPath: m_Offset.y
+      value: 0.05632353
+      objectReference: {fileID: 0}
     - target: {fileID: 7345116426752068659, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
       propertyPath: m_Name
       value: Invoke Event with 2 binds
       objectReference: {fileID: 0}
     - target: {fileID: 7883044889571468377, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 8.46
+      value: 7.79
       objectReference: {fileID: 0}
     - target: {fileID: 7883044889571468377, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -1.24
+      value: -1.36
       objectReference: {fileID: 0}
     - target: {fileID: 7883044889571468377, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
       propertyPath: m_LocalPosition.z
@@ -7521,23 +7748,27 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8115647463737956461, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
       propertyPath: _event.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
-      value: 1
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 8115647463737956461, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
       propertyPath: _event.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
-      objectReference: {fileID: 2063828776030686872}
+      objectReference: {fileID: 6305767555984789693}
     - target: {fileID: 8115647463737956461, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
       propertyPath: _event.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 8115647463737956461, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
       propertyPath: _event.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
-      value: PlayAnim
+      value: SetTrigger
       objectReference: {fileID: 0}
     - target: {fileID: 8115647463737956461, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
       propertyPath: _event.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
-      value: DShotgun.SpriteDSAnimator, DShotgun
+      value: UnityEngine.Animator, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 8115647463737956461, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
+      propertyPath: _event.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_StringArgument
+      value: Onshoot
       objectReference: {fileID: 0}
     - target: {fileID: 8115647463737956461, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
       propertyPath: _event.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
@@ -7551,7 +7782,8 @@ PrefabInstance:
       propertyPath: _onInteracted.m_PersistentCalls.m_Calls.Array.size
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 3518177960009848901, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 5205913069037341415, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
@@ -7560,19 +7792,11 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 5205913069037341415, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
       insertIndex: 2
       addedObject: {fileID: 1841671490235209990}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 5177873028499583391, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6305767555984789693}
   m_SourcePrefab: {fileID: 100100000, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
---- !u!114 &2063828776030686872 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 3518177960009848901, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
-  m_PrefabInstance: {fileID: 3204070757272852189}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 14ed97eedb9dfccddb2419ce39cca489, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: DShotgun::DShotgun.SpriteDSAnimator
 --- !u!4 &4688553903580164740 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7883044889571468377, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
@@ -7583,6 +7807,33 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 5205913069037341415, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
   m_PrefabInstance: {fileID: 3204070757272852189}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &7758758181085128514 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5177873028499583391, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
+  m_PrefabInstance: {fileID: 3204070757272852189}
+  m_PrefabAsset: {fileID: 0}
+--- !u!95 &6305767555984789693
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7758758181085128514}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 22100000, guid: 32d40ca8dbb53db468d6f8b47c050671, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1001 &4075353355017034505
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -9345,6 +9596,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: "D\xE9tective Shotgun Speaking"
       objectReference: {fileID: 0}
+    - target: {fileID: 2340416941775236489, guid: d8cb2184bb50166da927dc1040341786, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: c5f9dc738a91f1a45b97ff269dc1b1d6, type: 3}
     - target: {fileID: 2600887075525696013, guid: d8cb2184bb50166da927dc1040341786, type: 3}
       propertyPath: m_Name
       value: Recrue Rodolphe Speaking
@@ -9659,7 +9914,8 @@ PrefabInstance:
       objectReference: {fileID: -3761527422199795436, guid: e1be24b56cc93f44d818eee66c88ced0, type: 3}
     - target: {fileID: 7022439413155090770, guid: d8cb2184bb50166da927dc1040341786, type: 3}
       propertyPath: _text._text
-      value: "A\xCFE !<wait=0,5> H\xE9, elle chatouille, votre chevrotine !"
+      value: "<fear>A\xCFE !</fear><wait=0,5> H\xE9, elle chatouille, votre chevrotine
+        !"
       objectReference: {fileID: 0}
     - target: {fileID: 7022439413155090770, guid: d8cb2184bb50166da927dc1040341786, type: 3}
       propertyPath: _leftRef._spriteId
@@ -9863,6 +10119,10 @@ PrefabInstance:
       value: Rubalise_Destroyed
       objectReference: {fileID: 0}
     - target: {fileID: 9084122249304387810, guid: d8cb2184bb50166da927dc1040341786, type: 3}
+      propertyPath: _onInteracted.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 5706715232385134097}
+    - target: {fileID: 9084122249304387810, guid: d8cb2184bb50166da927dc1040341786, type: 3}
       propertyPath: _interactionCases.Array.data[1]._action.m_PersistentCalls.m_Calls.Array.size
       value: 1
       objectReference: {fileID: 0}
@@ -9938,8 +10198,35 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6780849652521256020, guid: d8cb2184bb50166da927dc1040341786, type: 3}
       insertIndex: 11
       addedObject: {fileID: 3256324515330333151}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6979707265416085668, guid: d8cb2184bb50166da927dc1040341786, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5706715232385134097}
   m_SourcePrefab: {fileID: 100100000, guid: d8cb2184bb50166da927dc1040341786, type: 3}
+--- !u!1 &874231933995826633 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6979707265416085668, guid: d8cb2184bb50166da927dc1040341786, type: 3}
+  m_PrefabInstance: {fileID: 7853437212053568877}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &5706715232385134097
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 874231933995826633}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 349838ade9826b44fbb84b53b52fb7fb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun.Sound::DSoundEmitter
+  soundEvent:
+    Guid:
+      Data1: -1735652672
+      Data2: 1113082197
+      Data3: -243179103
+      Data4: -1112745069
+    Path: event:/SFX/Interjections/SFX_Interjection_Flic_OS
 --- !u!4 &1876875929961740318 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8570635131466859891, guid: d8cb2184bb50166da927dc1040341786, type: 3}
@@ -10007,6 +10294,10 @@ PrefabInstance:
       value: 2493796884022034562
       objectReference: {fileID: 0}
     - target: {fileID: 7876621021834797283, guid: a6878fd5f8efe582195ff9cb82cf0959, type: 3}
+      propertyPath: _onInteracted.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 2342630931365724300}
+    - target: {fileID: 7876621021834797283, guid: a6878fd5f8efe582195ff9cb82cf0959, type: 3}
       propertyPath: _aimCases.Array.data[0]._action.m_PersistentCalls.m_Calls.Array.size
       value: 1
       objectReference: {fileID: 0}
@@ -10064,11 +10355,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9183925863220456688, guid: a6878fd5f8efe582195ff9cb82cf0959, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 6.44
+      value: 6.09
       objectReference: {fileID: 0}
     - target: {fileID: 9183925863220456688, guid: a6878fd5f8efe582195ff9cb82cf0959, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.99
+      value: -1.34
       objectReference: {fileID: 0}
     - target: {fileID: 9183925863220456688, guid: a6878fd5f8efe582195ff9cb82cf0959, type: 3}
       propertyPath: m_LocalPosition.z
@@ -10119,6 +10410,9 @@ PrefabInstance:
       addedObject: {fileID: 7197421179639227870}
     - targetCorrespondingSourceObject: {fileID: 2744869909411467770, guid: a6878fd5f8efe582195ff9cb82cf0959, type: 3}
       insertIndex: -1
+      addedObject: {fileID: 7794252395051271249}
+    - targetCorrespondingSourceObject: {fileID: 2744869909411467770, guid: a6878fd5f8efe582195ff9cb82cf0959, type: 3}
+      insertIndex: -1
       addedObject: {fileID: 8209732154660330869}
     - targetCorrespondingSourceObject: {fileID: 2744869909411467770, guid: a6878fd5f8efe582195ff9cb82cf0959, type: 3}
       insertIndex: -1
@@ -10128,7 +10422,13 @@ PrefabInstance:
       addedObject: {fileID: 6178787230460566030}
     - targetCorrespondingSourceObject: {fileID: 2744869909411467770, guid: a6878fd5f8efe582195ff9cb82cf0959, type: 3}
       insertIndex: -1
+      addedObject: {fileID: 8740610202472762515}
+    - targetCorrespondingSourceObject: {fileID: 2744869909411467770, guid: a6878fd5f8efe582195ff9cb82cf0959, type: 3}
+      insertIndex: -1
       addedObject: {fileID: 977925848838492554}
+    - targetCorrespondingSourceObject: {fileID: 2744869909411467770, guid: a6878fd5f8efe582195ff9cb82cf0959, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4908433054733867377}
     - targetCorrespondingSourceObject: {fileID: 2744869909411467770, guid: a6878fd5f8efe582195ff9cb82cf0959, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1109030786125550177}
@@ -10173,8 +10473,14 @@ PrefabInstance:
       addedObject: {fileID: 74366281450911138}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 5114572218372721699, guid: a6878fd5f8efe582195ff9cb82cf0959, type: 3}
+      insertIndex: 1
+      addedObject: {fileID: 8597562239135217378}
+    - targetCorrespondingSourceObject: {fileID: 5114572218372721699, guid: a6878fd5f8efe582195ff9cb82cf0959, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1108393250217295403}
+    - targetCorrespondingSourceObject: {fileID: 5114572218372721699, guid: a6878fd5f8efe582195ff9cb82cf0959, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2342630931365724300}
   m_SourcePrefab: {fileID: 100100000, guid: a6878fd5f8efe582195ff9cb82cf0959, type: 3}
 --- !u!114 &689370381614352930 stripped
 MonoBehaviour:
@@ -10197,6 +10503,58 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 5114572218372721699, guid: a6878fd5f8efe582195ff9cb82cf0959, type: 3}
   m_PrefabInstance: {fileID: 8034451840487860658}
   m_PrefabAsset: {fileID: 0}
+--- !u!60 &8597562239135217378
+PolygonCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2988849964206204305}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Points:
+    m_Paths:
+    - - {x: 0.5422783, y: 0.83932495}
+      - {x: -1.714263, y: -0.12279722}
+      - {x: -2.8573203, y: -1.3713797}
+      - {x: -3.2282472, y: -3.189016}
+      - {x: -2.814765, y: -3.336298}
+  m_UseDelaunayMesh: 1
 --- !u!114 &1108393250217295403
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10231,6 +10589,25 @@ MonoBehaviour:
       data:
         _flag:
           _flagName: StyletDiscovered
+--- !u!114 &2342630931365724300
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2988849964206204305}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 349838ade9826b44fbb84b53b52fb7fb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun.Sound::DSoundEmitter
+  soundEvent:
+    Guid:
+      Data1: -888910645
+      Data2: 1276133193
+      Data3: 422063016
+      Data4: -1394371798
+    Path: event:/SFX/Interjections/SFX_Interjection_Sally_OS
 --- !u!114 &3106500419400749772 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 4943996697374686078, guid: a6878fd5f8efe582195ff9cb82cf0959, type: 3}

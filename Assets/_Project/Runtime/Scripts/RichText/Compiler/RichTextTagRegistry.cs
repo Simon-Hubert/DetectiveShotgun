@@ -48,10 +48,14 @@ namespace DShotgun.RichText
             registry.Register(new DialogueTag("nrpunct", TagClosing.Optional, DialogueValueKind.None, runtimeSupported: false));
             registry.Register(new DialogueTag("charemo", TagClosing.None, DialogueValueKind.Text, previewOpen: DialogueTag.Marker("émotion {0}"), runtimeSupported: false));
             registry.Register(new DialogueTag("charanim", TagClosing.None, DialogueValueKind.Text, previewOpen: DialogueTag.Marker("animation {0}"), runtimeSupported: false));
-            registry.Register(new DialogueTag("burst", TagClosing.Optional, DialogueValueKind.None, runtimeSupported: false));
-            registry.Register(new DialogueTag("gold", TagClosing.Optional, DialogueValueKind.None, "<color=#FFD700>", "</color>", runtimeSupported: false));
-            registry.Register(new DialogueTag("bounce", TagClosing.Optional, DialogueValueKind.None, runtimeSupported: false));
-            registry.Register(new DialogueTag("fear", TagClosing.Optional, DialogueValueKind.None, runtimeSupported: false));
+            registry.Register(new DialogueTag("burst", TagClosing.Optional, DialogueValueKind.None,
+                runtimeOpen: "<+grow start=(3,3,3) d=0.12 crv=easeoutquad>", runtimeClose: "</+grow>"));
+            registry.Register(new DialogueTag("gold", TagClosing.Optional, DialogueValueKind.None, "<color=#FFD700>", "</color>",
+                runtimeOpen: "<palette colors=#FFD700;#FFF4B0;#C9971C;#FFE27A>", runtimeClose: "</palette>"));
+            registry.Register(new DialogueTag("bounce", TagClosing.Optional, DialogueValueKind.None,
+                runtimeOpen: "<+move start=o:(0,25,0) d=0.45 crv=easeoutbounce>", runtimeClose: "</+move>"));
+            registry.Register(new DialogueTag("fear", TagClosing.Optional, DialogueValueKind.None,
+                runtimeOpen: "<shake maxx=1.5 minx=0.5 maxy=1.5 miny=0.5 minw=0.03 maxw=0.06 uniformwait=false>", runtimeClose: "</shake>"));
             registry.Register(new DialogueTag("shake", TagClosing.None, DialogueValueKind.None, previewOpen: DialogueTag.Marker("tremblement d'écran"), runtimeSupported: false));
 
             // --- Raccourcis : écrits avec des balises TMP, donc déjà fonctionnels

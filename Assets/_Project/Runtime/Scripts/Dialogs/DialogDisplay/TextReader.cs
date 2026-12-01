@@ -11,11 +11,19 @@ namespace DShotgun.Dialogs
         [SerializeField] private SOCharacterDialogProfile _dialogProfile;
         
         private TextDumbReader _dumbReader;
-        
-        private void Start()
+
+        private TextDumbReader DumbReader
         {
-            _dumbReader = new TextDumbReader(_textUI);
+            get
+            {
+                if (_dumbReader == null)
+                {
+                    _dumbReader = new TextDumbReader(_textUI);
+                }
+                return _dumbReader;
+            }
         }
+        
 
         public override void Clear()
         {
@@ -24,7 +32,7 @@ namespace DShotgun.Dialogs
 
         public override async Awaitable ComputeTextAsync(string text, CancellationToken cancel)
         {
-            await _dumbReader.ComputeTextAsync(text, _dialogProfile, cancel);
+            await DumbReader.ComputeTextAsync(text, _dialogProfile, cancel);
         }
     }
 }
