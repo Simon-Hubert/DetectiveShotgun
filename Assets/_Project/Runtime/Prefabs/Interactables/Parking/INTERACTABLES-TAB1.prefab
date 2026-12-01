@@ -4511,8 +4511,9 @@ MonoBehaviour:
     Lieu: 
     Ville: 
     Background: {fileID: 0}
-  _tableau: 5
-  _state: 6
+  _tableau: 2
+  _state: 4
+  _useData: 1
 --- !u!1 &5971860661929109105
 GameObject:
   m_ObjectHideFlags: 0
@@ -7463,6 +7464,26 @@ PrefabInstance:
       propertyPath: m_Name
       value: Extincteur
       objectReference: {fileID: 0}
+    - target: {fileID: 2909814586297558953, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 5d60fc6d3cdb39146826c32f383b6245, type: 3}
+    - target: {fileID: 3641045602485225898, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 3641045602485225898, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 3641045602485225898, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 3641045602485225898, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4560361835583902696, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
       propertyPath: _impactVfxs.Array.size
       value: 1
@@ -7471,17 +7492,33 @@ PrefabInstance:
       propertyPath: '_impactVfxs.Array.data[0]'
       value: 
       objectReference: {fileID: 8926484042661614526, guid: cdb350d23bcbe364ba92ea4a7e5f9eb3, type: 3}
+    - target: {fileID: 6002434109267867107, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
+      propertyPath: m_Size.x
+      value: 1.881566
+      objectReference: {fileID: 0}
+    - target: {fileID: 6002434109267867107, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
+      propertyPath: m_Size.y
+      value: 3.635024
+      objectReference: {fileID: 0}
+    - target: {fileID: 6002434109267867107, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
+      propertyPath: m_Offset.x
+      value: 0.67190695
+      objectReference: {fileID: 0}
+    - target: {fileID: 6002434109267867107, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
+      propertyPath: m_Offset.y
+      value: 0.05632353
+      objectReference: {fileID: 0}
     - target: {fileID: 7345116426752068659, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
       propertyPath: m_Name
       value: Invoke Event with 2 binds
       objectReference: {fileID: 0}
     - target: {fileID: 7883044889571468377, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 8.46
+      value: 7.79
       objectReference: {fileID: 0}
     - target: {fileID: 7883044889571468377, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -1.24
+      value: -1.36
       objectReference: {fileID: 0}
     - target: {fileID: 7883044889571468377, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
       propertyPath: m_LocalPosition.z
@@ -7521,23 +7558,27 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8115647463737956461, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
       propertyPath: _event.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
-      value: 1
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 8115647463737956461, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
       propertyPath: _event.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
-      objectReference: {fileID: 2063828776030686872}
+      objectReference: {fileID: 6305767555984789693}
     - target: {fileID: 8115647463737956461, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
       propertyPath: _event.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 8115647463737956461, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
       propertyPath: _event.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
-      value: PlayAnim
+      value: SetTrigger
       objectReference: {fileID: 0}
     - target: {fileID: 8115647463737956461, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
       propertyPath: _event.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
-      value: DShotgun.SpriteDSAnimator, DShotgun
+      value: UnityEngine.Animator, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 8115647463737956461, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
+      propertyPath: _event.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_StringArgument
+      value: Onshoot
       objectReference: {fileID: 0}
     - target: {fileID: 8115647463737956461, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
       propertyPath: _event.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
@@ -7551,7 +7592,8 @@ PrefabInstance:
       propertyPath: _onInteracted.m_PersistentCalls.m_Calls.Array.size
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 3518177960009848901, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 5205913069037341415, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
@@ -7560,19 +7602,11 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 5205913069037341415, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
       insertIndex: 2
       addedObject: {fileID: 1841671490235209990}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 5177873028499583391, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6305767555984789693}
   m_SourcePrefab: {fileID: 100100000, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
---- !u!114 &2063828776030686872 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 3518177960009848901, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
-  m_PrefabInstance: {fileID: 3204070757272852189}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 14ed97eedb9dfccddb2419ce39cca489, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: DShotgun::DShotgun.SpriteDSAnimator
 --- !u!4 &4688553903580164740 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7883044889571468377, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
@@ -7583,6 +7617,33 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 5205913069037341415, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
   m_PrefabInstance: {fileID: 3204070757272852189}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &7758758181085128514 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5177873028499583391, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
+  m_PrefabInstance: {fileID: 3204070757272852189}
+  m_PrefabAsset: {fileID: 0}
+--- !u!95 &6305767555984789693
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7758758181085128514}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 22100000, guid: 32d40ca8dbb53db468d6f8b47c050671, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1001 &4075353355017034505
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -9345,6 +9406,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: "D\xE9tective Shotgun Speaking"
       objectReference: {fileID: 0}
+    - target: {fileID: 2340416941775236489, guid: d8cb2184bb50166da927dc1040341786, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: c5f9dc738a91f1a45b97ff269dc1b1d6, type: 3}
     - target: {fileID: 2600887075525696013, guid: d8cb2184bb50166da927dc1040341786, type: 3}
       propertyPath: m_Name
       value: Recrue Rodolphe Speaking
@@ -9659,7 +9724,8 @@ PrefabInstance:
       objectReference: {fileID: -3761527422199795436, guid: e1be24b56cc93f44d818eee66c88ced0, type: 3}
     - target: {fileID: 7022439413155090770, guid: d8cb2184bb50166da927dc1040341786, type: 3}
       propertyPath: _text._text
-      value: "A\xCFE !<wait=0,5> H\xE9, elle chatouille, votre chevrotine !"
+      value: "<fear>A\xCFE !</fear><wait=0,5> H\xE9, elle chatouille, votre chevrotine
+        !"
       objectReference: {fileID: 0}
     - target: {fileID: 7022439413155090770, guid: d8cb2184bb50166da927dc1040341786, type: 3}
       propertyPath: _leftRef._spriteId
@@ -9863,6 +9929,10 @@ PrefabInstance:
       value: Rubalise_Destroyed
       objectReference: {fileID: 0}
     - target: {fileID: 9084122249304387810, guid: d8cb2184bb50166da927dc1040341786, type: 3}
+      propertyPath: _onInteracted.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 5706715232385134097}
+    - target: {fileID: 9084122249304387810, guid: d8cb2184bb50166da927dc1040341786, type: 3}
       propertyPath: _interactionCases.Array.data[1]._action.m_PersistentCalls.m_Calls.Array.size
       value: 1
       objectReference: {fileID: 0}
@@ -9938,8 +10008,35 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6780849652521256020, guid: d8cb2184bb50166da927dc1040341786, type: 3}
       insertIndex: 11
       addedObject: {fileID: 3256324515330333151}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6979707265416085668, guid: d8cb2184bb50166da927dc1040341786, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5706715232385134097}
   m_SourcePrefab: {fileID: 100100000, guid: d8cb2184bb50166da927dc1040341786, type: 3}
+--- !u!1 &874231933995826633 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6979707265416085668, guid: d8cb2184bb50166da927dc1040341786, type: 3}
+  m_PrefabInstance: {fileID: 7853437212053568877}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &5706715232385134097
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 874231933995826633}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 349838ade9826b44fbb84b53b52fb7fb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun.Sound::DSoundEmitter
+  soundEvent:
+    Guid:
+      Data1: -1735652672
+      Data2: 1113082197
+      Data3: -243179103
+      Data4: -1112745069
+    Path: event:/SFX/Interjections/SFX_Interjection_Flic_OS
 --- !u!4 &1876875929961740318 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8570635131466859891, guid: d8cb2184bb50166da927dc1040341786, type: 3}
@@ -10007,6 +10104,10 @@ PrefabInstance:
       value: 2493796884022034562
       objectReference: {fileID: 0}
     - target: {fileID: 7876621021834797283, guid: a6878fd5f8efe582195ff9cb82cf0959, type: 3}
+      propertyPath: _onInteracted.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 2342630931365724300}
+    - target: {fileID: 7876621021834797283, guid: a6878fd5f8efe582195ff9cb82cf0959, type: 3}
       propertyPath: _aimCases.Array.data[0]._action.m_PersistentCalls.m_Calls.Array.size
       value: 1
       objectReference: {fileID: 0}
@@ -10064,11 +10165,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9183925863220456688, guid: a6878fd5f8efe582195ff9cb82cf0959, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 6.44
+      value: 6.09
       objectReference: {fileID: 0}
     - target: {fileID: 9183925863220456688, guid: a6878fd5f8efe582195ff9cb82cf0959, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.99
+      value: -1.34
       objectReference: {fileID: 0}
     - target: {fileID: 9183925863220456688, guid: a6878fd5f8efe582195ff9cb82cf0959, type: 3}
       propertyPath: m_LocalPosition.z
@@ -10173,8 +10274,14 @@ PrefabInstance:
       addedObject: {fileID: 74366281450911138}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 5114572218372721699, guid: a6878fd5f8efe582195ff9cb82cf0959, type: 3}
+      insertIndex: 1
+      addedObject: {fileID: 8597562239135217378}
+    - targetCorrespondingSourceObject: {fileID: 5114572218372721699, guid: a6878fd5f8efe582195ff9cb82cf0959, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1108393250217295403}
+    - targetCorrespondingSourceObject: {fileID: 5114572218372721699, guid: a6878fd5f8efe582195ff9cb82cf0959, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2342630931365724300}
   m_SourcePrefab: {fileID: 100100000, guid: a6878fd5f8efe582195ff9cb82cf0959, type: 3}
 --- !u!114 &689370381614352930 stripped
 MonoBehaviour:
@@ -10197,6 +10304,58 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 5114572218372721699, guid: a6878fd5f8efe582195ff9cb82cf0959, type: 3}
   m_PrefabInstance: {fileID: 8034451840487860658}
   m_PrefabAsset: {fileID: 0}
+--- !u!60 &8597562239135217378
+PolygonCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2988849964206204305}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Points:
+    m_Paths:
+    - - {x: 0.5422783, y: 0.83932495}
+      - {x: -1.714263, y: -0.12279722}
+      - {x: -2.8573203, y: -1.3713797}
+      - {x: -3.2282472, y: -3.189016}
+      - {x: -2.814765, y: -3.336298}
+  m_UseDelaunayMesh: 1
 --- !u!114 &1108393250217295403
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10231,6 +10390,25 @@ MonoBehaviour:
       data:
         _flag:
           _flagName: StyletDiscovered
+--- !u!114 &2342630931365724300
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2988849964206204305}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 349838ade9826b44fbb84b53b52fb7fb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun.Sound::DSoundEmitter
+  soundEvent:
+    Guid:
+      Data1: -888910645
+      Data2: 1276133193
+      Data3: 422063016
+      Data4: -1394371798
+    Path: event:/SFX/Interjections/SFX_Interjection_Sally_OS
 --- !u!114 &3106500419400749772 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 4943996697374686078, guid: a6878fd5f8efe582195ff9cb82cf0959, type: 3}
