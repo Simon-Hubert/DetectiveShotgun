@@ -135,9 +135,14 @@ namespace DShotgun
         {
             if (_isBusy) return;
             if (GameManager.CurrentState == GameState.Transition) return;
-            
-            
-            InteractableManager[] interactables = _raycaster.enabled ? _raycaster.GetInteractableUnderPointer() : Array.Empty<InteractableManager>();
+
+            InteractableManager[] interactables;
+            if (_raycaster) {
+                interactables = _raycaster.enabled ? _raycaster.GetInteractableUnderPointer() : Array.Empty<InteractableManager>();
+            }
+            else {
+                interactables = Array.Empty<InteractableManager>();
+            }
             if (interactables.Length <= 0) {
                 if (ShotgunManager.IsLoaded) {
                     UnityOnShootItemFailed?.Invoke(ShotgunManager.LoadedItem);
