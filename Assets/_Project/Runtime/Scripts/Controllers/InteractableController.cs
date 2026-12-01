@@ -19,6 +19,7 @@ namespace DShotgun
         [SerializeField] private Camera _camera;
         //[SerializeField] private PixelPerfectCamera _pixelPerfectCamera;
         [SerializeField] private InputReader _inputs;
+        [SerializeField] private InteractableRaycaster _raycaster;
 
         [Header("Aim Params")]
         [SerializeField] private bool _toggleAimOnRightClick = false;
@@ -94,7 +95,7 @@ namespace DShotgun
                 }
             }
 
-            InteractableManager[] targets = _isAiming ? GetInteractableUnderPointer() : Array.Empty<InteractableManager>();
+            InteractableManager[] targets = _isAiming && _raycaster.enabled ? _raycaster.GetInteractableUnderPointer() : Array.Empty<InteractableManager>();
             
             if (!_isBusy)
             {
@@ -136,7 +137,7 @@ namespace DShotgun
             if (GameManager.CurrentState == GameState.Transition) return;
             
             
-            InteractableManager[] interactables = GetInteractableUnderPointer();
+            InteractableManager[] interactables = _raycaster.enabled ? _raycaster.GetInteractableUnderPointer() : Array.Empty<InteractableManager>();
             if (interactables.Length <= 0) {
                 if (ShotgunManager.IsLoaded) {
                     UnityOnShootItemFailed?.Invoke(ShotgunManager.LoadedItem);
@@ -149,16 +150,6 @@ namespace DShotgun
             }
 
             ShotgunManager.UnloadItem();
-        }
-
-        private InteractableManager[] GetInteractableUnderPointer()
-        {
-            Vector2 worldPoint = _camera.ScreenToWorldPoint(InputReader.PointerPosition);
-            return Physics2D.OverlapPointAll(worldPoint)
-                .Select(hit => hit.GetComponent<InteractableManager>())
-                .Where(interactable => interactable != null)
-                .OrderByDescending(interactable => interactable.Priority)
-                .ToArray();
         }
 
         private void CreateDynamics()
