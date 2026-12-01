@@ -9,7 +9,7 @@ namespace DShotgun
     {
         protected override async Awaitable OnPlay()
         {
-            int rng = Random.Range(0, _sequence.Count - 1);
+            int rng = Random.Range(0, _sequence.Count);
             
             try {
                 await _sequence[rng].ExecuteAsync();

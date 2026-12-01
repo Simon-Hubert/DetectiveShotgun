@@ -178,6 +178,7 @@ GameObject:
   m_Component:
   - component: {fileID: 40765846}
   - component: {fileID: 40765845}
+  - component: {fileID: 40765847}
   m_Layer: 0
   m_Name: Sapin
   m_TagString: Untagged
@@ -227,6 +228,23 @@ Transform:
   m_Children: []
   m_Father: {fileID: 2945656013476849254}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &40765847
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 40765844}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 816125588511d83af8341bdd46fd975c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun::DShotgun.LineBetweenTransforms
+  useCullingMasks: 0
+  _transformA: {fileID: 40765846}
+  _transformB: {fileID: 738171617}
+  _thickness: 0.07
+  _color: {r: 0.6698113, g: 0.5016472, b: 0.23696156, a: 1}
 --- !u!1 &232777934
 GameObject:
   m_ObjectHideFlags: 0
@@ -276,6 +294,11 @@ Transform:
 --- !u!1 &284820224 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 5189067299208004152, guid: e183388741e9a1d428fdf431120c8d73, type: 3}
+  m_PrefabInstance: {fileID: 2022338248}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &284820229 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1052358416582665536, guid: e183388741e9a1d428fdf431120c8d73, type: 3}
   m_PrefabInstance: {fileID: 2022338248}
   m_PrefabAsset: {fileID: 0}
 --- !u!231 &284820230
@@ -372,7 +395,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 16.358181, y: 4.9588795}
+  m_Offset: {x: 29.10113, y: 4.9588795}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -382,7 +405,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 13.645523, y: 21.121822}
+  m_Size: {x: 39.13142, y: 21.121822}
   m_EdgeRadius: 0
 --- !u!61 &377398443
 BoxCollider2D:
@@ -418,7 +441,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -14.830465, y: 4.086153}
+  m_Offset: {x: -26.80111, y: 4.086153}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -428,7 +451,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 10.678246, y: 19.37637}
+  m_Size: {x: 34.619553, y: 19.37637}
   m_EdgeRadius: 0
 --- !u!61 &377398444
 BoxCollider2D:
@@ -464,7 +487,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.0006933212, y: 10.377134}
+  m_Offset: {x: 0.57853127, y: 18.389742}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -474,7 +497,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 19.331476, y: 10.143462}
+  m_Size: {x: 48.871944, y: 26.168694}
   m_EdgeRadius: 0
 --- !u!1 &429940642
 GameObject:
@@ -687,6 +710,37 @@ Transform:
   - {fileID: 509888538}
   - {fileID: 1920744578}
   m_Father: {fileID: 1245238323}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &738171616
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 738171617}
+  m_Layer: 3
+  m_Name: Handle
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &738171617
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 738171616}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0.98, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 284820229}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!4 &781704054 stripped
 Transform:
@@ -1764,7 +1818,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 1052358416582665536, guid: e183388741e9a1d428fdf431120c8d73, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 738171617}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 5189067299208004152, guid: e183388741e9a1d428fdf431120c8d73, type: 3}
       insertIndex: -1
