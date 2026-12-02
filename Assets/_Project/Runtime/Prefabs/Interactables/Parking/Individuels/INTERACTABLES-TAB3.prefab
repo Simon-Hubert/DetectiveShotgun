@@ -60,14 +60,6 @@ PrefabInstance:
       propertyPath: m_ConstrainProportionsScale
       value: 1
       objectReference: {fileID: 0}
-    - target: {fileID: 3086846321660041346, guid: bd6d27b2d4fef61a88dbf06aafa0ca4d, type: 3}
-      propertyPath: _impactVfxs.Array.size
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 3086846321660041346, guid: bd6d27b2d4fef61a88dbf06aafa0ca4d, type: 3}
-      propertyPath: '_impactVfxs.Array.data[0]'
-      value: 
-      objectReference: {fileID: 8926484042661614526, guid: 9d13b2f4db0b96042bb3dfb756d9e25f, type: 3}
     - target: {fileID: 4682384907877346168, guid: bd6d27b2d4fef61a88dbf06aafa0ca4d, type: 3}
       propertyPath: _text._text
       value: "Mais aucun pilier n\u2019est porteur ici ?"
@@ -357,14 +349,6 @@ PrefabInstance:
       propertyPath: m_ConstrainProportionsScale
       value: 1
       objectReference: {fileID: 0}
-    - target: {fileID: 3086846321660041346, guid: bd6d27b2d4fef61a88dbf06aafa0ca4d, type: 3}
-      propertyPath: _impactVfxs.Array.size
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 3086846321660041346, guid: bd6d27b2d4fef61a88dbf06aafa0ca4d, type: 3}
-      propertyPath: '_impactVfxs.Array.data[0]'
-      value: 
-      objectReference: {fileID: 8926484042661614526, guid: 9d13b2f4db0b96042bb3dfb756d9e25f, type: 3}
     - target: {fileID: 4682384907877346168, guid: bd6d27b2d4fef61a88dbf06aafa0ca4d, type: 3}
       propertyPath: _text._text
       value: "Ah ouais ouais, c\u2019est pas porteur du tout."
@@ -898,11 +882,10 @@ MonoBehaviour:
   m_GameObject: {fileID: 3848546733151872084}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 828f8d5d11b1ad2f2b6aad3a8d7db578, type: 3}
+  m_Script: {fileID: 11500000, guid: 030e9ed0bd7d6d239a23037a95df0114, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DShotgun::DShotgun.ShotImpactSpriteProvider
-  _sprite: {fileID: 0}
-  _impactVfxs:
+  m_EditorClassIdentifier: DShotgun::DShotgun.ShotImpactVFXOverride
+  _ref:
   - {fileID: 8926484042661614526, guid: cdb350d23bcbe364ba92ea4a7e5f9eb3, type: 3}
 --- !u!114 &8236292662960178352
 MonoBehaviour:
@@ -1473,11 +1456,10 @@ MonoBehaviour:
   m_GameObject: {fileID: 4976936992595778790}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 828f8d5d11b1ad2f2b6aad3a8d7db578, type: 3}
+  m_Script: {fileID: 11500000, guid: 030e9ed0bd7d6d239a23037a95df0114, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DShotgun::DShotgun.ShotImpactSpriteProvider
-  _sprite: {fileID: 0}
-  _impactVfxs:
+  m_EditorClassIdentifier: DShotgun::DShotgun.ShotImpactVFXOverride
+  _ref:
   - {fileID: 8926484042661614526, guid: 9d13b2f4db0b96042bb3dfb756d9e25f, type: 3}
 --- !u!4 &6539662205001192873 stripped
 Transform:
@@ -1511,14 +1493,6 @@ PrefabInstance:
       propertyPath: m_LocalPosition.y
       value: 1.82
       objectReference: {fileID: 0}
-    - target: {fileID: 3086846321660041346, guid: bd6d27b2d4fef61a88dbf06aafa0ca4d, type: 3}
-      propertyPath: _impactVfxs.Array.size
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 3086846321660041346, guid: bd6d27b2d4fef61a88dbf06aafa0ca4d, type: 3}
-      propertyPath: '_impactVfxs.Array.data[0]'
-      value: 
-      objectReference: {fileID: 8926484042661614526, guid: 9d13b2f4db0b96042bb3dfb756d9e25f, type: 3}
     - target: {fileID: 5486778619114366756, guid: bd6d27b2d4fef61a88dbf06aafa0ca4d, type: 3}
       propertyPath: m_Name
       value: Pilier
