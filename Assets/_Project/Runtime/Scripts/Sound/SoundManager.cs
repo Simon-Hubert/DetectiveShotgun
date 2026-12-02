@@ -16,6 +16,7 @@ namespace DShotgun.Sound
         private Bus _musicMixer;
         private bool _busInit = false;
         
+        
         #region Volumes
         [Header("Volumes")]
         public float MasterVolume {
@@ -51,6 +52,7 @@ namespace DShotgun.Sound
         }
         [SerializeField, Range(0, 1)] private float _musicVolume = 1;
         #endregion
+        
 
         [Header("Sound References")] [SerializeField]
         private EventReference _eventShootSurface;
