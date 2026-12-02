@@ -58,6 +58,7 @@ namespace DShotgun
             IsLoading = true;
             try
             {
+                TransitionSingleton.Hide();
                 GameManager.SwitchState(GameState.Transition);
                 await OverlaySingleton.instance.FadeToBlackTransitionAsync(2);
 
