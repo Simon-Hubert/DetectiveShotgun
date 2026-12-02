@@ -56,6 +56,7 @@ namespace DShotgun
         {
             if (_camera == null) _camera = Camera.main;
             //if (_pixelPerfectCamera == null) _pixelPerfectCamera = _camera.GetComponent<PixelPerfectCamera>();
+            _raycaster ??= GetComponent<InteractableRaycaster>();
 
             _defaultPosition = _camera.transform.position;
             CreateDynamics();
@@ -135,7 +136,6 @@ namespace DShotgun
         {
             if (_isBusy) return;
             if (GameManager.CurrentState == GameState.Transition) return;
-            
             
             InteractableManager[] interactables = _raycaster.enabled ? _raycaster.GetInteractableUnderPointer() : Array.Empty<InteractableManager>();
             if (interactables.Length <= 0) {
