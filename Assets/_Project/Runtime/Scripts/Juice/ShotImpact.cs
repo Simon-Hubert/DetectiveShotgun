@@ -54,9 +54,14 @@ namespace DShotgun
 
         private void Shoot(InteractableManager interactableManager)
         {
-            if(interactableManager == null) return;
+            _onShoot?.Invoke();
+            TryOverride(interactableManager);
+        }
+
+        private void TryOverride(InteractableManager interactableManager)
+        {
             GameObject go = _pool.GetShotImpact();
-            List<VisualEffectAsset> impactVfxs = null;
+            
             Color color = Color.white;
 
             Vector3 worldImpact = Camera.main.ScreenToWorldPoint(InputReader.PointerPosition);
@@ -65,10 +70,26 @@ namespace DShotgun
             Vector3 vector3 = go.transform.position;
             vector3.z = 0;
             go.transform.position = vector3;
+            
+            
+            if(interactableManager == null) return;
 
+            OldOverrides(interactableManager, go, color, vector3);
 
-            #region Obsolete still here for retrocompatibility
+            //ICI
+            IOverrider[] overrides = interactableManager.GetComponents<IOverrider>();
+            foreach (IOverrider overrider in overrides) {
+                overrider.Override(go);
+            }
+        }
 
+        [Obsolete]
+        private void OldOverrides(InteractableManager interactableManager, GameObject go, Color color,
+            Vector3 vector3)
+        {
+
+            Vector3 worldImpact = default;
+            List<VisualEffectAsset> impactVfxs = null;
             ShotImpactSpriteProvider provider = interactableManager.GetComponent<ShotImpactSpriteProvider>();
             if (provider) 
             {
@@ -87,18 +108,8 @@ namespace DShotgun
             {
                 PlayImpactVfx(vector3, impactVfx, color);
             }
-
-            #endregion
-
-            //ICI
-            IOverrider[] overrides = go.GetComponents<IOverrider>();
-            foreach (IOverrider overrider in overrides) {
-                overrider.Override(go);
-            }
-            
-            _onShoot?.Invoke();
         }
-        
+
         private static Color ReadPixel(SpriteRenderer spriteRenderer, Vector3 worldImpact)
         {
             Sprite sprite = spriteRenderer.sprite;
