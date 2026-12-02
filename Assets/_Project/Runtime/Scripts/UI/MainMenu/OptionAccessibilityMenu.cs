@@ -12,9 +12,9 @@ namespace DShotgun
         #region ReadingSpeed
         
         [Header("Reading Speed")]
-        [FormerlySerializedAs("_valueText")] [SerializeField] private TextMeshProUGUI _readValueText;
-        [FormerlySerializedAs("_plusButton")] [SerializeField] private Button _readPlusButton;
-        [FormerlySerializedAs("_minusButton")] [SerializeField] private Button _readMinusButton;
+        [SerializeField] private TextMeshProUGUI _readValueText;
+        [SerializeField] private Button _readPlusButton;
+        [SerializeField] private Button _readMinusButton;
 
         public void ReadSpeedPlus() {
             OptionManager.instance.ReadingSpeed += 0.1f;
