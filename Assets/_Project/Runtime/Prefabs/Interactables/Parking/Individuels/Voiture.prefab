@@ -172,12 +172,12 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 1275589539659018210, guid: 9e25dd3b319cc634eab37128aaa6a0e9, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 30a80c9243ba1904d932a945c05b5868, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 4.41, y: 3.33}
+  m_Size: {x: 18.92, y: 10.13}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -305,6 +305,7 @@ GameObject:
   - component: {fileID: 1549713034382378793}
   - component: {fileID: 1918434533408432127}
   - component: {fileID: 2891229156826390437}
+  - component: {fileID: 1123336712318496929}
   m_Layer: 0
   m_Name: Voiture
   m_TagString: Untagged
@@ -407,7 +408,7 @@ MonoBehaviour:
             m_StringArgument: 
             m_BoolArgument: 0
           m_CallState: 0
-        - m_Target: {fileID: 2891229156826390437}
+        - m_Target: {fileID: 1123336712318496929}
           m_TargetAssemblyTypeName: DShotgun.Sound.DSoundEmitterCarAlarm, DShotgun.Sound
           m_MethodName: SoundPlayAndPersist
           m_Mode: 1
@@ -420,11 +421,11 @@ MonoBehaviour:
             m_BoolArgument: 0
           m_CallState: 2
   - _condition:
-      rid: 2429804773416632403
+      rid: 7120642964321206272
     _action:
       m_PersistentCalls:
         m_Calls:
-        - m_Target: {fileID: 2891229156826390437}
+        - m_Target: {fileID: 1123336712318496929}
           m_TargetAssemblyTypeName: DShotgun.Sound.DSoundEmitterCarAlarm, DShotgun.Sound
           m_MethodName: SoundStopAlarm
           m_Mode: 1
@@ -448,10 +449,88 @@ MonoBehaviour:
     RefIds:
     - rid: -2
       type: {class: , ns: , asm: }
-    - rid: 2429804773416632403
+    - rid: 7120642964321206272
       type: {class: Always, ns: DShotgun, asm: DShotgun}
       data: 
 --- !u!114 &2891229156826390437
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7817737653336254237}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 37ceb70ae83b3d649a12ca1d995c75aa, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun.Sound::DShotgun.Sound.DSoundEmitterCarAlarm
+  soundEvent:
+    Guid:
+      Data1: -1129384345
+      Data2: 1281590748
+      Data3: -613820796
+      Data4: 179787684
+    Path: event:/SFX/Props/SFX_Car_Alarm_LP
+  _alarmFadeDuration: 5
+  _alarmFade:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 136
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.5
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 136
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0.3
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 136
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  _alarmOffDuration: 3
+  _alarmShuttingOff:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 136
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: -3.0476184
+      outSlope: -3.0476184
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.050000012
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+--- !u!114 &1123336712318496929
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
