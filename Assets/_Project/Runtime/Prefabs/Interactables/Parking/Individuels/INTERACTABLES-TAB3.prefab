@@ -160,6 +160,10 @@ PrefabInstance:
       propertyPath: m_SortingOrder
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8749856390306543728, guid: bd6d27b2d4fef61a88dbf06aafa0ca4d, type: 3}
+      propertyPath: m_WasSpriteAssigned
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8937429531925345348, guid: bd6d27b2d4fef61a88dbf06aafa0ca4d, type: 3}
       propertyPath: _priority
       value: 2
@@ -465,6 +469,10 @@ PrefabInstance:
       propertyPath: m_SortingOrder
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8749856390306543728, guid: bd6d27b2d4fef61a88dbf06aafa0ca4d, type: 3}
+      propertyPath: m_WasSpriteAssigned
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8937429531925345348, guid: bd6d27b2d4fef61a88dbf06aafa0ca4d, type: 3}
       propertyPath: _priority
       value: 2
@@ -650,6 +658,14 @@ PrefabInstance:
       propertyPath: m_SortingOrder
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 1703211487249757830, guid: 3426a62755bb2c4798d95d113436090c, type: 3}
+      propertyPath: m_WasSpriteAssigned
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1918434533408432127, guid: 3426a62755bb2c4798d95d113436090c, type: 3}
+      propertyPath: 'managedReferences[2429804683424694369]'
+      value: DShotgun DShotgun.Always
+      objectReference: {fileID: 0}
     - target: {fileID: 1918434533408432127, guid: 3426a62755bb2c4798d95d113436090c, type: 3}
       propertyPath: 'managedReferences[2493797064772419665]'
       value: DShotgun DShotgun.ConditionOnce
@@ -657,6 +673,10 @@ PrefabInstance:
     - target: {fileID: 1918434533408432127, guid: 3426a62755bb2c4798d95d113436090c, type: 3}
       propertyPath: _interactionCases.Array.data[0]._condition
       value: 2493797064772419665
+      objectReference: {fileID: 0}
+    - target: {fileID: 1918434533408432127, guid: 3426a62755bb2c4798d95d113436090c, type: 3}
+      propertyPath: _interactionCases.Array.data[1]._condition
+      value: 2429804683424694369
       objectReference: {fileID: 0}
     - target: {fileID: 1918434533408432127, guid: 3426a62755bb2c4798d95d113436090c, type: 3}
       propertyPath: _onAimed.m_PersistentCalls.m_Calls.Array.size
@@ -738,6 +758,14 @@ PrefabInstance:
       propertyPath: _interactionCases.Array.data[0]._action.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 4919594362014338738}
+    - target: {fileID: 1918434533408432127, guid: 3426a62755bb2c4798d95d113436090c, type: 3}
+      propertyPath: _interactionCases.Array.data[0]._action.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 8236292662960178352}
+    - target: {fileID: 1918434533408432127, guid: 3426a62755bb2c4798d95d113436090c, type: 3}
+      propertyPath: _interactionCases.Array.data[1]._action.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 8236292662960178352}
     - target: {fileID: 1918434533408432127, guid: 3426a62755bb2c4798d95d113436090c, type: 3}
       propertyPath: _interactionCases.Array.data[0]._action.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
       value: 2
@@ -854,6 +882,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 7817737653336254237, guid: 3426a62755bb2c4798d95d113436090c, type: 3}
       insertIndex: -1
       addedObject: {fileID: 2282984926270305135}
+    - targetCorrespondingSourceObject: {fileID: 7817737653336254237, guid: 3426a62755bb2c4798d95d113436090c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8236292662960178352}
     - targetCorrespondingSourceObject: {fileID: 5004016701535585613, guid: 3426a62755bb2c4798d95d113436090c, type: 3}
       insertIndex: -1
       addedObject: {fileID: 8685403171716906093}
@@ -905,6 +936,84 @@ MonoBehaviour:
   _sprite: {fileID: 0}
   _impactVfxs:
   - {fileID: 8926484042661614526, guid: cdb350d23bcbe364ba92ea4a7e5f9eb3, type: 3}
+--- !u!114 &8236292662960178352
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3848546733151872084}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 37ceb70ae83b3d649a12ca1d995c75aa, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun.Sound::DShotgun.Sound.DSoundEmitterCarAlarm
+  soundEvent:
+    Guid:
+      Data1: -1129384345
+      Data2: 1281590748
+      Data3: -613820796
+      Data4: 179787684
+    Path: event:/SFX/Props/SFX_Car_Alarm_LP
+  _alarmFadeDuration: 5
+  _alarmFade:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 136
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.5
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 136
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0.3
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 136
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  _alarmOffDuration: 3
+  _alarmShuttingOff:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 136
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: -3.0476184
+      outSlope: -3.0476184
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.050000012
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!114 &4919594362014338738 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 2113049303628729851, guid: 3426a62755bb2c4798d95d113436090c, type: 3}
@@ -940,9 +1049,33 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 8384091030426164406}
     m_Modifications:
+    - target: {fileID: 1404773357874218648, guid: c8767f96f25ab15788061dc0f892a7d0, type: 3}
+      propertyPath: _rightRef._spriteId
+      value: 15
+      objectReference: {fileID: 0}
+    - target: {fileID: 1404773357874218648, guid: c8767f96f25ab15788061dc0f892a7d0, type: 3}
+      propertyPath: _speakingCharacterID
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1404773357874218648, guid: c8767f96f25ab15788061dc0f892a7d0, type: 3}
+      propertyPath: _rightRef._characterId
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 2382731930227914610, guid: c8767f96f25ab15788061dc0f892a7d0, type: 3}
       propertyPath: m_Name
       value: Gravures
+      objectReference: {fileID: 0}
+    - target: {fileID: 3521239157810153680, guid: c8767f96f25ab15788061dc0f892a7d0, type: 3}
+      propertyPath: _rightRef._spriteId
+      value: 15
+      objectReference: {fileID: 0}
+    - target: {fileID: 3521239157810153680, guid: c8767f96f25ab15788061dc0f892a7d0, type: 3}
+      propertyPath: _speakingCharacterID
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3521239157810153680, guid: c8767f96f25ab15788061dc0f892a7d0, type: 3}
+      propertyPath: _rightRef._characterId
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 3548919711272570198, guid: c8767f96f25ab15788061dc0f892a7d0, type: 3}
       propertyPath: _text._text
@@ -1233,6 +1366,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5062362143623900708, guid: c8767f96f25ab15788061dc0f892a7d0, type: 3}
+      propertyPath: _rightRef._spriteId
+      value: 15
+      objectReference: {fileID: 0}
+    - target: {fileID: 5062362143623900708, guid: c8767f96f25ab15788061dc0f892a7d0, type: 3}
+      propertyPath: _speakingCharacterID
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5062362143623900708, guid: c8767f96f25ab15788061dc0f892a7d0, type: 3}
+      propertyPath: _rightRef._characterId
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 7138331018908775294, guid: c8767f96f25ab15788061dc0f892a7d0, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.3
@@ -1445,6 +1590,10 @@ PrefabInstance:
     - target: {fileID: 8749856390306543728, guid: bd6d27b2d4fef61a88dbf06aafa0ca4d, type: 3}
       propertyPath: m_SortingOrder
       value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8749856390306543728, guid: bd6d27b2d4fef61a88dbf06aafa0ca4d, type: 3}
+      propertyPath: m_WasSpriteAssigned
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8937429531925345348, guid: bd6d27b2d4fef61a88dbf06aafa0ca4d, type: 3}
       propertyPath: _priority
