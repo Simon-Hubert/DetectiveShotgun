@@ -184,6 +184,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2156265992210069774, guid: 431f79f4ea0a0b84e9a0692a9b381cc3, type: 3}
+      propertyPath: _camera
+      value: 
+      objectReference: {fileID: 1555611677350899607}
     - target: {fileID: 3610882217580910498, guid: 431f79f4ea0a0b84e9a0692a9b381cc3, type: 3}
       propertyPath: _onShoot.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
@@ -192,6 +196,10 @@ PrefabInstance:
       propertyPath: _camera
       value: 
       objectReference: {fileID: 1555611677350899607}
+    - target: {fileID: 6608258961006754970, guid: 431f79f4ea0a0b84e9a0692a9b381cc3, type: 3}
+      propertyPath: _raycaster
+      value: 
+      objectReference: {fileID: 3871657757642746579}
     - target: {fileID: 8219939717306436932, guid: 431f79f4ea0a0b84e9a0692a9b381cc3, type: 3}
       propertyPath: m_Name
       value: PLAYER
@@ -210,6 +218,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1894819830510844541, guid: 431f79f4ea0a0b84e9a0692a9b381cc3, type: 3}
   m_PrefabInstance: {fileID: 2906647264145560541}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &3871657757642746579 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2156265992210069774, guid: 431f79f4ea0a0b84e9a0692a9b381cc3, type: 3}
+  m_PrefabInstance: {fileID: 2906647264145560541}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f149e698d18086942a76a49c0476ef4d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun::DShotgun.InteractableRaycaster
 --- !u!114 &5978412841767506038 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 8836601799099958187, guid: 431f79f4ea0a0b84e9a0692a9b381cc3, type: 3}
@@ -285,6 +304,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3190404397245651543, guid: 70a720b48d158981ea93a20c9cd3969f, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: c305b896604788a4eb12483c542b449b, type: 3}
     - target: {fileID: 4027087350679835347, guid: 70a720b48d158981ea93a20c9cd3969f, type: 3}
       propertyPath: m_Name
       value: MAIN-CAMERA
