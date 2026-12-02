@@ -176,6 +176,50 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 903ae57aa75fd4e8dbdfb131ef1ea8aa, type: 3}
+--- !u!1 &250560897
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 250560898}
+  - component: {fileID: 250560899}
+  m_Layer: 0
+  m_Name: EndOfDialogSequence
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &250560898
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 250560897}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0.028270576, w: 0.9996003}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1.0000001, y: 1.0000001, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1255507359635250248}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &250560899
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 250560897}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 24a4099385ff88d93a50a4d1d04fc9ca, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun.Dialogs::DShotgun.Dialogs.EndOfDialogSequence
 --- !u!4 &447667865 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4462041302312708974, guid: 3e990a9051370c08eb30084c1dbe2c5a, type: 3}
@@ -554,6 +598,59 @@ Transform:
   - {fileID: 1213473291}
   m_Father: {fileID: 689966825}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1899937449
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1899937450}
+  - component: {fileID: 1899937451}
+  m_Layer: 0
+  m_Name: ChangeSceneSequence
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1899937450
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1899937449}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0.028270576, w: 0.9996003}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1.0000001, y: 1.0000001, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1255507359635250248}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1899937451
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1899937449}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 934b15965115f7b55a10a0df6a3317da, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun::DShotgun.ChangeSceneSequence
+  _data:
+    Date: 
+    Heure: 
+    Lieu: 
+    Ville: 
+    Background: {fileID: 0}
+  _tableau: 11
+  _state: 14
+  _useData: 0
 --- !u!4 &1052358416617525126 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8032564760414318864, guid: 3e990a9051370c08eb30084c1dbe2c5a, type: 3}
@@ -617,12 +714,23 @@ PrefabInstance:
       objectReference: {fileID: 447667865}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 7197666315643068039, guid: d1b6efa2efc8083f58efe4d728fa9610, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 250560898}
+    - targetCorrespondingSourceObject: {fileID: 7197666315643068039, guid: d1b6efa2efc8083f58efe4d728fa9610, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1899937450}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 3696041445660449176, guid: d1b6efa2efc8083f58efe4d728fa9610, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1780929363}
   m_SourcePrefab: {fileID: 100100000, guid: d1b6efa2efc8083f58efe4d728fa9610, type: 3}
+--- !u!4 &1255507359635250248 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7197666315643068039, guid: d1b6efa2efc8083f58efe4d728fa9610, type: 3}
+  m_PrefabInstance: {fileID: 1255507359635250247}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &2171803509615563276 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 4713637608965114016, guid: d1b6efa2efc8083f58efe4d728fa9610, type: 3}
