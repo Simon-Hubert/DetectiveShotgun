@@ -57,6 +57,7 @@ namespace DShotgun
             if (_camera == null) _camera = Camera.main;
             //if (_pixelPerfectCamera == null) _pixelPerfectCamera = _camera.GetComponent<PixelPerfectCamera>();
 
+            _raycaster ??= GetComponent<InteractableRaycaster>();
             _defaultPosition = _camera.transform.position;
             CreateDynamics();
         }
