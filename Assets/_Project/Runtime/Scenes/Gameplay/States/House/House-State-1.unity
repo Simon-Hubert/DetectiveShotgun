@@ -389,8 +389,11 @@ GameObject:
   - component: {fileID: 360854578}
   - component: {fileID: 360854580}
   - component: {fileID: 360854581}
+  - component: {fileID: 360854586}
   - component: {fileID: 360854582}
   - component: {fileID: 360854584}
+  - component: {fileID: 360854585}
+  - component: {fileID: 360854587}
   m_Layer: 5
   m_Name: Phone
   m_TagString: Untagged
@@ -518,6 +521,18 @@ MonoBehaviour:
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 1656982239}
+        m_TargetAssemblyTypeName: DShotgun.ShotImpact, DShotgun
+        m_MethodName: ShootOverride
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 360854586}
+          m_ObjectArgumentAssemblyTypeName: DShotgun.ShootOverride, DShotgun
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: 
@@ -703,6 +718,45 @@ MonoBehaviour:
       Data3: -1256289859
       Data4: 1622851328
     Path: event:/SFX/Props/SFX_Phone_Ring_LP
+--- !u!114 &360854585
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 360854574}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 030e9ed0bd7d6d239a23037a95df0114, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun::DShotgun.ShotImpactVFXOverride
+  _ref:
+  - {fileID: 8926484042661614526, guid: cdb350d23bcbe364ba92ea4a7e5f9eb3, type: 3}
+--- !u!114 &360854586
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 360854574}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b54039b6920c8a49a9527e3892e6f61, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun::DShotgun.ShootOverride
+--- !u!114 &360854587
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 360854574}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a4bdcfae61d3479a8b85211c881a5bd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun::DShotgun.ShotImpactSpriteOverride
+  _ref: {fileID: 0}
 --- !u!1 &369212660
 GameObject:
   m_ObjectHideFlags: 0
@@ -1981,6 +2035,17 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: HierarchySequences::HierarchySequences.WaitForDuration
   _duration: 2.5
+--- !u!114 &1656982239 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 1894346897761404031, guid: 903ae57aa75fd4e8dbdfb131ef1ea8aa, type: 3}
+  m_PrefabInstance: {fileID: 762506944}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 85f7f914ea3c5f851a43a56c8f9ccd80, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun::DShotgun.ShotImpact
 --- !u!1 &1665748003
 GameObject:
   m_ObjectHideFlags: 0

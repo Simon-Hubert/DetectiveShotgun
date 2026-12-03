@@ -48,6 +48,11 @@ namespace DShotgun
         /// <param name="flagName">Nom du flag, tel que déclaré dans le <see cref="BlackboardData"/>.</param>
         public void RaiseFlag(string flagName)
         {
+            if (_flags[flagName])
+            {
+                Debug.Log($"Flag {flagName} is already raised.");
+                return;
+            }
             _flags[flagName] = true;
             OnFlagRaised?.Invoke();
         }
