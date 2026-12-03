@@ -125,6 +125,69 @@ MonoBehaviour:
   _name: 
   _useCustomDialogProfile: 0
   _characterDialogProfile: {fileID: 0}
+--- !u!1 &141536991719355792
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5889760446161371248}
+  - component: {fileID: 1360346642603025705}
+  m_Layer: 0
+  m_Name: Recrue Rodolphe Speaking (8)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5889760446161371248
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 141536991719355792}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 3668016273554749753}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1360346642603025705
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 141536991719355792}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bda3114c086f2c47bc6c89832dc4511, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun.Dialogs::DShotgun.Dialogs.DialogFrame
+  _leftRef:
+    _characterId: 3
+    _spriteId: 7
+  _middleRef:
+    _characterId: 0
+    _spriteId: 0
+  _rightRef:
+    _characterId: 5
+    _spriteId: 12
+  _speakingCharacterID: 2
+  _text:
+    _text: "\xC0 personne !<wait=0,25> Aux canettes !<wait=0,25> Y\u2019en a trois,
+      visez-les !"
+    _styles: []
+  _moveNextAutomatically: 0
+  _useCustomName: 0
+  _name: 
+  _useCustomDialogProfile: 0
+  _characterDialogProfile: {fileID: 0}
 --- !u!1 &175968429316050844
 GameObject:
   m_ObjectHideFlags: 0
@@ -280,6 +343,69 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6a8a3882457b01e438e4a1d24cc811e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: HierarchySequences::HierarchySequences.Sequence
+--- !u!1 &225320959177628485
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 602344802908690964}
+  - component: {fileID: 3353710773506642185}
+  m_Layer: 0
+  m_Name: Recrue Rodolphe Speaking
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &602344802908690964
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 225320959177628485}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 3668016273554749753}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3353710773506642185
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 225320959177628485}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bda3114c086f2c47bc6c89832dc4511, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun.Dialogs::DShotgun.Dialogs.DialogFrame
+  _leftRef:
+    _characterId: 3
+    _spriteId: 7
+  _middleRef:
+    _characterId: 0
+    _spriteId: 0
+  _rightRef:
+    _characterId: 5
+    _spriteId: 12
+  _speakingCharacterID: 2
+  _text:
+    _text: "<fear><big>A\xCFE !</big></fear><wait=0,5> H\xE9, elle chatouille, votre
+      chevrotine !"
+    _styles: []
+  _moveNextAutomatically: 0
+  _useCustomName: 0
+  _name: 
+  _useCustomDialogProfile: 0
+  _characterDialogProfile: {fileID: 0}
 --- !u!1 &298522515757657271
 GameObject:
   m_ObjectHideFlags: 0
@@ -731,6 +857,69 @@ MonoBehaviour:
   _name: 
   _useCustomDialogProfile: 0
   _characterDialogProfile: {fileID: 0}
+--- !u!1 &545648558269278098
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3996467599033936390}
+  - component: {fileID: 9152500436717431394}
+  m_Layer: 0
+  m_Name: Recrue Rodolphe Speaking (7)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3996467599033936390
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 545648558269278098}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 3668016273554749753}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &9152500436717431394
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 545648558269278098}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bda3114c086f2c47bc6c89832dc4511, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun.Dialogs::DShotgun.Dialogs.DialogFrame
+  _leftRef:
+    _characterId: 3
+    _spriteId: 7
+  _middleRef:
+    _characterId: 0
+    _spriteId: 0
+  _rightRef:
+    _characterId: 5
+    _spriteId: 12
+  _speakingCharacterID: 2
+  _text:
+    _text: "<whisper>Maintenez le</whisper><wait=0.5> <b>CLIC DROIT</b>.<wait=0.5>
+      <whisper>Il croira que c\u2019\xE9tait son id\xE9e.</whisper>"
+    _styles: []
+  _moveNextAutomatically: 0
+  _useCustomName: 0
+  _name: 
+  _useCustomDialogProfile: 0
+  _characterDialogProfile: {fileID: 0}
 --- !u!1 &596696454200588475
 GameObject:
   m_ObjectHideFlags: 0
@@ -775,6 +964,69 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 24a4099385ff88d93a50a4d1d04fc9ca, type: 3}
   m_Name: 
   m_EditorClassIdentifier: DShotgun.Dialogs::DShotgun.Dialogs.EndOfDialogSequence
+--- !u!1 &878820262877138258
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3290586815956538777}
+  - component: {fileID: 5084903148977450596}
+  m_Layer: 0
+  m_Name: Recrue Rodolphe Speaking (5)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3290586815956538777
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 878820262877138258}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 3668016273554749753}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5084903148977450596
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 878820262877138258}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bda3114c086f2c47bc6c89832dc4511, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun.Dialogs::DShotgun.Dialogs.DialogFrame
+  _leftRef:
+    _characterId: 3
+    _spriteId: 7
+  _middleRef:
+    _characterId: 0
+    _spriteId: 0
+  _rightRef:
+    _characterId: 5
+    _spriteId: 12
+  _speakingCharacterID: 2
+  _text:
+    _text: "Mais on dit que quand vous visez, vous voyez des choses que personne
+      d\u2019autre ne voit !"
+    _styles: []
+  _moveNextAutomatically: 0
+  _useCustomName: 0
+  _name: 
+  _useCustomDialogProfile: 0
+  _characterDialogProfile: {fileID: 0}
 --- !u!1 &883902621108634830
 GameObject:
   m_ObjectHideFlags: 0
@@ -1688,69 +1940,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: DShotgun::DShotgun.RaiseFlagSequence
   _flag:
     _flagName: FirstCanAimed
---- !u!1 &1914376033756912703
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 3256324515330333151}
-  - component: {fileID: 5403650964822694248}
-  m_Layer: 0
-  m_Name: Recrue Rodolphe Speaking
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &3256324515330333151
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1914376033756912703}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 3668016273554749753}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &5403650964822694248
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1914376033756912703}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4bda3114c086f2c47bc6c89832dc4511, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: DShotgun.Dialogs::DShotgun.Dialogs.DialogFrame
-  _leftRef:
-    _characterId: 3
-    _spriteId: 7
-  _middleRef:
-    _characterId: 0
-    _spriteId: 0
-  _rightRef:
-    _characterId: 5
-    _spriteId: 12
-  _speakingCharacterID: 2
-  _text:
-    _text: "\xC0 personne !<wait=0,25> Aux canettes !<wait=0,25> Y\u2019en a trois,
-      trouvez-les !"
-    _styles: []
-  _moveNextAutomatically: 0
-  _useCustomName: 0
-  _name: 
-  _useCustomDialogProfile: 0
-  _characterDialogProfile: {fileID: 0}
 --- !u!1 &1958901687428136374
 GameObject:
   m_ObjectHideFlags: 0
@@ -2304,6 +2493,69 @@ MonoBehaviour:
   _name: 
   _useCustomDialogProfile: 0
   _characterDialogProfile: {fileID: 0}
+--- !u!1 &2484969770371072948
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3069851580569222047}
+  - component: {fileID: 3266312655152226544}
+  m_Layer: 0
+  m_Name: Recrue Rodolphe Speaking (3)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3069851580569222047
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2484969770371072948}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 3668016273554749753}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3266312655152226544
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2484969770371072948}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bda3114c086f2c47bc6c89832dc4511, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun.Dialogs::DShotgun.Dialogs.DialogFrame
+  _leftRef:
+    _characterId: 3
+    _spriteId: 7
+  _middleRef:
+    _characterId: 0
+    _spriteId: 0
+  _rightRef:
+    _characterId: 5
+    _spriteId: 12
+  _speakingCharacterID: 2
+  _text:
+    _text: " Je suis votre plus grand fan !<wait=0,5> J\u2019ai d\xE9coup\xE9 tous
+      vos articles, j\u2019ai m\xEAme...<wait=0.2>"
+    _styles: []
+  _moveNextAutomatically: 1
+  _useCustomName: 0
+  _name: 
+  _useCustomDialogProfile: 0
+  _characterDialogProfile: {fileID: 0}
 --- !u!1 &2620410417178170284
 GameObject:
   m_ObjectHideFlags: 0
@@ -2528,6 +2780,69 @@ MonoBehaviour:
   _speakingCharacterID: 2
   _text:
     _text: "Cette posture...<wait=0,25> j\u2019en ai des <fear>frissons</fear>."
+    _styles: []
+  _moveNextAutomatically: 0
+  _useCustomName: 0
+  _name: 
+  _useCustomDialogProfile: 0
+  _characterDialogProfile: {fileID: 0}
+--- !u!1 &2826423334479678839
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4315013340024608745}
+  - component: {fileID: 4152588628821599725}
+  m_Layer: 0
+  m_Name: "D\xE9tective Shotgun Speaking (1)"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4315013340024608745
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2826423334479678839}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 3668016273554749753}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4152588628821599725
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2826423334479678839}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bda3114c086f2c47bc6c89832dc4511, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun.Dialogs::DShotgun.Dialogs.DialogFrame
+  _leftRef:
+    _characterId: 3
+    _spriteId: 7
+  _middleRef:
+    _characterId: 0
+    _spriteId: 0
+  _rightRef:
+    _characterId: 5
+    _spriteId: 12
+  _speakingCharacterID: 0
+  _text:
+    _text: "Du calme, petit. <wait=0,25>Y\u2019a un cadavre qui refroidit derri\xE8re
+      toi."
     _styles: []
   _moveNextAutomatically: 0
   _useCustomName: 0
@@ -3628,6 +3943,68 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6a8a3882457b01e438e4a1d24cc811e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: HierarchySequences::HierarchySequences.Sequence
+--- !u!1 &4370160471268583107
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4288928536304704943}
+  - component: {fileID: 2495616510983963543}
+  m_Layer: 0
+  m_Name: "D\xE9tective Shotgun Speaking (3)"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4288928536304704943
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4370160471268583107}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 3668016273554749753}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2495616510983963543
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4370160471268583107}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bda3114c086f2c47bc6c89832dc4511, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun.Dialogs::DShotgun.Dialogs.DialogFrame
+  _leftRef:
+    _characterId: 3
+    _spriteId: 7
+  _middleRef:
+    _characterId: 0
+    _spriteId: 0
+  _rightRef:
+    _characterId: 5
+    _spriteId: 12
+  _speakingCharacterID: 0
+  _text:
+    _text: "... \xC0 qui tu parles, petit ?"
+    _styles: []
+  _moveNextAutomatically: 0
+  _useCustomName: 0
+  _name: 
+  _useCustomDialogProfile: 0
+  _characterDialogProfile: {fileID: 0}
 --- !u!1 &4441111209663321097
 GameObject:
   m_ObjectHideFlags: 0
@@ -4892,6 +5269,69 @@ MonoBehaviour:
   _name: 
   _useCustomDialogProfile: 0
   _characterDialogProfile: {fileID: 0}
+--- !u!1 &5901074629003827278
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7355739440524150814}
+  - component: {fileID: 862078339513518902}
+  m_Layer: 0
+  m_Name: "D\xE9tective Shotgun Speaking"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7355739440524150814
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5901074629003827278}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 3668016273554749753}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &862078339513518902
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5901074629003827278}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bda3114c086f2c47bc6c89832dc4511, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun.Dialogs::DShotgun.Dialogs.DialogFrame
+  _leftRef:
+    _characterId: 3
+    _spriteId: 7
+  _middleRef:
+    _characterId: 0
+    _spriteId: 0
+  _rightRef:
+    _characterId: 5
+    _spriteId: 12
+  _speakingCharacterID: 0
+  _text:
+    _text: "Cartouches de la quincaillerie. <br><wait=0,5>Fin de mois difficile,
+      <wait=0,25>c\u2019\xE9tait \xE7a ou le whisky 10 ans d\u2019\xE2ge."
+    _styles: []
+  _moveNextAutomatically: 0
+  _useCustomName: 0
+  _name: 
+  _useCustomDialogProfile: 0
+  _characterDialogProfile: {fileID: 0}
 --- !u!1 &5971860661929109105
 GameObject:
   m_ObjectHideFlags: 0
@@ -5788,6 +6228,69 @@ MonoBehaviour:
   _name: 
   _useCustomDialogProfile: 0
   _characterDialogProfile: {fileID: 0}
+--- !u!1 &7050929008243933100
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1701720973300012396}
+  - component: {fileID: 2766018885582117370}
+  m_Layer: 0
+  m_Name: Recrue Rodolphe Speaking (6)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1701720973300012396
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7050929008243933100}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 3668016273554749753}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2766018885582117370
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7050929008243933100}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bda3114c086f2c47bc6c89832dc4511, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun.Dialogs::DShotgun.Dialogs.DialogFrame
+  _leftRef:
+    _characterId: 3
+    _spriteId: 7
+  _middleRef:
+    _characterId: 0
+    _spriteId: 0
+  _rightRef:
+    _characterId: 5
+    _spriteId: 12
+  _speakingCharacterID: 2
+  _text:
+    _text: "<whisper>Psst. <wait=0,25>Vous, l\xE0.</whisper><wait=0,5> Oui, <big>VOUS</big>.
+      <wait=0,25><whisper>Celui qui tient la souris."
+    _styles: []
+  _moveNextAutomatically: 0
+  _useCustomName: 0
+  _name: 
+  _useCustomDialogProfile: 0
+  _characterDialogProfile: {fileID: 0}
 --- !u!1 &7060340743499010847
 GameObject:
   m_ObjectHideFlags: 0
@@ -5959,68 +6462,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: HierarchySequences::HierarchySequences.WaitForDuration
   _duration: 1
---- !u!1 &7079268897789295195
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 8605172842453155383}
-  - component: {fileID: 4577368594897731765}
-  m_Layer: 0
-  m_Name: "D\xE9tective Shotgun Speaking"
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &8605172842453155383
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7079268897789295195}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 3668016273554749753}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &4577368594897731765
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7079268897789295195}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4bda3114c086f2c47bc6c89832dc4511, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: DShotgun.Dialogs::DShotgun.Dialogs.DialogFrame
-  _leftRef:
-    _characterId: 3
-    _spriteId: 7
-  _middleRef:
-    _characterId: 0
-    _spriteId: 0
-  _rightRef:
-    _characterId: 5
-    _spriteId: 12
-  _speakingCharacterID: 0
-  _text:
-    _text: "... \xC0 qui tu parles, petit ?"
-    _styles: []
-  _moveNextAutomatically: 0
-  _useCustomName: 0
-  _name: 
-  _useCustomDialogProfile: 0
-  _characterDialogProfile: {fileID: 0}
 --- !u!1 &7142465788183702279
 GameObject:
   m_ObjectHideFlags: 0
@@ -6206,6 +6647,69 @@ MonoBehaviour:
   _name: 
   _useCustomDialogProfile: 0
   _characterDialogProfile: {fileID: 0}
+--- !u!1 &7281026284101937108
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2130783695817343944}
+  - component: {fileID: 6656589174355717065}
+  m_Layer: 0
+  m_Name: "D\xE9tective Shotgun Speaking (2)"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2130783695817343944
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7281026284101937108}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 3668016273554749753}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6656589174355717065
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7281026284101937108}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bda3114c086f2c47bc6c89832dc4511, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun.Dialogs::DShotgun.Dialogs.DialogFrame
+  _leftRef:
+    _characterId: 3
+    _spriteId: 7
+  _middleRef:
+    _characterId: 0
+    _spriteId: 0
+  _rightRef:
+    _characterId: 5
+    _spriteId: 12
+  _speakingCharacterID: 0
+  _text:
+    _text: "Viser ?<wait=0,5> Petit, moi je tire. <wait=0,5><whisper>Viser, c\u2019est
+      pour ceux qui doutent."
+    _styles: []
+  _moveNextAutomatically: 0
+  _useCustomName: 0
+  _name: 
+  _useCustomDialogProfile: 0
+  _characterDialogProfile: {fileID: 0}
 --- !u!1 &7372835477044387593
 GameObject:
   m_ObjectHideFlags: 0
@@ -6349,7 +6853,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: DShotgun::DShotgun.RaiseFlagSequence
   _flag:
     _flagName: Can3_Aimed
---- !u!1 &7991642168655010956
+--- !u!1 &7721154260514159782
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -6357,22 +6861,22 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 7556050487759300180}
-  - component: {fileID: 2677410546687862817}
+  - component: {fileID: 505872042259416732}
+  - component: {fileID: 7475954223806839068}
   m_Layer: 0
-  m_Name: Recrue Rodolphe Speaking
+  m_Name: Recrue Rodolphe Speaking (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &7556050487759300180
+--- !u!4 &505872042259416732
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7991642168655010956}
+  m_GameObject: {fileID: 7721154260514159782}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
@@ -6381,13 +6885,13 @@ Transform:
   m_Children: []
   m_Father: {fileID: 3668016273554749753}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &2677410546687862817
+--- !u!114 &7475954223806839068
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7991642168655010956}
+  m_GameObject: {fileID: 7721154260514159782}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 4bda3114c086f2c47bc6c89832dc4511, type: 3}
@@ -6404,10 +6908,74 @@ MonoBehaviour:
     _spriteId: 12
   _speakingCharacterID: 2
   _text:
-    _text: " Je suis votre plus grand fan !<wait=0,5> J\u2019ai d\xE9coup\xE9 tous
-      vos articles, j\u2019ai m\xEAme..."
+    _text: "Attendez<wait=0,25>.<wait=0,25>.<wait=0,25>. ce canon sci\xE9<wait=0,25>.<wait=0,25>.<wait=0,25>.
+      cette d\xE9gaine<wait=0,25>.<wait=0,25>.<wait=0,25>. "
     _styles: []
-  _moveNextAutomatically: 1
+  _moveNextAutomatically: 0
+  _useCustomName: 0
+  _name: 
+  _useCustomDialogProfile: 0
+  _characterDialogProfile: {fileID: 0}
+--- !u!1 &7852915347077527759
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8066164091791820319}
+  - component: {fileID: 8812114045004838415}
+  m_Layer: 0
+  m_Name: Recrue Rodolphe Speaking (4)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8066164091791820319
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7852915347077527759}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 3668016273554749753}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &8812114045004838415
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7852915347077527759}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bda3114c086f2c47bc6c89832dc4511, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun.Dialogs::DShotgun.Dialogs.DialogFrame
+  _leftRef:
+    _characterId: 3
+    _spriteId: 7
+  _middleRef:
+    _characterId: 0
+    _spriteId: 0
+  _rightRef:
+    _characterId: 5
+    _spriteId: 12
+  _speakingCharacterID: 2
+  _text:
+    _text: "Pardon !<wait=0,5> Juste une faveur... <wait=0,25>Je m\u2019entra\xEEne
+      sur des canettes pendant mes gardes. Vous voudriez bien me montrer votre fameuse
+      vis\xE9e ?"
+    _styles: []
+  _moveNextAutomatically: 0
   _useCustomName: 0
   _name: 
   _useCustomDialogProfile: 0
@@ -7019,6 +7587,68 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6a8a3882457b01e438e4a1d24cc811e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: HierarchySequences::HierarchySequences.Sequence
+--- !u!1 &8431414908881114986
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4434830633239183042}
+  - component: {fileID: 3702021234114992243}
+  m_Layer: 0
+  m_Name: Recrue Rodolphe Speaking (2)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4434830633239183042
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8431414908881114986}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 3668016273554749753}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3702021234114992243
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8431414908881114986}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bda3114c086f2c47bc6c89832dc4511, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun.Dialogs::DShotgun.Dialogs.DialogFrame
+  _leftRef:
+    _characterId: 3
+    _spriteId: 7
+  _middleRef:
+    _characterId: 0
+    _spriteId: 0
+  _rightRef:
+    _characterId: 5
+    _spriteId: 12
+  _speakingCharacterID: 2
+  _text:
+    _text: "<bounce><gold><size=280%>D\xC9TECTIVE SHOTGUN ?!</size>"
+    _styles: []
+  _moveNextAutomatically: 0
+  _useCustomName: 0
+  _name: 
+  _useCustomDialogProfile: 0
+  _characterDialogProfile: {fileID: 0}
 --- !u!1 &8505521687938327404
 GameObject:
   m_ObjectHideFlags: 0
@@ -9052,7 +9682,8 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4428269379884602388, guid: 16dabd287a2c7e770ba1205bfe872ff7, type: 3}
       propertyPath: _text._text
-      value: "\xC7a me rappelle mes d\xE9buts \xE0 l\u2019armurerie du commissariat."
+      value: "\xC7a me rappelle l'armurerie du commissariat. Dix ans sous un n\xE9on,
+        j'ai jamais bronz\xE9."
       objectReference: {fileID: 0}
     - target: {fileID: 5213879731775315226, guid: 16dabd287a2c7e770ba1205bfe872ff7, type: 3}
       propertyPath: m_Name
@@ -10030,8 +10661,8 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5426698295831504770, guid: d8cb2184bb50166da927dc1040341786, type: 3}
       propertyPath: _text._text
-      value: "Heureusement qu\u2019il y a encore des jeunes pour s\u2019engager,
-        <wait=0,5>aucune poubelle ne sera br\xFBl\xE9e dans ce parking ce soir."
+      value: "Heureusement qu'il reste des jeunes pour s'engager. <wait=0,5>Gr\xE2ce
+        \xE0 lui, aucune poubelle ne br\xFBlera ce soir."
       objectReference: {fileID: 0}
     - target: {fileID: 6557361163770288419, guid: d8cb2184bb50166da927dc1040341786, type: 3}
       propertyPath: _left
@@ -10440,6 +11071,15 @@ PrefabInstance:
     m_RemovedGameObjects:
     - {fileID: 1433157615070708882, guid: d8cb2184bb50166da927dc1040341786, type: 3}
     - {fileID: 5568313264035137525, guid: d8cb2184bb50166da927dc1040341786, type: 3}
+    - {fileID: 1047775011544413466, guid: d8cb2184bb50166da927dc1040341786, type: 3}
+    - {fileID: 4180834770840715969, guid: d8cb2184bb50166da927dc1040341786, type: 3}
+    - {fileID: 1618169182906117614, guid: d8cb2184bb50166da927dc1040341786, type: 3}
+    - {fileID: 4131168140903433754, guid: d8cb2184bb50166da927dc1040341786, type: 3}
+    - {fileID: 895256436189159154, guid: d8cb2184bb50166da927dc1040341786, type: 3}
+    - {fileID: 3179697413609304315, guid: d8cb2184bb50166da927dc1040341786, type: 3}
+    - {fileID: 2600887075525696013, guid: d8cb2184bb50166da927dc1040341786, type: 3}
+    - {fileID: 7304080123318615382, guid: d8cb2184bb50166da927dc1040341786, type: 3}
+    - {fileID: 3216418709541387705, guid: d8cb2184bb50166da927dc1040341786, type: 3}
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 8570635131466859891, guid: d8cb2184bb50166da927dc1040341786, type: 3}
       insertIndex: 1
@@ -10448,14 +11088,44 @@ PrefabInstance:
       insertIndex: 2
       addedObject: {fileID: 4636717528264783325}
     - targetCorrespondingSourceObject: {fileID: 6780849652521256020, guid: d8cb2184bb50166da927dc1040341786, type: 3}
+      insertIndex: 0
+      addedObject: {fileID: 602344802908690964}
+    - targetCorrespondingSourceObject: {fileID: 6780849652521256020, guid: d8cb2184bb50166da927dc1040341786, type: 3}
+      insertIndex: 1
+      addedObject: {fileID: 7355739440524150814}
+    - targetCorrespondingSourceObject: {fileID: 6780849652521256020, guid: d8cb2184bb50166da927dc1040341786, type: 3}
+      insertIndex: 2
+      addedObject: {fileID: 505872042259416732}
+    - targetCorrespondingSourceObject: {fileID: 6780849652521256020, guid: d8cb2184bb50166da927dc1040341786, type: 3}
+      insertIndex: 3
+      addedObject: {fileID: 4434830633239183042}
+    - targetCorrespondingSourceObject: {fileID: 6780849652521256020, guid: d8cb2184bb50166da927dc1040341786, type: 3}
       insertIndex: 4
-      addedObject: {fileID: 7556050487759300180}
+      addedObject: {fileID: 3069851580569222047}
+    - targetCorrespondingSourceObject: {fileID: 6780849652521256020, guid: d8cb2184bb50166da927dc1040341786, type: 3}
+      insertIndex: 5
+      addedObject: {fileID: 4315013340024608745}
+    - targetCorrespondingSourceObject: {fileID: 6780849652521256020, guid: d8cb2184bb50166da927dc1040341786, type: 3}
+      insertIndex: 6
+      addedObject: {fileID: 8066164091791820319}
+    - targetCorrespondingSourceObject: {fileID: 6780849652521256020, guid: d8cb2184bb50166da927dc1040341786, type: 3}
+      insertIndex: 7
+      addedObject: {fileID: 2130783695817343944}
+    - targetCorrespondingSourceObject: {fileID: 6780849652521256020, guid: d8cb2184bb50166da927dc1040341786, type: 3}
+      insertIndex: 8
+      addedObject: {fileID: 3290586815956538777}
+    - targetCorrespondingSourceObject: {fileID: 6780849652521256020, guid: d8cb2184bb50166da927dc1040341786, type: 3}
+      insertIndex: 9
+      addedObject: {fileID: 1701720973300012396}
     - targetCorrespondingSourceObject: {fileID: 6780849652521256020, guid: d8cb2184bb50166da927dc1040341786, type: 3}
       insertIndex: 10
-      addedObject: {fileID: 8605172842453155383}
+      addedObject: {fileID: 3996467599033936390}
     - targetCorrespondingSourceObject: {fileID: 6780849652521256020, guid: d8cb2184bb50166da927dc1040341786, type: 3}
       insertIndex: 11
-      addedObject: {fileID: 3256324515330333151}
+      addedObject: {fileID: 4288928536304704943}
+    - targetCorrespondingSourceObject: {fileID: 6780849652521256020, guid: d8cb2184bb50166da927dc1040341786, type: 3}
+      insertIndex: 12
+      addedObject: {fileID: 5889760446161371248}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 6979707265416085668, guid: d8cb2184bb50166da927dc1040341786, type: 3}
       insertIndex: -1

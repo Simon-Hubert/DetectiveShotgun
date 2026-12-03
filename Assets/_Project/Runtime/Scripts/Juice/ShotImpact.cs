@@ -69,6 +69,34 @@ namespace DShotgun
             PlayVfxs(impact, color);
         }
 
+        public void ShootOverride(ShootOverride shootOverrider)
+        {
+            _onShoot?.Invoke();
+
+            Vector3 position = Camera.main.ScreenToWorldPoint(InputReader.PointerPosition);
+            position.z = 0;
+
+            GameObject impact = _pool.GetShotImpact();
+            impact.transform.position = position;
+
+            Color color = Color.white;
+            if (shootOverrider != null)
+            {
+                foreach (IOverrider overrider in shootOverrider.GetComponents<IOverrider>())
+                {
+                    overrider.Override(impact);
+                }
+
+                Sprite sprite = shootOverrider.GetSprite();
+                if (sprite != null)
+                {
+                    color = ReadPixel(shootOverrider.transform, sprite, new Vector3(position.x, position.y, shootOverrider.transform.position.z));
+                }
+            }
+
+            PlayVfxs(impact, color);
+        }
+
         private static Color ReadPixel(SpriteRenderer spriteRenderer, Vector3 worldImpact)
         {
             Sprite sprite = spriteRenderer.sprite;
@@ -83,7 +111,27 @@ namespace DShotgun
             Vector3 localImpact = spriteRenderer.transform.InverseTransformPoint(worldImpact);
             if (spriteRenderer.flipX) localImpact.x = -localImpact.x;
             if (spriteRenderer.flipY) localImpact.y = -localImpact.y;
+            
+            return Read(localImpact, sprite, texture);
+        }
+        
+        private static Color ReadPixel(Transform transformGo, Sprite sp, Vector3 worldImpact)
+        {
+            Sprite sprite = sp;
+            if (sprite == null || sprite.texture == null) return Color.white;
 
+            Texture2D texture = sprite.texture;
+            if (!texture.isReadable)
+            {
+                Debug.Log($"[SHOTIMPACT] Texture {texture.name} is not readable.");
+                return Color.white;
+            }
+            Vector3 localImpact = (transformGo).InverseTransformPoint(worldImpact);
+            return Read(localImpact, sprite, texture);
+        }
+
+        private static Color Read(Vector3 localImpact, Sprite sprite, Texture2D texture)
+        {
             Vector2 inSprite = (Vector2)localImpact * sprite.pixelsPerUnit + sprite.pivot;
             Rect textureRect = sprite.textureRect;
             int centerX = Mathf.FloorToInt(textureRect.x - sprite.textureRectOffset.x + inSprite.x);

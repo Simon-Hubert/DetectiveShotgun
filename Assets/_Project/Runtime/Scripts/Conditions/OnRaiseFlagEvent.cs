@@ -23,6 +23,7 @@ namespace DShotgun
         {
             if (_condition.Evaluate(Blackboard.Instance))
             {
+                Blackboard.OnFlagRaised -= Check;
                 _onConditionTrue?.Invoke();
             }
         }
