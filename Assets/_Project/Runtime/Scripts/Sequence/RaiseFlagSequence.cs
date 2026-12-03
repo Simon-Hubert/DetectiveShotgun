@@ -11,6 +11,7 @@ namespace DShotgun
         protected override async Awaitable OnPlay()
         {
             try {
+                Debug.Log($"Raising flag {_flag.FlagName}");
                 Blackboard.Instance.RaiseFlag(_flag.FlagName);
 
             }
