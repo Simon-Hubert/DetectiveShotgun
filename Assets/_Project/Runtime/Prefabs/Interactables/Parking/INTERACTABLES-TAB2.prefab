@@ -404,8 +404,8 @@ MonoBehaviour:
     _spriteId: 15
   _speakingCharacterID: 2
   _text:
-    _text: "Mort vers 5h. <wait=0,25>Il a pass\xE9 la nuit l\xE0, D\xE9tective. <wait=0,5>Toute
-      la nuit."
+    _text: "Bon je vous fais le point. <br><wait=0,5>Mort vers 5h. <wait=0,25>Il
+      a pass\xE9 la nuit l\xE0 D\xE9tective. <wait=0,5><size=150%>Toute la nuit</size>."
     _styles: []
   _moveNextAutomatically: 0
   _useCustomName: 0
@@ -641,8 +641,8 @@ MonoBehaviour:
     _spriteId: 15
   _speakingCharacterID: 2
   _text:
-    _text: "Mhm, <wait=0,5>on la sent passer celle-ci, <wait=0,5>m\xE9nagez-moi un
-      peu je suis ici depuis un moment d\xE9j\xE0."
+    _text: "<big><fear>Mhm</fear></big>, <wait=0,5>on la sent passer celle-ci, <wait=0,5>m\xE9nagez-moi
+      un peu je suis ici depuis un moment d\xE9j\xE0."
     _styles: []
   _moveNextAutomatically: 0
   _useCustomName: 0
@@ -1240,9 +1240,8 @@ MonoBehaviour:
     _spriteId: 15
   _speakingCharacterID: 0
   _text:
-    _text: "Ahem... <wait=0,5>je me devais bien d\u2019essayer. J\u2019ai horreur
-      de ce, <wait=0,25>vous savez, <wait=0,25>ce d\xE9rangeant sentiment de ne pas
-      tout avoir fait ni essay\xE9 d\u2019int\xE9ragir avec tout le d\xE9cor..."
+    _text: "Ahem... <wait=0,5>Fallait bien que j'essaie. <wait=0,25>J'ai horreur
+      de partir sans avoir tir\xE9 sur tout le d\xE9cor."
     _styles: []
   _moveNextAutomatically: 1
   _useCustomName: 0
@@ -2786,11 +2785,10 @@ MonoBehaviour:
   m_GameObject: {fileID: 3484077646855232715}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 828f8d5d11b1ad2f2b6aad3a8d7db578, type: 3}
+  m_Script: {fileID: 11500000, guid: 030e9ed0bd7d6d239a23037a95df0114, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DShotgun::DShotgun.ShotImpactSpriteProvider
-  _sprite: {fileID: 0}
-  _impactVfxs:
+  m_EditorClassIdentifier: DShotgun::DShotgun.ShotImpactVFXOverride
+  _ref:
   - {fileID: 8926484042661614526, guid: 9d13b2f4db0b96042bb3dfb756d9e25f, type: 3}
 --- !u!1 &3512486533067180439
 GameObject:
@@ -2847,7 +2845,7 @@ MonoBehaviour:
     _spriteId: 15
   _speakingCharacterID: 2
   _text:
-    _text: "<b>C\u2019\xE9tait notre seul t\xE9moin Shotgun !</b>"
+    _text: "<b>Le poisson rouge \xE9tait notre seul t\xE9moin, Shotgun !</b>"
     _styles: []
   _moveNextAutomatically: 0
   _useCustomName: 0
@@ -3525,6 +3523,68 @@ MonoBehaviour:
   m_EditorClassIdentifier: HierarchySequences::HierarchySequences.EnableBehaviour
   _behaviour: {fileID: 0}
   _enabled: 0
+--- !u!1 &4340411068489470105
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7007740600558216835}
+  - component: {fileID: 5430745603724331632}
+  m_Layer: 0
+  m_Name: "L\xE9giste L\xE9onie Speaking (1)"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7007740600558216835
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4340411068489470105}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 333163316296359920}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5430745603724331632
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4340411068489470105}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bda3114c086f2c47bc6c89832dc4511, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun.Dialogs::DShotgun.Dialogs.DialogFrame
+  _leftRef:
+    _characterId: 3
+    _spriteId: 7
+  _middleRef:
+    _characterId: 0
+    _spriteId: 0
+  _rightRef:
+    _characterId: 6
+    _spriteId: 15
+  _speakingCharacterID: 2
+  _text:
+    _text: ".<wait=0.5>.<wait=0.5>. Tenez, je vous le confie pour votre enqu\xEAte."
+    _styles: []
+  _moveNextAutomatically: 0
+  _useCustomName: 0
+  _name: 
+  _useCustomDialogProfile: 0
+  _characterDialogProfile: {fileID: 0}
 --- !u!1 &4370869124116566276
 GameObject:
   m_ObjectHideFlags: 0
@@ -4488,7 +4548,7 @@ MonoBehaviour:
     _spriteId: 15
   _speakingCharacterID: 2
   _text:
-    _text: "Pas le temps pour les formalit\xE9s Shotgun. <wait=0,25>On est sur un
+    _text: "Pas le temps pour les formalit\xE9s Shotgun. <wait=0,40>On est sur un
       potentiel crime encore jamais vu."
     _styles: []
   _moveNextAutomatically: 0
@@ -4542,6 +4602,69 @@ MonoBehaviour:
   m_EditorClassIdentifier: HierarchySequences::HierarchySequences.EnableBehaviour
   _behaviour: {fileID: 0}
   _enabled: 0
+--- !u!1 &5803348233031283214
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6235154144317474160}
+  - component: {fileID: 3341366432285119702}
+  m_Layer: 0
+  m_Name: "L\xE9giste L\xE9onie Speaking (2)"
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6235154144317474160
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5803348233031283214}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 333163316296359920}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3341366432285119702
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5803348233031283214}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bda3114c086f2c47bc6c89832dc4511, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun.Dialogs::DShotgun.Dialogs.DialogFrame
+  _leftRef:
+    _characterId: 3
+    _spriteId: 7
+  _middleRef:
+    _characterId: 0
+    _spriteId: 0
+  _rightRef:
+    _characterId: 6
+    _spriteId: 15
+  _speakingCharacterID: 2
+  _text:
+    _text: Allez y voir la Coutellerie de Damas, je pense que pourriez y trouver
+      de potentiels indices.
+    _styles: []
+  _moveNextAutomatically: 0
+  _useCustomName: 0
+  _name: 
+  _useCustomDialogProfile: 0
+  _characterDialogProfile: {fileID: 0}
 --- !u!1 &5915347360906633449
 GameObject:
   m_ObjectHideFlags: 0
@@ -5828,7 +5951,7 @@ MonoBehaviour:
     _spriteId: 15
   _speakingCharacterID: 0
   _text:
-    _text: "<b>Si on s\u2019en prend m\xEAme aux \xE9piciers maintenant !</b>"
+    _text: "Si on s\u2019en prend m\xEAme aux \xE9piciers maintenant !!!<shake>"
     _styles: []
   _moveNextAutomatically: 0
   _useCustomName: 0
@@ -6429,6 +6552,8 @@ Transform:
   - {fileID: 9219266174547302351}
   - {fileID: 403680338529583780}
   - {fileID: 7670993360847242244}
+  - {fileID: 7007740600558216835}
+  - {fileID: 6235154144317474160}
   - {fileID: 1774637800510772373}
   - {fileID: 295110703664483761}
   m_Father: {fileID: 7971070916916055520}
@@ -6500,8 +6625,9 @@ MonoBehaviour:
     _spriteId: 15
   _speakingCharacterID: 0
   _text:
-    _text: "On est s\xFBr que ce n\u2019est pas la cigarette qui l\u2019a tu\xE9
-      ? <wait=0,5>C\u2019est dangeureux pour la sant\xE9 cette merde."
+    _text: "On est s\xFBr que ce n\u2019est pas <wait=0.5><burst><speed=5><big>LA
+      CIGARETTE</big></speed></burst> qui l\u2019a tu\xE9 ? <wait=0,5>C\u2019est
+      dangeureux pour la sant\xE9 cette merde."
     _styles: []
   _moveNextAutomatically: 0
   _useCustomName: 0
@@ -6967,8 +7093,8 @@ MonoBehaviour:
     _spriteId: 15
   _speakingCharacterID: 0
   _text:
-    _text: "Un plaisir de vous retrouver une fois de plus sur le terrain ma ch\xE8re
-      L\xE9onie."
+    _text: "Un plaisir de vous retrouver une fois de plus sur le terrain <gold>ma
+      ch\xE8re L\xE9onie</gold>."
     _styles: []
   _moveNextAutomatically: 0
   _useCustomName: 0
@@ -7479,11 +7605,10 @@ MonoBehaviour:
   m_GameObject: {fileID: 3821030216351543305}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 828f8d5d11b1ad2f2b6aad3a8d7db578, type: 3}
+  m_Script: {fileID: 11500000, guid: 030e9ed0bd7d6d239a23037a95df0114, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DShotgun::DShotgun.ShotImpactSpriteProvider
-  _sprite: {fileID: 0}
-  _impactVfxs:
+  m_EditorClassIdentifier: DShotgun::DShotgun.ShotImpactVFXOverride
+  _ref:
   - {fileID: 8926484042661614526, guid: cdb350d23bcbe364ba92ea4a7e5f9eb3, type: 3}
   - {fileID: 8926484042661614526, guid: d1eb60a719f45884d96949c54029cfe8, type: 3}
 --- !u!114 &5826040508518238582 stripped
@@ -7885,11 +8010,10 @@ MonoBehaviour:
   m_GameObject: {fileID: 2173829933611807758}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 828f8d5d11b1ad2f2b6aad3a8d7db578, type: 3}
+  m_Script: {fileID: 11500000, guid: 030e9ed0bd7d6d239a23037a95df0114, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DShotgun::DShotgun.ShotImpactSpriteProvider
-  _sprite: {fileID: 0}
-  _impactVfxs:
+  m_EditorClassIdentifier: DShotgun::DShotgun.ShotImpactVFXOverride
+  _ref:
   - {fileID: 8926484042661614526, guid: 2b4ec60e844077148b990d57d3e87b49, type: 3}
 --- !u!114 &2241240816651919247
 MonoBehaviour:
@@ -8010,14 +8134,6 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5335737705027560918, guid: 65715d9ed2bc1652ba027a1c63c604b3, type: 3}
       propertyPath: _impactVfx
-      value: 
-      objectReference: {fileID: 8926484042661614526, guid: 2b4ec60e844077148b990d57d3e87b49, type: 3}
-    - target: {fileID: 5335737705027560918, guid: 65715d9ed2bc1652ba027a1c63c604b3, type: 3}
-      propertyPath: _impactVfxs.Array.size
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 5335737705027560918, guid: 65715d9ed2bc1652ba027a1c63c604b3, type: 3}
-      propertyPath: '_impactVfxs.Array.data[0]'
       value: 
       objectReference: {fileID: 8926484042661614526, guid: 2b4ec60e844077148b990d57d3e87b49, type: 3}
     - target: {fileID: 6616001945095013126, guid: 65715d9ed2bc1652ba027a1c63c604b3, type: 3}
@@ -8409,13 +8525,13 @@ PrefabInstance:
       addedObject: {fileID: 3505337304891184154}
     - targetCorrespondingSourceObject: {fileID: 2060822910918891104, guid: 65715d9ed2bc1652ba027a1c63c604b3, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 4488032184941819972}
-    - targetCorrespondingSourceObject: {fileID: 2060822910918891104, guid: 65715d9ed2bc1652ba027a1c63c604b3, type: 3}
-      insertIndex: -1
       addedObject: {fileID: 5273754550660129793}
     - targetCorrespondingSourceObject: {fileID: 2060822910918891104, guid: 65715d9ed2bc1652ba027a1c63c604b3, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1507472364136694806}
+    - targetCorrespondingSourceObject: {fileID: 2060822910918891104, guid: 65715d9ed2bc1652ba027a1c63c604b3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4488032184941819972}
     - targetCorrespondingSourceObject: {fileID: 2060822910918891104, guid: 65715d9ed2bc1652ba027a1c63c604b3, type: 3}
       insertIndex: -1
       addedObject: {fileID: 7397030736800855748}
@@ -8674,11 +8790,10 @@ MonoBehaviour:
   m_GameObject: {fileID: 5560261701924751196}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 828f8d5d11b1ad2f2b6aad3a8d7db578, type: 3}
+  m_Script: {fileID: 11500000, guid: 030e9ed0bd7d6d239a23037a95df0114, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DShotgun::DShotgun.ShotImpactSpriteProvider
-  _sprite: {fileID: 0}
-  _impactVfxs:
+  m_EditorClassIdentifier: DShotgun::DShotgun.ShotImpactVFXOverride
+  _ref:
   - {fileID: 8926484042661614526, guid: cdb350d23bcbe364ba92ea4a7e5f9eb3, type: 3}
 --- !u!114 &5777243873425648208 stripped
 MonoBehaviour:
@@ -9018,11 +9133,10 @@ MonoBehaviour:
   m_GameObject: {fileID: 678632634110732673}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 828f8d5d11b1ad2f2b6aad3a8d7db578, type: 3}
+  m_Script: {fileID: 11500000, guid: 030e9ed0bd7d6d239a23037a95df0114, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DShotgun::DShotgun.ShotImpactSpriteProvider
-  _sprite: {fileID: 0}
-  _impactVfxs:
+  m_EditorClassIdentifier: DShotgun::DShotgun.ShotImpactVFXOverride
+  _ref:
   - {fileID: 8926484042661614526, guid: 9d13b2f4db0b96042bb3dfb756d9e25f, type: 3}
 --- !u!114 &2080449667855337264 stripped
 MonoBehaviour:
@@ -9254,11 +9368,10 @@ MonoBehaviour:
   m_GameObject: {fileID: 2823470340443054296}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 828f8d5d11b1ad2f2b6aad3a8d7db578, type: 3}
+  m_Script: {fileID: 11500000, guid: 030e9ed0bd7d6d239a23037a95df0114, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: DShotgun::DShotgun.ShotImpactSpriteProvider
-  _sprite: {fileID: 0}
-  _impactVfxs:
+  m_EditorClassIdentifier: DShotgun::DShotgun.ShotImpactVFXOverride
+  _ref:
   - {fileID: 8926484042661614526, guid: 9d13b2f4db0b96042bb3dfb756d9e25f, type: 3}
 --- !u!60 &1521800241302462096
 PolygonCollider2D:
@@ -9390,14 +9503,6 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 21300000, guid: 8559b26a7affecd4384b72ac6d37880c, type: 3}
-    - target: {fileID: 6830530470548733184, guid: 9f2015ec4f3bc5cd5b83f3f15e3c243e, type: 3}
-      propertyPath: _impactVfxs.Array.size
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 6830530470548733184, guid: 9f2015ec4f3bc5cd5b83f3f15e3c243e, type: 3}
-      propertyPath: '_impactVfxs.Array.data[0]'
-      value: 
-      objectReference: {fileID: 8926484042661614526, guid: d1eb60a719f45884d96949c54029cfe8, type: 3}
     - target: {fileID: 8162382127532259278, guid: 9f2015ec4f3bc5cd5b83f3f15e3c243e, type: 3}
       propertyPath: m_LocalPosition.x
       value: 25.79

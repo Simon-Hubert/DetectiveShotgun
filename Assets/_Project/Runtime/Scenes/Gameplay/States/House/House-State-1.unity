@@ -214,56 +214,6 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 1
         m_CallState: 2
---- !u!1 &200972374
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 200972375}
-  - component: {fileID: 200972376}
-  m_Layer: 0
-  m_Name: CommentFrame
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &200972375
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 200972374}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 6.8, y: -1.57, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 2134156147}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &200972376
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 200972374}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1377d340553a30803855780b85012371, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: DShotgun.Dialogs::DShotgun.Dialogs.CommentFrame
-  _name: Detetctive Shotgun
-  _text:
-    _text: "Tant que c\u2019est pas le Commissaire, tout va bien, je suis crev\xE9
-      l\xE0."
-    _styles: []
-  _dialogProfile: {fileID: 11400000, guid: 9452b6d7898d6504db4569b36c47db86, type: 2}
 --- !u!1 &220411744
 GameObject:
   m_ObjectHideFlags: 0
@@ -439,8 +389,11 @@ GameObject:
   - component: {fileID: 360854578}
   - component: {fileID: 360854580}
   - component: {fileID: 360854581}
+  - component: {fileID: 360854586}
   - component: {fileID: 360854582}
   - component: {fileID: 360854584}
+  - component: {fileID: 360854585}
+  - component: {fileID: 360854587}
   m_Layer: 5
   m_Name: Phone
   m_TagString: Untagged
@@ -568,6 +521,18 @@ MonoBehaviour:
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 1656982239}
+        m_TargetAssemblyTypeName: DShotgun.ShotImpact, DShotgun
+        m_MethodName: ShootOverride
+        m_Mode: 2
+        m_Arguments:
+          m_ObjectArgument: {fileID: 360854586}
+          m_ObjectArgumentAssemblyTypeName: DShotgun.ShootOverride, DShotgun
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: 
@@ -753,6 +718,45 @@ MonoBehaviour:
       Data3: -1256289859
       Data4: 1622851328
     Path: event:/SFX/Props/SFX_Phone_Ring_LP
+--- !u!114 &360854585
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 360854574}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 030e9ed0bd7d6d239a23037a95df0114, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun::DShotgun.ShotImpactVFXOverride
+  _ref:
+  - {fileID: 8926484042661614526, guid: cdb350d23bcbe364ba92ea4a7e5f9eb3, type: 3}
+--- !u!114 &360854586
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 360854574}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b54039b6920c8a49a9527e3892e6f61, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun::DShotgun.ShootOverride
+--- !u!114 &360854587
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 360854574}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a4bdcfae61d3479a8b85211c881a5bd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun::DShotgun.ShotImpactSpriteOverride
+  _ref: {fileID: 0}
 --- !u!1 &369212660
 GameObject:
   m_ObjectHideFlags: 0
@@ -1189,6 +1193,17 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 5596344800992167579, guid: 903ae57aa75fd4e8dbdfb131ef1ea8aa, type: 3}
   m_PrefabInstance: {fileID: 762506944}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &762506946 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5978412841767506038, guid: 903ae57aa75fd4e8dbdfb131ef1ea8aa, type: 3}
+  m_PrefabInstance: {fileID: 762506944}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d52afe4aa63f45647a2ed5e8466a7677, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun::DShotgun.PlayerInventory
 --- !u!114 &798737433 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 9029866788232272295, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
@@ -2020,6 +2035,17 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: HierarchySequences::HierarchySequences.WaitForDuration
   _duration: 2.5
+--- !u!114 &1656982239 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 1894346897761404031, guid: 903ae57aa75fd4e8dbdfb131ef1ea8aa, type: 3}
+  m_PrefabInstance: {fileID: 762506944}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 85f7f914ea3c5f851a43a56c8f9ccd80, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun::DShotgun.ShotImpact
 --- !u!1 &1665748003
 GameObject:
   m_ObjectHideFlags: 0
@@ -2702,51 +2728,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: HierarchySequences::HierarchySequences.PlaySequenceAtStart
   _sequence: {fileID: 2083050789}
---- !u!1 &2134156146
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 2134156147}
-  - component: {fileID: 2134156148}
-  m_Layer: 0
-  m_Name: OnAimOnRing
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &2134156147
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2134156146}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 200972375}
-  m_Father: {fileID: 7418589119839522803}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &2134156148
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2134156146}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6a8a3882457b01e438e4a1d24cc811e9, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: HierarchySequences::HierarchySequences.Sequence
 --- !u!1 &2136929848
 GameObject:
   m_ObjectHideFlags: 0
@@ -2802,114 +2783,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 814148226443024958, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
-      propertyPath: m_Name
-      value: Invoke Event with 1 binds
-      objectReference: {fileID: 0}
-    - target: {fileID: 2279698248532147439, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
-      propertyPath: _aimCases.Array.size
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 2279698248532147439, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
-      propertyPath: 'managedReferences[-2]'
-      value: 
-      objectReference: {fileID: 0}
-    - target: {fileID: 2279698248532147439, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
-      propertyPath: _aimCases.Array.data[0]._condition
-      value: 8123194140960489473
-      objectReference: {fileID: 0}
-    - target: {fileID: 2279698248532147439, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
-      propertyPath: _aimCases.Array.data[1]._condition
-      value: 8123194140960489475
-      objectReference: {fileID: 0}
-    - target: {fileID: 2279698248532147439, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
-      propertyPath: 'managedReferences[8123194140960489472]'
-      value: DShotgun DShotgun.FlagCondition
-      objectReference: {fileID: 0}
-    - target: {fileID: 2279698248532147439, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
-      propertyPath: 'managedReferences[8123194140960489473]'
-      value: DShotgun DShotgun.Not
-      objectReference: {fileID: 0}
-    - target: {fileID: 2279698248532147439, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
-      propertyPath: 'managedReferences[8123194140960489474]'
-      value: DShotgun DShotgun.FlagCondition
-      objectReference: {fileID: 0}
-    - target: {fileID: 2279698248532147439, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
-      propertyPath: 'managedReferences[8123194140960489475]'
-      value: DShotgun DShotgun.Always
-      objectReference: {fileID: 0}
-    - target: {fileID: 2279698248532147439, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
-      propertyPath: managedReferences[8123194140960489473]._a
-      value: 8123194140960489474
-      objectReference: {fileID: 0}
-    - target: {fileID: 2279698248532147439, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
-      propertyPath: _onAimed.m_PersistentCalls.m_Calls.Array.size
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 2279698248532147439, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
-      propertyPath: managedReferences[8123194140960489472]._flag._flagName
-      value: 
-      objectReference: {fileID: 0}
-    - target: {fileID: 2279698248532147439, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
-      propertyPath: managedReferences[8123194140960489474]._flag._flagName
-      value: PhoneRinging
-      objectReference: {fileID: 0}
-    - target: {fileID: 2279698248532147439, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
-      propertyPath: _aimCases.Array.data[0]._action.m_PersistentCalls.m_Calls.Array.size
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2279698248532147439, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
-      propertyPath: _aimCases.Array.data[1]._action.m_PersistentCalls.m_Calls.Array.size
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2279698248532147439, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
-      propertyPath: _aimCases.Array.data[0]._action.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2279698248532147439, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
-      propertyPath: _aimCases.Array.data[1]._action.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2279698248532147439, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
-      propertyPath: _aimCases.Array.data[0]._action.m_PersistentCalls.m_Calls.Array.data[0].m_Target
-      value: 
-      objectReference: {fileID: 7418589119839522802}
-    - target: {fileID: 2279698248532147439, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
-      propertyPath: _aimCases.Array.data[1]._action.m_PersistentCalls.m_Calls.Array.data[0].m_Target
-      value: 
-      objectReference: {fileID: 2134156148}
-    - target: {fileID: 2279698248532147439, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
-      propertyPath: _aimCases.Array.data[0]._action.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 2279698248532147439, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
-      propertyPath: _aimCases.Array.data[1]._action.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 2279698248532147439, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
-      propertyPath: _aimCases.Array.data[0]._action.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
-      value: Execute
-      objectReference: {fileID: 0}
-    - target: {fileID: 2279698248532147439, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
-      propertyPath: _aimCases.Array.data[1]._action.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
-      value: Execute
-      objectReference: {fileID: 0}
-    - target: {fileID: 2279698248532147439, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
-      propertyPath: _aimCases.Array.data[0]._action.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: HierarchySequences.Sequence, HierarchySequences
-      objectReference: {fileID: 0}
-    - target: {fileID: 2279698248532147439, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
-      propertyPath: _aimCases.Array.data[1]._action.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: HierarchySequences.Sequence, HierarchySequences
-      objectReference: {fileID: 0}
-    - target: {fileID: 2279698248532147439, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
-      propertyPath: _aimCases.Array.data[0]._action.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
-      value: UnityEngine.Object, UnityEngine
-      objectReference: {fileID: 0}
-    - target: {fileID: 2279698248532147439, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
-      propertyPath: _aimCases.Array.data[1]._action.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
-      value: UnityEngine.Object, UnityEngine
-      objectReference: {fileID: 0}
     - target: {fileID: 5306945967338398399, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -2950,43 +2823,19 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5327066329564228447, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
+      propertyPath: _event.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 762506946}
     - target: {fileID: 7680937904036636248, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
       propertyPath: m_Name
       value: INTERACTABLES
       objectReference: {fileID: 0}
-    - target: {fileID: 8430784559777272812, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
-      propertyPath: _event.m_PersistentCalls.m_Calls.Array.size
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8430784559777272812, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
-      propertyPath: _event.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_BoolArgument
-      value: 0
-      objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects:
-    - {fileID: 814148226443024958, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
-    m_AddedGameObjects:
-    - targetCorrespondingSourceObject: {fileID: 351913942047388147, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
-      insertIndex: 2
-      addedObject: {fileID: 2134156147}
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
---- !u!114 &7418589119839522802 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 9086183929470471331, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
-  m_PrefabInstance: {fileID: 7418589119839522801}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6a8a3882457b01e438e4a1d24cc811e9, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: HierarchySequences::HierarchySequences.Sequence
---- !u!4 &7418589119839522803 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 351913942047388147, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
-  m_PrefabInstance: {fileID: 7418589119839522801}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
