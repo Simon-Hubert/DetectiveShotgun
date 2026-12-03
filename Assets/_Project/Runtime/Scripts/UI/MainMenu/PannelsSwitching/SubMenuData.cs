@@ -1,5 +1,6 @@
 using System;
 using UnityEngine;
+using UnityEngine.Serialization;
 
 namespace DShotgun
 {
@@ -9,7 +10,7 @@ namespace DShotgun
         [SerializeField] private string _label;
         public string Label { get => _label; }
 
-        [SerializeField] private GameObject[] _associatedGameobjects;
-        public GameObject[] AssociatedGameObjects { get => _associatedGameobjects; }
+        [FormerlySerializedAs("_channelLoader")] [SerializeField] private PannelLoader pannelLoader;
+        public PannelLoader PannelLoader { get => pannelLoader; }
     }
 }

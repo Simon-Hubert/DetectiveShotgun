@@ -1,8 +1,6 @@
 using System;
 using HierarchySequences;
 using UnityEngine;
-using UnityEngine.Rendering.Universal;
-using UnityEngine.Serialization;
 
 namespace DShotgun
 {
