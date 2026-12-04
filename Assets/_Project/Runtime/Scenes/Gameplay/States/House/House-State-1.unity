@@ -130,7 +130,7 @@ GameObject:
   - component: {fileID: 61458730}
   - component: {fileID: 61458731}
   m_Layer: 0
-  m_Name: Invoke Event with 4 binds
+  m_Name: Invoke Event with 3 binds
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -166,7 +166,7 @@ MonoBehaviour:
   _event:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1275067103}
+      - m_Target: {fileID: 941058229}
         m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
         m_MethodName: SetActive
         m_Mode: 6
@@ -177,18 +177,6 @@ MonoBehaviour:
           m_FloatArgument: 0
           m_StringArgument: 
           m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 306350817}
-        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
-        m_MethodName: SetActive
-        m_Mode: 6
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 1
         m_CallState: 2
       - m_Target: {fileID: 360854583}
         m_TargetAssemblyTypeName: DShotgun.SetImageAlpha, DShotgun
@@ -214,53 +202,6 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 1
         m_CallState: 2
---- !u!1 &220411744
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 220411745}
-  - component: {fileID: 220411746}
-  m_Layer: 0
-  m_Name: ZoomSequence
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &220411745
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 220411744}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 891393289}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &220411746
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 220411744}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7a2fb4507053a07b79e8ea4ad36539d0, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: DShotgun::DShotgun.ZoomSequence
-  _camera: {fileID: 1895697950}
-  _duration: 2.75
-  _targetPPU: 175
 --- !u!1 &223006363
 GameObject:
   m_ObjectHideFlags: 0
@@ -369,11 +310,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: DShotgun::DShotgun.RaiseFlagSequence
   _flag:
     _flagName: PhoneRinging
---- !u!1 &306350817 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 8432430916201754468, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
-  m_PrefabInstance: {fileID: 7418589119839522801}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &360854574
 GameObject:
   m_ObjectHideFlags: 0
@@ -417,7 +353,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -357, y: -86}
+  m_AnchoredPosition: {x: -467.9, y: -86}
   m_SizeDelta: {x: 703, y: 256}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &360854576
@@ -614,6 +550,18 @@ MonoBehaviour:
       - m_Target: {fileID: 2068244361}
         m_TargetAssemblyTypeName: DShotgun.Dialogs.PausableSequencer, DShotgun.Dialogs
         m_MethodName: StopExecution
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 360854581}
+        m_TargetAssemblyTypeName: DShotgun.PhoneAnimation, DShotgun
+        m_MethodName: StartRing
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -891,9 +839,6 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 61458730}
-  - {fileID: 1904947867}
-  - {fileID: 891393289}
-  - {fileID: 658515076}
   m_Father: {fileID: 369212661}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &441319364
@@ -903,7 +848,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 441319362}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 6a8a3882457b01e438e4a1d24cc811e9, type: 3}
   m_Name: 
@@ -1000,7 +945,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 441319363}
+  m_Father: {fileID: 731407885}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &658515077
 MonoBehaviour:
@@ -1112,6 +1057,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 658515076}
   - {fileID: 1035281197}
   - {fileID: 1895937864}
   - {fileID: 2136929849}
@@ -1275,8 +1221,8 @@ MonoBehaviour:
   _moveNextAutomatically: 0
   _useCustomName: 1
   _name: Commissaire Thompson
-  _useCustomDialogProfile: 0
-  _characterDialogProfile: {fileID: 0}
+  _useCustomDialogProfile: 1
+  _characterDialogProfile: {fileID: 11400000, guid: a47b7a692486fed44a404172eadef096, type: 2}
 --- !u!1 &868074038
 GameObject:
   m_ObjectHideFlags: 0
@@ -1368,53 +1314,11 @@ SpriteMask:
   m_IsCustomRangeActive: 0
   m_SpriteSortPoint: 0
   m_MaskSource: 0
---- !u!1 &891393288
+--- !u!1 &941058229 stripped
 GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
+  m_CorrespondingSourceObject: {fileID: 4111450728305784397, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
+  m_PrefabInstance: {fileID: 7418589119839522801}
   m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 891393289}
-  - component: {fileID: 891393290}
-  m_Layer: 0
-  m_Name: ParallelSequence
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &891393289
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 891393288}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 1665748004}
-  - {fileID: 220411745}
-  m_Father: {fileID: 441319363}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &891393290
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 891393288}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a8c3be5f601da1748aae65036c9a1111, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: HierarchySequences::HierarchySequences.ParallelSequence
-  _duration: 2.75
 --- !u!1 &1035281196
 GameObject:
   m_ObjectHideFlags: 0
@@ -1821,11 +1725,6 @@ MonoBehaviour:
   _name: Commissaire Thompson
   _useCustomDialogProfile: 0
   _characterDialogProfile: {fileID: 0}
---- !u!1 &1275067103 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 1904918300718249547, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
-  m_PrefabInstance: {fileID: 7418589119839522801}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1300856842
 GameObject:
   m_ObjectHideFlags: 0
@@ -2046,53 +1945,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 85f7f914ea3c5f851a43a56c8f9ccd80, type: 3}
   m_Name: 
   m_EditorClassIdentifier: DShotgun::DShotgun.ShotImpact
---- !u!1 &1665748003
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1665748004}
-  - component: {fileID: 1665748005}
-  m_Layer: 0
-  m_Name: MoveObjectSequence
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1665748004
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1665748003}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 891393289}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1665748005
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1665748003}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6cfd64fa394478b55b4cd8476bc0c78c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: DShotgun::DShotgun.MoveObjectSequence
-  _object: {fileID: 762506945}
-  _duration: 2.75
-  _targetPos: {x: 0, y: -1.5}
 --- !u!1 &1783289440
 GameObject:
   m_ObjectHideFlags: 0
@@ -2266,8 +2118,8 @@ MonoBehaviour:
   _moveNextAutomatically: 0
   _useCustomName: 1
   _name: Commissaire Thompson
-  _useCustomDialogProfile: 0
-  _characterDialogProfile: {fileID: 0}
+  _useCustomDialogProfile: 1
+  _characterDialogProfile: {fileID: 11400000, guid: a47b7a692486fed44a404172eadef096, type: 2}
 --- !u!1 &1854661495
 GameObject:
   m_ObjectHideFlags: 0
@@ -2438,57 +2290,12 @@ MonoBehaviour:
       bouteilles de whisky tranquillement de temps en temps..."
     _styles: []
   _dialogProfile: {fileID: 11400000, guid: 9452b6d7898d6504db4569b36c47db86, type: 2}
---- !u!1 &1904947866
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1904947867}
-  - component: {fileID: 1904947868}
-  m_Layer: 0
-  m_Name: Wait for 15 sec
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1904947867
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1904947866}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 441319363}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1904947868
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1904947866}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1129c48e53f61f24889a822b21214186, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: HierarchySequences::HierarchySequences.WaitForDuration
-  _duration: 15
 --- !u!114 &1906576981 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 7644513070283485551, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
   m_PrefabInstance: {fileID: 7418589119839522801}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
+  m_GameObject: {fileID: 941058229}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 0ededc4abd453ed0995c54366c885153, type: 3}
@@ -2571,8 +2378,8 @@ MonoBehaviour:
   _moveNextAutomatically: 0
   _useCustomName: 1
   _name: Commissaire Thompson
-  _useCustomDialogProfile: 0
-  _characterDialogProfile: {fileID: 0}
+  _useCustomDialogProfile: 1
+  _characterDialogProfile: {fileID: 11400000, guid: a47b7a692486fed44a404172eadef096, type: 2}
 --- !u!4 &1934636060
 Transform:
   m_ObjectHideFlags: 0

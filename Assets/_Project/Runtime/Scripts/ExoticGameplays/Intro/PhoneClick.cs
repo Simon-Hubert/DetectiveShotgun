@@ -1,5 +1,3 @@
-#define PHONE_STOP
-
 using System;
 using NaughtyAttributes;
 using UnityEngine;
@@ -125,6 +123,7 @@ namespace DShotgun
                 _firstClick = true;
                 _simulated = false;
                 transform.position = _originalPos;
+                transform.rotation = Quaternion.Euler(0, 0, 0);
             }
             catch(Exception e)
             {
