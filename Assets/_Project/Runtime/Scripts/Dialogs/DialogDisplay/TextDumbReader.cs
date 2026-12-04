@@ -125,12 +125,26 @@ namespace DShotgun.Dialogs
 
         private string RemoveCustomTags(string a_text) {
             StringBuilder result = new StringBuilder();
+            string defaultColor = "#" + ColorUtility.ToHtmlStringRGB(_textBox.color);
+            string textColor = defaultColor;
             for (int i = 0; i < a_text.Length; i++) {
                 if (a_text[i] == '<') {
                     int end = a_text.IndexOf('>', i);
-                    if (end >= 0 && FindCustomTag(a_text.Substring(i, end - i + 1)) != null) {
-                        i = end;
-                        continue;
+                    if (end >= 0) {
+                        string tag = a_text.Substring(i, end - i + 1);
+                        if (FindCustomTag(tag) != null) {
+                            i = end;
+                            continue;
+                        }
+
+                        if (tag.StartsWith("<color=")) textColor = tag.Substring(7, tag.Length - 8);
+                        else if (tag == "</color>") textColor = defaultColor;
+                        else if (tag.StartsWith("<palette")) {
+                            // <gold> : le reflet part de la couleur actuelle du texte
+                            result.Append(tag.Replace("TEXTCOLOR", textColor));
+                            i = end;
+                            continue;
+                        }
                     }
                 }
                 result.Append(a_text[i]);

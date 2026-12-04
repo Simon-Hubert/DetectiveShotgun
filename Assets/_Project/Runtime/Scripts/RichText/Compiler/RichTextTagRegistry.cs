@@ -50,8 +50,8 @@ namespace DShotgun.RichText
             registry.Register(new DialogueTag("charanim", TagClosing.None, DialogueValueKind.Text, previewOpen: DialogueTag.Marker("animation {0}"), runtimeSupported: false));
             registry.Register(new DialogueTag("burst", TagClosing.Optional, DialogueValueKind.None,
                 runtimeOpen: "<+grow start=(3,3,3) d=0.12 crv=easeoutquad>", runtimeClose: "</+grow>"));
-            registry.Register(new DialogueTag("gold", TagClosing.Optional, DialogueValueKind.None, "<color=#FFD700>", "</color>",
-                runtimeOpen: "<palette colors=#FFD700;#FFF4B0;#C9971C;#FFE27A>", runtimeClose: "</palette>"));
+            registry.Register(new DialogueTag("gold", TagClosing.Optional, DialogueValueKind.None,
+                runtimeOpen: "<palette colors=TEXTCOLOR;TEXTCOLOR;TEXTCOLOR;TEXTCOLOR;#D9D9D9;TEXTCOLOR;TEXTCOLOR;TEXTCOLOR>", runtimeClose: "</palette>"));
             registry.Register(new DialogueTag("bounce", TagClosing.Optional, DialogueValueKind.None,
                 runtimeOpen: "<+move start=o:(0,25,0) d=0.45 crv=easeoutbounce>", runtimeClose: "</+move>"));
             registry.Register(new DialogueTag("fear", TagClosing.Optional, DialogueValueKind.None,
@@ -61,7 +61,7 @@ namespace DShotgun.RichText
             // --- Raccourcis : écrits avec des balises TMP, donc déjà fonctionnels
             registry.Register(new ExpandedTag("big", (size, "200%")));
             registry.Register(new ExpandedTag("huge", (size, "300%")));
-            registry.Register(new ExpandedTag("whisper", (size, "80%"), (color, "grey"), (italic, null)));
+            registry.Register(new ExpandedTag("whisper", (size, "80%"), (italic, null)));
 
             return registry;
         }
