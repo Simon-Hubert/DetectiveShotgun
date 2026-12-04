@@ -1,4 +1,5 @@
 using System;
+using DShotgun;
 using NaughtyAttributes;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -16,6 +17,11 @@ public class FollowMouse : MonoBehaviour
     [SerializeField, ReadOnly] private int _index;
     [SerializeField] private Image _spriteRenderer;
     
+    [Header("Reload")]
+    [SerializeField] private Animator _animator;
+    private static readonly int IS_OPEN = Animator.StringToHash("IsOpen");
+    private static readonly int CLOSED_STATE = Animator.StringToHash("Closed");
+
     [Header("Threshold")]
     [SerializeField, Min(1)] private int _widthThreshold = 11;
     [SerializeField] private bool _invertWidth = false;
@@ -44,12 +50,26 @@ public class FollowMouse : MonoBehaviour
     [SerializeField] private bool _showTest;
     [SerializeField] private Transform _test;
 
+    private void OnEnable()
+    {
+        DropArea.OnItemApproach += Open;
+        DropArea.OnItemLeave += Close;
+    }
+
+    private void OnDisable()
+    {
+        DropArea.OnItemApproach -= Open;
+        DropArea.OnItemLeave -= Close;
+    }
+
+    private void Open() => _animator.SetBool(IS_OPEN, true);
+    private void Close() => _animator.SetBool(IS_OPEN, false);
+
     private void Start()
     {
         _test.gameObject.SetActive(_showTest);
     }
-
-    void Update()
+    void LateUpdate()
     {
         Vector2 mousePos = Mouse.current.position.ReadValue();
         
@@ -91,6 +111,7 @@ public class FollowMouse : MonoBehaviour
         
         // Debug.Log($"angle: {angle} | middle angle: {_rotationThreshold[Mathf.FloorToInt(_rotationThreshold.Length / 2)]}");
         //Debug.Log($"Sprite List Position (x: {j} | y: {i} | Index: {spriteIndex:D3})");
+        if (_animator.GetCurrentAnimatorStateInfo(0).shortNameHash != CLOSED_STATE) return;
         if (spriteIndex >= 0 && spriteIndex < _spriteList.Length) _spriteRenderer.sprite = _spriteList[spriteIndex];
     }
 
