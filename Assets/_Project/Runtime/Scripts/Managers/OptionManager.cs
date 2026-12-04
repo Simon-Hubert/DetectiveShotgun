@@ -64,6 +64,8 @@ namespace DShotgun
             }
             
             instance = this;
+            
+            DontDestroyOnLoad(gameObject);
         }
 
         public void SetAccessFont(string label) {

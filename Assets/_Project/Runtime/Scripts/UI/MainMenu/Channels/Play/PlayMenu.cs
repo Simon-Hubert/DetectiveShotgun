@@ -1,35 +1,24 @@
 using HierarchySequences;
 using UnityEngine;
+using UnityEngine.Events;
 
 namespace DShotgun
 {
     public class PlayMenu : MonoBehaviour
     {
         [Header("Play")]
-        [SerializeField] private GameObject[] _hideAtPlay;
-        [SerializeField] private Sequence _startSequence;
+        public UnityEvent OnButtonPlay;
 
         [Header("Quit")]
-        [SerializeField] private GameObject[] _hideAtQuit;
-        [SerializeField] private GameObject _staticVideo;
+        public UnityEvent OnButtonQuit;
         [SerializeField] private float _waitBeforeQuit = 2.0f;
 
         public void PlayGame() {
-            foreach (var item in _hideAtPlay) {
-                if (item) {
-                    item.SetActive(false);
-                }
-            }
-            _startSequence.Execute();
+            OnButtonPlay?.Invoke();
         }
         
         public void QuitGame() {
-            _staticVideo.SetActive(true);
-            foreach (var item in _hideAtQuit) {
-                if (item) {
-                    item.SetActive(false);
-                }
-            }
+            OnButtonQuit?.Invoke();
             
             _ = QuitGameAsync();
         }

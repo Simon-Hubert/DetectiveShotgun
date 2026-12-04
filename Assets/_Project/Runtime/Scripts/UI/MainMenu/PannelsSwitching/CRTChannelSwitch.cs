@@ -1,8 +1,4 @@
-using System;
-using NaughtyAttributes;
-using TMPro;
 using UnityEngine;
-using UnityEngine.UI;
 
 namespace DShotgun
 {

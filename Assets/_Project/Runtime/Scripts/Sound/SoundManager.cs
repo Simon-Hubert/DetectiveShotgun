@@ -68,6 +68,8 @@ namespace DShotgun.Sound
             }
             
             instance = this;
+            
+            DontDestroyOnLoad(gameObject);
         }
         private void Start() {
             _masterBus = RuntimeManager.GetBus("bus:/");

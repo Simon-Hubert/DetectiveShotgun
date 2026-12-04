@@ -11,6 +11,8 @@ namespace DShotgun
         [Space(10)]
         [SerializeField] private Transform _target;
         [SerializeField] private bool _changePos, _changeRot, _changeScale;
+        [Space(10)]
+        [SerializeField] private AnimationCurve _curve;
 
         private float _savedPosZ;
 
@@ -31,7 +33,7 @@ namespace DShotgun
                 while (t < _duration) {
                     await Awaitable.NextFrameAsync();
                     t += Time.deltaTime;
-                    float p = t / _duration;
+                    float p = _curve.Evaluate(t / _duration);
                     
                     Vector3 newScale = _changeScale ? Vector3.Lerp(currentScale, _target.localScale, p) : currentScale;
                     _object.transform.localScale = new Vector3(newScale.x, newScale.y, newScale.z);

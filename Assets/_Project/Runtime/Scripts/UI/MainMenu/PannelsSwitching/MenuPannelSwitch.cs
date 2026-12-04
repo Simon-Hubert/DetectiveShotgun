@@ -3,7 +3,7 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 using NaughtyAttributes;
-using UnityEngine.Serialization;
+using UnityEngine.Events;
 
 namespace DShotgun
 {
@@ -16,6 +16,10 @@ namespace DShotgun
         [SerializeField] protected TextMeshProUGUI _pannelText;
         protected string SetPannelLabel { set => _pannelText.text = value.ToUpper(); }
         [SerializeField] protected Button _nextpannel, _previousPannel;
+        
+        [Header("Events")]
+        public UnityEvent OnSwitchStart;
+        public UnityEvent OnSwitchEnd;
 
         
         protected virtual void Start() {
@@ -38,6 +42,8 @@ namespace DShotgun
         protected virtual async Awaitable SwitchChannel(int a_index) {
             if (a_index == _index || a_index < 0 || a_index >= _pannelList.Length) return;
             if (_pannelList.Length <= 1) return;
+            
+            OnSwitchStart?.Invoke();
 
             _nextpannel.interactable = false;
             _previousPannel.interactable = false;
@@ -49,6 +55,8 @@ namespace DShotgun
             _nextpannel.interactable = true;
             _previousPannel.interactable = true;
             _pannelList[_index].PannelLoader.ActivateAndShow();
+            
+            OnSwitchEnd?.Invoke();
         }
         
         public void Next() {

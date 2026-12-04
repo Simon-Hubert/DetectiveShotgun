@@ -516,7 +516,7 @@ VideoPlayer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2348290626867571115}
   m_Enabled: 1
-  m_VideoClip: {fileID: 32900000, guid: 7ae677544ac3918489695ebe17ed61a8, type: 3}
+  m_VideoClip: {fileID: 32900000, guid: 8b27d9a1f75212d04bd59d80486eeee4, type: 3}
   m_TargetCameraAlpha: 1
   m_TargetCamera3DLayout: 0
   m_TargetCamera: {fileID: 0}
@@ -673,6 +673,7 @@ GameObject:
   - component: {fileID: 2063377885453794432}
   - component: {fileID: 8953374831533027761}
   - component: {fileID: 7990065931584201025}
+  - component: {fileID: 7918546211732463033}
   m_Layer: 5
   m_Name: StaticVideo
   m_TagString: Untagged
@@ -742,7 +743,7 @@ VideoPlayer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3719023679264703398}
   m_Enabled: 1
-  m_VideoClip: {fileID: 32900000, guid: 9812b2a0553a2a148a4b363d009c16a1, type: 3}
+  m_VideoClip: {fileID: 32900000, guid: 37d0d646f76d996c381dd3e5bef5dc47, type: 3}
   m_TargetCameraAlpha: 1
   m_TargetCamera3DLayout: 0
   m_TargetCamera: {fileID: 0}
@@ -756,20 +757,49 @@ VideoPlayer:
   m_TimeUpdateMode: 2
   m_PlaybackSpeed: 1
   m_AudioOutputMode: 2
-  m_TargetAudioSources:
-  - {fileID: 0}
-  m_DirectAudioVolumes:
-  - 1
+  m_TargetAudioSources: []
+  m_DirectAudioVolumes: []
   m_Url: 
-  m_EnabledAudioTracks: 01
-  m_DirectAudioMutes: 00
-  m_ControlledAudioTrackCount: 1
+  m_EnabledAudioTracks: 
+  m_DirectAudioMutes: 
+  m_ControlledAudioTrackCount: 0
   m_PlayOnAwake: 1
   m_SkipOnDrop: 1
   m_Looping: 1
   m_WaitForFirstFrame: 1
   m_FrameReadyEventEnabled: 0
   m_VideoShaders: []
+--- !u!114 &7918546211732463033
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3719023679264703398}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioEventEmitter
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 1827169445
+      Data2: 1266417536
+      Data3: -1037036136
+      Data4: -48309749
+    Path: event:/UI/UI_Static_Noise_LP
+  Event: 
+  EventPlayTrigger: 11
+  EventStopTrigger: 12
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
 --- !u!1 &3893990356438686871
 GameObject:
   m_ObjectHideFlags: 0
@@ -977,6 +1007,73 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!1 &4322986271585289939
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6462360540066700644}
+  - component: {fileID: 6391378526296863987}
+  m_Layer: 5
+  m_Name: VHSEjectSound
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &6462360540066700644
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4322986271585289939}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1580784117630395540}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &6391378526296863987
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4322986271585289939}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioEventEmitter
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: -351010039
+      Data2: 1295794570
+      Data3: 123113649
+      Data4: 1600873599
+    Path: event:/SFX/TV/SFX_VHS_Eject_OS
+  Event: 
+  EventPlayTrigger: 0
+  EventStopTrigger: 0
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20
 --- !u!1 &4433387643805254060
 GameObject:
   m_ObjectHideFlags: 0
@@ -1005,8 +1102,8 @@ Transform:
   m_GameObject: {fileID: 4433387643805254060}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 0.7071068, z: -0.7071068, w: 0}
-  m_LocalPosition: {x: -0.43, y: 0.1452, z: 0}
-  m_LocalScale: {x: 1.12724, y: 0.7214349, z: 0.8943847}
+  m_LocalPosition: {x: 0.04, y: 0, z: 9e-15}
+  m_LocalScale: {x: 1.12716, y: 0.7213837, z: 0.8943212}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 4824051869782180579}
@@ -1128,6 +1225,164 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: -292}
   m_SizeDelta: {x: -60, y: 1350}
   m_Pivot: {x: 0.5, y: 1}
+--- !u!1 &4820424443622113796
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6542671635558842175}
+  - component: {fileID: 8194885339221613597}
+  - component: {fileID: 631281283338039067}
+  - component: {fileID: 2813086712658860861}
+  m_Layer: 5
+  m_Name: VHSTimer
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &6542671635558842175
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4820424443622113796}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1580784117630395540}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0}
+  m_AnchorMax: {x: 0.5, y: 0}
+  m_AnchoredPosition: {x: 0, y: 98}
+  m_SizeDelta: {x: 400, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!222 &8194885339221613597
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4820424443622113796}
+  m_CullTransparentMesh: 1
+--- !u!114 &631281283338039067
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4820424443622113796}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 410e7fe2f4f1951948591fd0d488e0f9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun::DShotgun.FalseVideoTimer
+  _timerText: {fileID: 2813086712658860861}
+  _multiplier: 1
+  _count: 0
+  _seconds: 0
+  _minutes: 0
+  _hours: 0
+  _isCounting: 0
+  _show: 1
+--- !u!114 &2813086712658860861
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4820424443622113796}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: 00:00:00
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 97fa10c36f8352644a7e35f4450cc905, type: 2}
+  m_sharedMaterial: {fileID: -3860123641620033394, guid: 97fa10c36f8352644a7e35f4450cc905, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 80
+  m_fontSizeBase: 80
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 0
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 0
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656b
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
 --- !u!1 &4822165472657872430
 GameObject:
   m_ObjectHideFlags: 0
@@ -1657,8 +1912,29 @@ MonoBehaviour:
   m_EditorClassIdentifier: DShotgun.Sound::DShotgun.Sound.OptionVolumeMenu
   _generalVolume: {fileID: 3112802486360936445}
   _sfxVolume: {fileID: 6778175475046177652}
+  _sfxSound:
+    Guid:
+      Data1: 865811774
+      Data2: 1305412798
+      Data3: -2096187225
+      Data4: 1374600754
+    Path: event:/SFX/SFX_Shotgun_Shoot_OS
   _uiVolume: {fileID: 6753442367861051308}
+  _uiSound:
+    Guid:
+      Data1: -1935911069
+      Data2: 1274463028
+      Data3: -514664260
+      Data4: 884305160
+    Path: event:/UI/Writing/UI_Typewriter_Click_OS
   _musicVolume: {fileID: 6215990367526483853}
+  _musicSound:
+    Guid:
+      Data1: -1311614394
+      Data2: 1173424865
+      Data3: 374237570
+      Data4: -147419312
+    Path: event:/Music/MUS_Sound_Test_OS
 --- !u!114 &2441579205001204508
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2152,6 +2428,12 @@ MonoBehaviour:
   _pannelText: {fileID: 8167131921707150438}
   _nextpannel: {fileID: 518188288891871181}
   _previousPannel: {fileID: 2813710649976320395}
+  OnSwitchStart:
+    m_PersistentCalls:
+      m_Calls: []
+  OnSwitchEnd:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &6026195765261307617
 GameObject:
   m_ObjectHideFlags: 0
@@ -2317,6 +2599,12 @@ MonoBehaviour:
   _pannelText: {fileID: 564428174600221388}
   _nextpannel: {fileID: 8789965330291832888}
   _previousPannel: {fileID: 3060895255528547881}
+  OnSwitchStart:
+    m_PersistentCalls:
+      m_Calls: []
+  OnSwitchEnd:
+    m_PersistentCalls:
+      m_Calls: []
   _waitBetweenChannels: 1
   _staticVideo: {fileID: 3719023679264703398}
 --- !u!1 &6279954925600361171
@@ -2702,7 +2990,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 7052924386663731940}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 4606078851658263455}
+        m_TargetAssemblyTypeName: DShotgun.PlayMenu, DShotgun
+        m_MethodName: QuitGame
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!1 &7398129838918837266
 GameObject:
   m_ObjectHideFlags: 0
@@ -3256,7 +3556,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 2589576690451575585}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 4606078851658263455}
+        m_TargetAssemblyTypeName: DShotgun.PlayMenu, DShotgun
+        m_MethodName: PlayGame
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!1 &8253489859777915296
 GameObject:
   m_ObjectHideFlags: 0
@@ -3420,6 +3732,8 @@ RectTransform:
   - {fileID: 4989265567014680174}
   - {fileID: 748524158704315439}
   - {fileID: 6563153806679914299}
+  - {fileID: 6542671635558842175}
+  - {fileID: 6462360540066700644}
   m_Father: {fileID: 5850307157389529294}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -3443,7 +3757,7 @@ MonoBehaviour:
   - {fileID: 7574394828953102461}
   - {fileID: 3893990356438686871}
   - {fileID: 6026195765261307617}
-  - {fileID: 0}
+  - {fileID: 4820424443622113796}
   _associatedVideos: []
   _associatedGameobjectsAtShow: []
 --- !u!114 &4606078851658263455
@@ -3458,10 +3772,72 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5e3e2fb718777cc45991a8c9b3201d6d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: DShotgun::DShotgun.PlayMenu
-  _hideAtPlay:
-  - {fileID: 6026195765261307617}
-  - {fileID: 6797869399429133755}
-  _staticVideo: {fileID: 3719023679264703398}
+  OnButtonPlay:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 6026195765261307617}
+        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+        m_MethodName: SetActive
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: HierarchySequences.Sequence, HierarchySequences
+        m_MethodName: Execute
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  OnButtonQuit:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 3719023679264703398}
+        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+        m_MethodName: SetActive
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 1
+        m_CallState: 2
+      - m_Target: {fileID: 6797869399429133755}
+        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
+        m_MethodName: SetActive
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 6391378526296863987}
+        m_TargetAssemblyTypeName: FMODUnity.StudioEventEmitter, FMODUnity
+        m_MethodName: Play
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   _waitBeforeQuit: 2
 --- !u!1 &8596527388569543922
 GameObject:
@@ -3911,13 +4287,43 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 7032466274795007167}
+    - target: {fileID: 93083686896945021, guid: 378c6243d39e56a4db719a7409da182b, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: ReadSpeedPlus
+      objectReference: {fileID: 0}
+    - target: {fileID: 400413126081339856, guid: 378c6243d39e56a4db719a7409da182b, type: 3}
+      propertyPath: m_text
+      value: '1.0
+
+'
+      objectReference: {fileID: 0}
     - target: {fileID: 1962192456961040329, guid: 378c6243d39e56a4db719a7409da182b, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 7032466274795007167}
+    - target: {fileID: 1962192456961040329, guid: 378c6243d39e56a4db719a7409da182b, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: ReadSpeedMinus
+      objectReference: {fileID: 0}
+    - target: {fileID: 2723815851058932655, guid: 378c6243d39e56a4db719a7409da182b, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 150
+      objectReference: {fileID: 0}
     - target: {fileID: 2734025418381370035, guid: 378c6243d39e56a4db719a7409da182b, type: 3}
       propertyPath: m_Name
       value: Option_ReadSpeed
+      objectReference: {fileID: 0}
+    - target: {fileID: 5997079910813298444, guid: 378c6243d39e56a4db719a7409da182b, type: 3}
+      propertyPath: m_text
+      value: Vitesse de lecture
+      objectReference: {fileID: 0}
+    - target: {fileID: 5997079910813298444, guid: 378c6243d39e56a4db719a7409da182b, type: 3}
+      propertyPath: m_fontSize
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 7613345880023532158, guid: 378c6243d39e56a4db719a7409da182b, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 520
       objectReference: {fileID: 0}
     - target: {fileID: 8445436857910819746, guid: 378c6243d39e56a4db719a7409da182b, type: 3}
       propertyPath: m_Pivot.x
@@ -4570,6 +4976,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 3576029417970478736}
     m_Modifications:
+    - target: {fileID: 295597888704542077, guid: a0a7d5a01830c844b967aa000b667cda, type: 3}
+      propertyPath: m_text
+      value: Passage Auto. du Texte
+      objectReference: {fileID: 0}
     - target: {fileID: 1270561482265062768, guid: a0a7d5a01830c844b967aa000b667cda, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -4658,6 +5068,10 @@ PrefabInstance:
       propertyPath: onValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 7032466274795007167}
+    - target: {fileID: 7037679655506905899, guid: a0a7d5a01830c844b967aa000b667cda, type: 3}
+      propertyPath: onValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: AutoSkipToggle
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
