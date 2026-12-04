@@ -9,6 +9,9 @@ namespace DShotgun
         [SerializeField, Scene] private int _dontDestroyScene;
         
         private void Awake() {
+            Cursor.visible = true;
+            
+            if (OptionManager.instance) return;
             SceneManager.LoadScene(_dontDestroyScene, LoadSceneMode.Additive);
             
             Destroy(gameObject);
