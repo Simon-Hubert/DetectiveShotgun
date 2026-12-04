@@ -8,7 +8,7 @@ namespace DShotgun.Dialogs
         protected override CustomTagsType Type { get => CustomTagsType.InstructionTag; }
 
         public override void ChangeInstructionValue(string a_tag, ref TextInstruction a_instruction) {
-            a_instruction.pass = true;
+            a_instruction.pass = OptionManager.instance.AutoSkipActivated;
         }
     }
 }

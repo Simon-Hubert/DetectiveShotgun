@@ -180,6 +180,7 @@ namespace DShotgun.Dialogs
             try {
                 Image img = GetCharaImg(a_pos);
                 GetCharaTrigr(a_pos).enabled = a_isSpeaker;
+                img.raycastTarget = a_isSpeaker;
                 
                 
                 if (a_sprite == null) {

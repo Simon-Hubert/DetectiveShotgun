@@ -2,7 +2,7 @@
 <objects serializationModel="Studio.02.03.00">
 	<object class="Event" id="{142be4c3-e08a-48a1-987b-22f41b266532}">
 		<property name="name">
-			<value>MUS_Crime_Scene_LP</value>
+			<value>MUS_House_Scene_LP</value>
 		</property>
 		<property name="outputFormat">
 			<value>1</value>
@@ -76,6 +76,12 @@
 		</relationship>
 	</object>
 	<object class="EventMixerMaster" id="{d2c326d8-18ee-4f6c-a7f8-1ed292e98b1c}">
+		<property name="volume">
+			<value>-10</value>
+		</property>
+		<relationship name="modulators">
+			<destination>{0b7e10d0-003a-4416-9152-e0a816c4ed44}</destination>
+		</relationship>
 		<relationship name="effectChain">
 			<destination>{3c0b154d-37dc-493f-b593-2940e4f16419}</destination>
 		</relationship>
@@ -144,6 +150,17 @@
 		<relationship name="markerTrack">
 			<destination>{724b9147-97e8-4bd3-bd31-caa29983853a}</destination>
 		</relationship>
+	</object>
+	<object class="ADSRModulator" id="{0b7e10d0-003a-4416-9152-e0a816c4ed44}">
+		<property name="nameOfPropertyBeingModulated">
+			<value>volume</value>
+		</property>
+		<property name="releaseTime">
+			<value>2000</value>
+		</property>
+		<property name="finalValue">
+			<value>-80</value>
+		</property>
 	</object>
 	<object class="MixerBusEffectChain" id="{3c0b154d-37dc-493f-b593-2940e4f16419}">
 		<relationship name="effects">

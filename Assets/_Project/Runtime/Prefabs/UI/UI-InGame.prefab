@@ -35,6 +35,7 @@ RectTransform:
   - {fileID: 556941054987963920}
   - {fileID: 1948362248595381549}
   - {fileID: 5079697196898088112}
+  - {fileID: 7544762708169623701}
   - {fileID: 5413496474321807316}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -320,36 +321,28 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 432177209528438190, guid: c3fc6d62a27b78940a0371a791d7ffb4, type: 3}
       propertyPath: m_Name
-      value: MENUS
+      value: MENUS_BUTTONS
       objectReference: {fileID: 0}
-    - target: {fileID: 7313386076793253828, guid: c3fc6d62a27b78940a0371a791d7ffb4, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
-      value: 1
+    - target: {fileID: 5135955949792639639, guid: c3fc6d62a27b78940a0371a791d7ffb4, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 6016326002938143923}
+    - target: {fileID: 5135955949792639639, guid: c3fc6d62a27b78940a0371a791d7ffb4, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: Toggle
       objectReference: {fileID: 0}
-    - target: {fileID: 7313386076793253828, guid: c3fc6d62a27b78940a0371a791d7ffb4, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
-      value: 1
+    - target: {fileID: 5135955949792639639, guid: c3fc6d62a27b78940a0371a791d7ffb4, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: DShotgun.PauseMenu, DShotgun
+      objectReference: {fileID: 0}
+    - target: {fileID: 5135955949792639639, guid: c3fc6d62a27b78940a0371a791d7ffb4, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 7313386076793253828, guid: c3fc6d62a27b78940a0371a791d7ffb4, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 8434865798155994227}
-    - target: {fileID: 7313386076793253828, guid: c3fc6d62a27b78940a0371a791d7ffb4, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 7313386076793253828, guid: c3fc6d62a27b78940a0371a791d7ffb4, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
-      value: ToggleVisible
-      objectReference: {fileID: 0}
-    - target: {fileID: 7313386076793253828, guid: c3fc6d62a27b78940a0371a791d7ffb4, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: DShotgun.LogUI, DShotgun
-      objectReference: {fileID: 0}
-    - target: {fileID: 7313386076793253828, guid: c3fc6d62a27b78940a0371a791d7ffb4, type: 3}
-      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
-      value: UnityEngine.Object, UnityEngine
-      objectReference: {fileID: 0}
     - target: {fileID: 7594397033803182430, guid: c3fc6d62a27b78940a0371a791d7ffb4, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -435,11 +428,33 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: c3fc6d62a27b78940a0371a791d7ffb4, type: 3}
+--- !u!114 &2056510711877444928 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3715526776362606766, guid: c3fc6d62a27b78940a0371a791d7ffb4, type: 3}
+  m_PrefabInstance: {fileID: 3394027959449159150}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 639dfbdf61b4e9249b7ec4d62b52f914, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun::DShotgun.ToggleButtonSprites
 --- !u!224 &5079697196898088112 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 7594397033803182430, guid: c3fc6d62a27b78940a0371a791d7ffb4, type: 3}
   m_PrefabInstance: {fileID: 3394027959449159150}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &5723259820120475335 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 6951050980414325545, guid: c3fc6d62a27b78940a0371a791d7ffb4, type: 3}
+  m_PrefabInstance: {fileID: 3394027959449159150}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 639dfbdf61b4e9249b7ec4d62b52f914, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun::DShotgun.ToggleButtonSprites
 --- !u!1001 &4771537410676375658
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -451,6 +466,62 @@ PrefabInstance:
     - target: {fileID: 293039268772154906, guid: f4f240b9a73c6238da07d03605d96cfe, type: 3}
       propertyPath: m_Name
       value: LOG
+      objectReference: {fileID: 0}
+    - target: {fileID: 3979297775580103705, guid: f4f240b9a73c6238da07d03605d96cfe, type: 3}
+      propertyPath: OnHide.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3979297775580103705, guid: f4f240b9a73c6238da07d03605d96cfe, type: 3}
+      propertyPath: OnShow.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3979297775580103705, guid: f4f240b9a73c6238da07d03605d96cfe, type: 3}
+      propertyPath: OnHide.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3979297775580103705, guid: f4f240b9a73c6238da07d03605d96cfe, type: 3}
+      propertyPath: OnShow.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3979297775580103705, guid: f4f240b9a73c6238da07d03605d96cfe, type: 3}
+      propertyPath: OnHide.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 2056510711877444928}
+    - target: {fileID: 3979297775580103705, guid: f4f240b9a73c6238da07d03605d96cfe, type: 3}
+      propertyPath: OnShow.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 2056510711877444928}
+    - target: {fileID: 3979297775580103705, guid: f4f240b9a73c6238da07d03605d96cfe, type: 3}
+      propertyPath: OnHide.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3979297775580103705, guid: f4f240b9a73c6238da07d03605d96cfe, type: 3}
+      propertyPath: OnShow.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3979297775580103705, guid: f4f240b9a73c6238da07d03605d96cfe, type: 3}
+      propertyPath: OnHide.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: Close
+      objectReference: {fileID: 0}
+    - target: {fileID: 3979297775580103705, guid: f4f240b9a73c6238da07d03605d96cfe, type: 3}
+      propertyPath: OnShow.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: Open
+      objectReference: {fileID: 0}
+    - target: {fileID: 3979297775580103705, guid: f4f240b9a73c6238da07d03605d96cfe, type: 3}
+      propertyPath: OnHide.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: DShotgun.ToggleButtonSprites, DShotgun
+      objectReference: {fileID: 0}
+    - target: {fileID: 3979297775580103705, guid: f4f240b9a73c6238da07d03605d96cfe, type: 3}
+      propertyPath: OnShow.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: DShotgun.ToggleButtonSprites, DShotgun
+      objectReference: {fileID: 0}
+    - target: {fileID: 3979297775580103705, guid: f4f240b9a73c6238da07d03605d96cfe, type: 3}
+      propertyPath: OnHide.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 3979297775580103705, guid: f4f240b9a73c6238da07d03605d96cfe, type: 3}
+      propertyPath: OnShow.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 7139752141490743275, guid: f4f240b9a73c6238da07d03605d96cfe, type: 3}
       propertyPath: m_LocalPosition.x
@@ -513,6 +584,127 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bf96037a27213bd1289b17230d1b255f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: DShotgun::DShotgun.JournalSingleton
+--- !u!1001 &7980933365324522770
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 3728457924571287468}
+    m_Modifications:
+    - target: {fileID: 465446541753822599, guid: a4e8cc8a1e41e6665a4fd5e058fa8a05, type: 3}
+      propertyPath: m_Pivot.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 465446541753822599, guid: a4e8cc8a1e41e6665a4fd5e058fa8a05, type: 3}
+      propertyPath: m_Pivot.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 465446541753822599, guid: a4e8cc8a1e41e6665a4fd5e058fa8a05, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 465446541753822599, guid: a4e8cc8a1e41e6665a4fd5e058fa8a05, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 465446541753822599, guid: a4e8cc8a1e41e6665a4fd5e058fa8a05, type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 465446541753822599, guid: a4e8cc8a1e41e6665a4fd5e058fa8a05, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 465446541753822599, guid: a4e8cc8a1e41e6665a4fd5e058fa8a05, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 465446541753822599, guid: a4e8cc8a1e41e6665a4fd5e058fa8a05, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 465446541753822599, guid: a4e8cc8a1e41e6665a4fd5e058fa8a05, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 465446541753822599, guid: a4e8cc8a1e41e6665a4fd5e058fa8a05, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 465446541753822599, guid: a4e8cc8a1e41e6665a4fd5e058fa8a05, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 465446541753822599, guid: a4e8cc8a1e41e6665a4fd5e058fa8a05, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 465446541753822599, guid: a4e8cc8a1e41e6665a4fd5e058fa8a05, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 465446541753822599, guid: a4e8cc8a1e41e6665a4fd5e058fa8a05, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 465446541753822599, guid: a4e8cc8a1e41e6665a4fd5e058fa8a05, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 465446541753822599, guid: a4e8cc8a1e41e6665a4fd5e058fa8a05, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 465446541753822599, guid: a4e8cc8a1e41e6665a4fd5e058fa8a05, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 465446541753822599, guid: a4e8cc8a1e41e6665a4fd5e058fa8a05, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 465446541753822599, guid: a4e8cc8a1e41e6665a4fd5e058fa8a05, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 465446541753822599, guid: a4e8cc8a1e41e6665a4fd5e058fa8a05, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2604337309902356083, guid: a4e8cc8a1e41e6665a4fd5e058fa8a05, type: 3}
+      propertyPath: m_Name
+      value: PAUSE
+      objectReference: {fileID: 0}
+    - target: {fileID: 4449468487456899489, guid: a4e8cc8a1e41e6665a4fd5e058fa8a05, type: 3}
+      propertyPath: OnOpen.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 5723259820120475335}
+    - target: {fileID: 4449468487456899489, guid: a4e8cc8a1e41e6665a4fd5e058fa8a05, type: 3}
+      propertyPath: OnClose.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 5723259820120475335}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: a4e8cc8a1e41e6665a4fd5e058fa8a05, type: 3}
+--- !u!114 &6016326002938143923 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4449468487456899489, guid: a4e8cc8a1e41e6665a4fd5e058fa8a05, type: 3}
+  m_PrefabInstance: {fileID: 7980933365324522770}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4374b42da4cee0fcdac09b48a12467f9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun::DShotgun.PauseMenu
+--- !u!224 &7544762708169623701 stripped
+RectTransform:
+  m_CorrespondingSourceObject: {fileID: 465446541753822599, guid: a4e8cc8a1e41e6665a4fd5e058fa8a05, type: 3}
+  m_PrefabInstance: {fileID: 7980933365324522770}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &9032397620957618950
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -601,6 +793,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5210291517087959931, guid: 2d355fd1f56571043b13f81877bbf2ad, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: c305b896604788a4eb12483c542b449b, type: 3}
     - target: {fileID: 6746509245229186322, guid: 2d355fd1f56571043b13f81877bbf2ad, type: 3}
       propertyPath: m_Name
       value: SHOTGUN_CURSOR

@@ -20,8 +20,17 @@
 	<object class="MixerBusEffectChain" id="{d82f39b5-a3a2-4527-9fff-9afca9d23106}">
 		<relationship name="effects">
 			<destination>{feff2c92-904e-4814-b996-4a25f306f977}</destination>
+			<destination>{1b62ce3d-be3b-46d3-bd72-2c4ee13782e2}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{361e7f1d-aa12-4633-a119-3881bc239db2}" />
 	<object class="MixerBusFader" id="{feff2c92-904e-4814-b996-4a25f306f977}" />
+	<object class="LimiterEffect" id="{1b62ce3d-be3b-46d3-bd72-2c4ee13782e2}">
+		<property name="ceiling">
+			<value>-3</value>
+		</property>
+		<property name="release">
+			<value>50</value>
+		</property>
+	</object>
 </objects>

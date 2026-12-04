@@ -39,9 +39,14 @@ namespace DShotgun.Dialogs
         [Header("Textbox")]
         [SerializeField] protected Image _textBox;
         [SerializeField] protected TextMeshProUGUI _speakersName, _mainText;
+        protected TMP_FontAsset _speakersBaseFont, _mainBaseFont;
         
-        protected void Awake() {
+        protected virtual void Awake() {
             _dumbReader = new TextDumbReader(_mainText);
+        }
+        protected virtual void Start() {
+            _speakersBaseFont = _speakersName.font;
+            _mainBaseFont = _mainText.font;
         }
 
         /// <summary>
@@ -51,6 +56,20 @@ namespace DShotgun.Dialogs
         /// <param name="a_cancel"></param>
         public virtual async Awaitable DisplayAsync(CharacterDialogData a_dialogData, CancellationToken a_cancel) {
             throw new NotImplementedException();
+        }
+
+        protected virtual void OnEnable() {
+            OptionManager.OnAccessFontUpdated += UpdateFont;
+        }
+        protected virtual void OnDisable() {
+            OptionManager.OnAccessFontUpdated -= UpdateFont;
+        }
+
+        protected virtual void UpdateFont() {
+            TMP_FontAsset accessFont = OptionManager.instance.GetCurrentAccessFont;
+            
+            _speakersName.font = accessFont == null ? _speakersBaseFont : accessFont;
+            _mainText.font = accessFont == null ? _mainBaseFont : accessFont;
         }
     }
     

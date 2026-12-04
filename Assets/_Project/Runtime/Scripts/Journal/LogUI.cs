@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.Events;
 
 namespace DShotgun
 {
@@ -8,6 +9,8 @@ namespace DShotgun
         [SerializeField] private LogEntry _entryPrefab;
 
         private bool _visible;
+        public UnityEvent OnShow;
+        public UnityEvent OnHide;
 
         private void Awake()
         {
@@ -38,16 +41,16 @@ namespace DShotgun
         }
         
 
-        public void Show()
-        {
+        public void Show() {
             _visible = true;
             gameObject.SetActive(true);
+            OnShow?.Invoke();
         }
 
-        public void Hide()
-        {
+        public void Hide() {
             _visible = false;
             gameObject.SetActive(false);
+            OnHide?.Invoke();
         }
     }
 }

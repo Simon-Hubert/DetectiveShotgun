@@ -37,8 +37,10 @@ namespace DShotgun.Dialogs
                 #region Init profile & TMP
                 float delay = Time.deltaTime;
 
+                if (OptionManager.instance.GetCurrentAccessFont == null)
+                    _textBox.font = profileStruct.DefaultProfile.DefaultFont;
+                
                 _textBox.color = profileStruct.DefaultProfile.DefaultTextColor(_textBox.color);
-                _textBox.font = profileStruct.DefaultProfile.DefaultFont;
                 _textBox.fontStyle = profileStruct.DefaultProfile.DefaultFontStyle(_textBox.fontStyle);
 
                 TextSpacing spacing = new TextSpacing();
@@ -72,7 +74,7 @@ namespace DShotgun.Dialogs
                     else {
                         while (profileStruct.typingDelay > delay) {
                             await Awaitable.NextFrameAsync(a_cancel);
-                            delay += Time.deltaTime;
+                            delay += Time.deltaTime * OptionManager.instance.ReadingSpeed;
                         }
 
                         delay -= profileStruct.typingDelay;
@@ -195,6 +197,14 @@ namespace DShotgun.Dialogs
                     }
                 }
                 else {
+                    // Si les Font forcés sont activés
+                    if (OptionManager.instance.GetCurrentAccessFont != null) {
+                        if (tag.StartsWith("<font") ||
+                            tag.StartsWith("</font") ||
+                            tag.StartsWith("<color") ||
+                            tag.StartsWith("</color")) tag = string.Empty;
+                    }
+                    
                     return tag;
                 }
             }
