@@ -147,9 +147,9 @@ MonoBehaviour:
     _spriteId: 15
   _speakingCharacterID: 0
   _text:
-    _text: "Il devait attendre quelqu\u2019un, donc."
+    _text: "Il devait attendre quelqu\u2019un, donc.<wait=0.5>"
     _styles: []
-  _moveNextAutomatically: 0
+  _moveNextAutomatically: 1
   _useCustomName: 0
   _name: 
   _useCustomDialogProfile: 0
@@ -271,8 +271,8 @@ MonoBehaviour:
     _spriteId: 15
   _speakingCharacterID: 2
   _text:
-    _text: "Euh...<wait=0,5> oui il me semble, j\u2019ai retrouv\xE9 un paquet de
-      Gauloises sur lui, <wait=0,25>pourquoi ?"
+    _text: "Euh..<wait=0,5> oui il me semble, j\u2019ai retrouv\xE9 un paquet de
+      Franc-Tireur sur lui, <wait=0,25>pourquoi ?"
     _styles: []
   _moveNextAutomatically: 0
   _useCustomName: 0
@@ -2194,9 +2194,8 @@ MonoBehaviour:
     _spriteId: 15
   _speakingCharacterID: 0
   _text:
-    _text: "Le mec de la t\xE9l\xE9vision qu\u2019on voit le soir sur Antenne 3 ?
-      <wait=0,25>C\u2019est vrai qu\u2019il a l\u2019air d\u2019avoir des connaissances
-      aiguis\xE9es sur le sujet."
+    _text: "Le mec de la t\xE9l\xE9 qu'on voit le soir sur Antenne 3 ? <wait=0,25>C'est
+      vrai qu'il a des connaissances aiguis\xE9es sur le sujet."
     _styles: []
   _moveNextAutomatically: 0
   _useCustomName: 0
@@ -2641,8 +2640,8 @@ MonoBehaviour:
     _spriteId: 15
   _speakingCharacterID: 0
   _text:
-    _text: "Il fumait n\u2019est-ce pas ? <wait=0,5>Je sens comme une odeur de tabac
-      plus que de poudre \xE0 canon."
+    _text: "D'ailleurs il fumait n\u2019est-ce pas ? <wait=0,5>Je sens comme une
+      odeur de tabac plus que de poudre \xE0 canon."
     _styles: []
   _moveNextAutomatically: 0
   _useCustomName: 0
@@ -3316,8 +3315,8 @@ MonoBehaviour:
     _spriteId: 15
   _speakingCharacterID: 2
   _text:
-    _text: "En tout cas on a retrouv\xE9 tout ses effets personnels sur lui, ce n\u2019\xE9tait
-      d\xE9finitivement pas un crime motiv\xE9 par le vol."
+    _text: "Si vous le dites\u2026 <wait=0.5>En tout cas, rien n'a \xE9t\xE9 vol\xE9.
+      Ce n'est pas un vol."
     _styles: []
   _moveNextAutomatically: 0
   _useCustomName: 0
@@ -4337,8 +4336,8 @@ MonoBehaviour:
     _spriteId: 15
   _speakingCharacterID: 2
   _text:
-    _text: "Armand Armurier, de son nom, l\u2019armurier de Puteaux, qui travaillait
-      dans sa boutique juste au dessus, aux 4 Temps."
+    _text: Il s'appelle Armand Armurier.<wait=0.5><br> Il tenait l'armurerie des
+      4 Contre-Temps, juste au-dessus.
     _styles: []
   _moveNextAutomatically: 0
   _useCustomName: 0
@@ -4548,8 +4547,8 @@ MonoBehaviour:
     _spriteId: 15
   _speakingCharacterID: 2
   _text:
-    _text: "Pas le temps pour les formalit\xE9s Shotgun. <wait=0,40>On est sur un
-      potentiel crime encore jamais vu."
+    _text: "Pas le temps pour les formalit\xE9s Shotgun. <br><wait=0,40>On est sur
+      un potentiel crime encore jamais vu."
     _styles: []
   _moveNextAutomatically: 0
   _useCustomName: 0
@@ -4657,8 +4656,8 @@ MonoBehaviour:
     _spriteId: 15
   _speakingCharacterID: 2
   _text:
-    _text: Allez y voir la Coutellerie de Damas, je pense que pourriez y trouver
-      de potentiels indices.
+    _text: "Faites un saut \xE0 la Coutellerie de Damas. <wait=0.25>Votre stylet
+      y a peut-\xEAtre un cousin."
     _styles: []
   _moveNextAutomatically: 0
   _useCustomName: 0
@@ -5343,9 +5342,9 @@ MonoBehaviour:
     _spriteId: 15
   _speakingCharacterID: 2
   _text:
-    _text: "Stylet, XVIIIe si\xE8cle. Je ne pourrais pas en dire plus, il vous faudrait
-      un expert\u2026 Ce Damas, \xE0 la t\xE9l\xE9. Vous savez, celui qui anime son
-      animation de peinture au couteau et de culture autour des armes blanches."
+    _text: "Stylet, XVIIIe si\xE8cle.<wait=0.5> <br>Pour le reste, je vous conseille
+      de rendre visite \xE0 ce fameux Damas. <br>Peinture au couteau et armes blanches,
+      c'est son rayon."
     _styles: []
   _moveNextAutomatically: 0
   _useCustomName: 0
@@ -5517,8 +5516,8 @@ MonoBehaviour:
   _speakingCharacterID: 2
   _text:
     _text: "A en croire les plaies sur le cadavre... <wait=0,25>c\u2019est s\xFBr
-      qu\u2019il s\u2019agit d\u2019un objet coupant ou tranchant. Il a d\xFB souffrir,
-      et longuement..."
+      qu\u2019il s\u2019agit d\u2019un objet coupant ou tranchant. <wait=0.25>Il
+      a d\xFB souffrir, <wait=0.25>et longuement..."
     _styles: []
   _moveNextAutomatically: 0
   _useCustomName: 0
@@ -5951,7 +5950,8 @@ MonoBehaviour:
     _spriteId: 15
   _speakingCharacterID: 0
   _text:
-    _text: "Si on s\u2019en prend m\xEAme aux \xE9piciers maintenant !!!<shake>"
+    _text: "<big><b>Putaiiin !</b></big> <wait=0.5>Si on s'en prend m\xEAme aux \xE9piciers
+      maintenant !!!"
     _styles: []
   _moveNextAutomatically: 0
   _useCustomName: 0
@@ -6625,7 +6625,7 @@ MonoBehaviour:
     _spriteId: 15
   _speakingCharacterID: 0
   _text:
-    _text: "On est s\xFBr que ce n\u2019est pas <wait=0.5><burst><speed=5><big>LA
+    _text: "On est s\xFBr que ce n\u2019est pas <wait=0.2><burst><speed=5><big>LA
       CIGARETTE</big></speed></burst> qui l\u2019a tu\xE9 ? <wait=0,5>C\u2019est
       dangeureux pour la sant\xE9 cette merde."
     _styles: []
@@ -7093,8 +7093,8 @@ MonoBehaviour:
     _spriteId: 15
   _speakingCharacterID: 0
   _text:
-    _text: "Un plaisir de vous retrouver une fois de plus sur le terrain <gold>ma
-      ch\xE8re L\xE9onie</gold>."
+    _text: "Un plaisir de vous retrouver une fois de plus sur le terrain <gold><b>ma
+      ch\xE8re L\xE9onie</b></gold>."
     _styles: []
   _moveNextAutomatically: 0
   _useCustomName: 0
