@@ -63,6 +63,7 @@ namespace DShotgun
                 }
             }
 
+            if (_onAimed.GetPersistentEventCount() > 0) result = true;
             _onAimed?.Invoke();
             return result;
         }

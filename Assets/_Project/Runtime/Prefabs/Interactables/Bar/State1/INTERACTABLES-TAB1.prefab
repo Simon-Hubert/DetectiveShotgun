@@ -52,10 +52,42 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 3361790983790006879}
     m_Modifications:
+    - target: {fileID: 1564753215694442281, guid: e600d0dcdd46ef345bdad5fb1260fefa, type: 3}
+      propertyPath: m_Name
+      value: Invoke Event with 4 binds
+      objectReference: {fileID: 0}
+    - target: {fileID: 1782835641077612685, guid: e600d0dcdd46ef345bdad5fb1260fefa, type: 3}
+      propertyPath: _event.m_PersistentCalls.m_Calls.Array.size
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 1782835641077612685, guid: e600d0dcdd46ef345bdad5fb1260fefa, type: 3}
+      propertyPath: _event.m_PersistentCalls.m_Calls.Array.data[3].m_Mode
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 1782835641077612685, guid: e600d0dcdd46ef345bdad5fb1260fefa, type: 3}
       propertyPath: _event.m_PersistentCalls.m_Calls.Array.data[2].m_Target
       value: 
       objectReference: {fileID: 1103805392661517608}
+    - target: {fileID: 1782835641077612685, guid: e600d0dcdd46ef345bdad5fb1260fefa, type: 3}
+      propertyPath: _event.m_PersistentCalls.m_Calls.Array.data[3].m_Target
+      value: 
+      objectReference: {fileID: 6648832033953039375}
+    - target: {fileID: 1782835641077612685, guid: e600d0dcdd46ef345bdad5fb1260fefa, type: 3}
+      propertyPath: _event.m_PersistentCalls.m_Calls.Array.data[3].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1782835641077612685, guid: e600d0dcdd46ef345bdad5fb1260fefa, type: 3}
+      propertyPath: _event.m_PersistentCalls.m_Calls.Array.data[3].m_MethodName
+      value: set_enabled
+      objectReference: {fileID: 0}
+    - target: {fileID: 1782835641077612685, guid: e600d0dcdd46ef345bdad5fb1260fefa, type: 3}
+      propertyPath: _event.m_PersistentCalls.m_Calls.Array.data[3].m_TargetAssemblyTypeName
+      value: UnityEngine.Behaviour, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 1782835641077612685, guid: e600d0dcdd46ef345bdad5fb1260fefa, type: 3}
+      propertyPath: _event.m_PersistentCalls.m_Calls.Array.data[3].m_Arguments.m_BoolArgument
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4920305064072674668, guid: e600d0dcdd46ef345bdad5fb1260fefa, type: 3}
       propertyPath: m_LocalPosition.x
       value: 3.62
@@ -99,6 +131,10 @@ PrefabInstance:
     - target: {fileID: 5276149903292520135, guid: e600d0dcdd46ef345bdad5fb1260fefa, type: 3}
       propertyPath: m_Name
       value: Cible
+      objectReference: {fileID: 0}
+    - target: {fileID: 7147340191127326233, guid: e600d0dcdd46ef345bdad5fb1260fefa, type: 3}
+      propertyPath: _priority
+      value: 3
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -703,13 +739,21 @@ PrefabInstance:
       propertyPath: m_Name
       value: -----CIBLE_MINIGAME----------
       objectReference: {fileID: 0}
+    - target: {fileID: 7270283200284566941, guid: 9c315613e789de045ad5a519dc75910f, type: 3}
+      propertyPath: m_Offset.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7270283200284566941, guid: 9c315613e789de045ad5a519dc75910f, type: 3}
+      propertyPath: m_Offset.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7963976635616692790, guid: 9c315613e789de045ad5a519dc75910f, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 1.97
+      value: 3.62
       objectReference: {fileID: 0}
     - target: {fileID: 7963976635616692790, guid: 9c315613e789de045ad5a519dc75910f, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 2.38
+      value: 2.225
       objectReference: {fileID: 0}
     - target: {fileID: 7963976635616692790, guid: 9c315613e789de045ad5a519dc75910f, type: 3}
       propertyPath: m_LocalPosition.z
@@ -751,6 +795,11 @@ PrefabInstance:
 --- !u!4 &6207617255086255012 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7963976635616692790, guid: 9c315613e789de045ad5a519dc75910f, type: 3}
+  m_PrefabInstance: {fileID: 4080359733422317970}
+  m_PrefabAsset: {fileID: 0}
+--- !u!58 &6648832033953039375 stripped
+CircleCollider2D:
+  m_CorrespondingSourceObject: {fileID: 7270283200284566941, guid: 9c315613e789de045ad5a519dc75910f, type: 3}
   m_PrefabInstance: {fileID: 4080359733422317970}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &6275727222865787318
