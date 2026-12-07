@@ -1,6 +1,5 @@
 using System;
 using System.Threading;
-using NaughtyAttributes;
 using TMPro;
 using UnityEngine;
 using UnityEngine.EventSystems;
@@ -106,7 +105,7 @@ namespace DShotgun.Dialogs
                     _displayState = TextDisplayState.Idle;
                 }
                 
-                while (_displayState == TextDisplayState.Waiting) {
+                while (_displayState == TextDisplayState.Waiting && !_skipShotCharacter) {
                     await Awaitable.NextFrameAsync(a_cancel);
                 }
             }
@@ -122,12 +121,12 @@ namespace DShotgun.Dialogs
             }
         }
 
-        public void ActionTextBox() {
+        public override void ActionNextState() {
             if (_displayState == TextDisplayState.Writing) _dumbReader.InstantDisplayAll();
             if (_displayState == TextDisplayState.Waiting) _displayState = TextDisplayState.Idle;
         }
-        public void ActionCharacterBox() {
-            _dumbReader.InstantDisplayAll();
+        public override void ActionNextStep() {
+            if (_displayState == TextDisplayState.Writing) _dumbReader.InstantDisplayAll();
             _skipShotCharacter = true;
         }
 

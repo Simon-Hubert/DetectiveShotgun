@@ -58,6 +58,13 @@ namespace DShotgun.Dialogs
             throw new NotImplementedException();
         }
 
+        public virtual void ActionNextState() {
+            
+        }
+        public virtual void ActionNextStep() {
+            
+        }
+
         protected virtual void OnEnable() {
             OptionManager.OnAccessFontUpdated += UpdateFont;
         }
