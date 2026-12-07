@@ -28,6 +28,7 @@ public sealed class FullScreenBlurRenderPass : ScriptableRenderPass
 		public TextureHandle[] pyramid;
 		public float intensity;
 		public int passes;
+		public bool mouseMask;
 	}
 
 	#endregion
@@ -42,10 +43,12 @@ public sealed class FullScreenBlurRenderPass : ScriptableRenderPass
 
 	private const float BlurIntensity = 2.0f;
 	private const float BlurSizeScalingReferenceHeight = 1440.0f;
+	private const bool UseMouseMask = true;
 
 	private static readonly int IntensityId = Shader.PropertyToID("_Intensity");
 	private static readonly int OriginalBlitId = Shader.PropertyToID("_OriginalBlit");
 	private static readonly int MousePositionId = Shader.PropertyToID("_MousePosition");
+	private static readonly int MouseMask = Shader.PropertyToID("_MouseMask");
 
 	private readonly TextureHandle[] pyramid = new TextureHandle[MaxPasses];
 	private TextureHandle finalBlit = new TextureHandle();
@@ -90,6 +93,7 @@ public sealed class FullScreenBlurRenderPass : ScriptableRenderPass
 			passData.pyramid = pyramid;
 			passData.intensity = volume.intensity.value;
 			passData.passes = volume.passes.value;
+			passData.mouseMask = volume.mouseMask.value;
 			passData.finalBlit = finalBlit;
 
 			builder.SetRenderAttachment(pyramid[0], 0);
@@ -136,16 +140,19 @@ public sealed class FullScreenBlurRenderPass : ScriptableRenderPass
 	/// </summary>
 	/// <param name="material"></param>
 	/// <param name="intensity"></param>
-	private static void UpdateMaterialParameters(Material material, float intensity, Texture originalBlit)
+	/// <param name="originalBlit"></param>
+	/// <param name="passDataMouseMask"></param>
+	private static void UpdateMaterialParameters(Material material, float intensity, Texture originalBlit,
+		bool useMouseMask)
 	{
 		// An increase of x4 pixels equals to a multiplier of 2.5 to blur intensity.
 		float factor = ((Screen.height / BlurSizeScalingReferenceHeight) / 4.0f) * 2.5f;
 		float blurIntensity = Mathf.Lerp(0.0f, BlurIntensity, Mathf.Sqrt(intensity));
 		
-		
 		material.SetVector(MousePositionId, Mouse.current.position.ReadValue());
 		material.SetFloat(IntensityId, blurIntensity * factor);
 		material.SetTexture(OriginalBlitId, originalBlit);
+		material.SetFloat(MouseMask, useMouseMask ? 1f : 0f);
 	}
 
 	/// <summary>
@@ -156,7 +163,7 @@ public sealed class FullScreenBlurRenderPass : ScriptableRenderPass
 	private static void ExecuteUnsafePass(PassData passData, UnsafeGraphContext context)
 	{
 		Material material = passData.material;
-		UpdateMaterialParameters(material, passData.intensity, passData.source);
+		UpdateMaterialParameters(material, passData.intensity, passData.source, passData.mouseMask);
 
 		CommandBuffer cmd = CommandBufferHelpers.GetNativeCommandBuffer(context.cmd);
 

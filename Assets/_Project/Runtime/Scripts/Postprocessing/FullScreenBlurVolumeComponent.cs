@@ -14,6 +14,7 @@ public sealed class FullScreenBlurVolumeComponent : VolumeComponent, IPostProces
 
 	public ClampedFloatParameter intensity = new ClampedFloatParameter(0.0f, 0.0f, 1.0f);
 	public ClampedIntParameter passes = new ClampedIntParameter(2, 1, FullScreenBlurRenderPass.MaxPasses);
+	public BoolParameter mouseMask = new BoolParameter(true);
 
 	#endregion
 

@@ -116,6 +116,7 @@ Shader "Hidden/FullScreenBlur"
             float _Intensity;
             Texture2D _OriginalBlit;
             float4 _MousePosition;
+            float _MouseMask;
 
             #pragma vertex Vert
             #pragma fragment Frag
@@ -141,7 +142,7 @@ Shader "Hidden/FullScreenBlur"
                 float mask = length(center);
                 mask = smoothstep(0.40,0.60,mask);
 
-                return lerp(col, blurCol, mask);
+                return lerp(blurCol, lerp(col, blurCol, mask), _MouseMask);
 
             }
             
