@@ -44,6 +44,11 @@ namespace DShotgun
             }
             _blur.passes.SetValue(new IntParameter(passes));
         }
+
+        public void SetMouseMask(bool show)
+        {
+            _blur.mouseMask.SetValue(new BoolParameter(show));
+        }
     }
     
     
@@ -127,19 +132,20 @@ namespace DShotgun
             Enzoom();
         }
 
-        private void Enzoom()
+        private void Enzoom(bool overrideBlur = true)
         {
             int currentPPU = _currentPPU;
             _cancel?.Cancel();
             _cancel = new CancellationTokenSource();
             _ = AimStopped(currentPPU,
-                CancellationTokenSource.CreateLinkedTokenSource(_cancel.Token, destroyCancellationToken).Token);
+                CancellationTokenSource.CreateLinkedTokenSource(_cancel.Token, destroyCancellationToken).Token, overrideBlur);
             OnAimEnded?.Invoke();
         }
         
         private void OnGameStateChanged(GameState newGameState)
         {
-            if (newGameState == GameState.Dialogue || newGameState == GameState.Paused) Enzoom();
+            if (newGameState == GameState.Paused) Enzoom(true);
+            if (newGameState == GameState.Dialogue) Enzoom(false);
         }
 
         private void AimStarted()
@@ -159,6 +165,7 @@ namespace DShotgun
             try {
                 float t = 0;
                 _blurController.ActivateBlur();
+                _blurController.SetMouseMask(true);
                 float duration = (1-Mathf.InverseLerp(defaultPPU, zoomedPPU, currentPPU))*_zoomDuration;
                 while (t < duration) {
                     await Awaitable.EndOfFrameAsync(token);
@@ -176,7 +183,7 @@ namespace DShotgun
             }
         }
         
-        private async Awaitable AimStopped(int currentPPU, CancellationToken token)
+        private async Awaitable AimStopped(int currentPPU, CancellationToken token, bool overrideBlur = false)
         {
             try {
                 float t = 0;
@@ -185,7 +192,7 @@ namespace DShotgun
                     await Awaitable.EndOfFrameAsync(token);
                     t += Time.deltaTime;
                     float p = t / duration;
-                    _blurController.SetBlurPercent(1-p);
+                    if(overrideBlur) _blurController.SetBlurPercent(1-p);
                     _currentPPU = Mathf.FloorToInt(Mathf.Lerp(currentPPU, defaultPPU, p));
                     _camera.assetsPPU = _currentPPU;
                 }
@@ -198,7 +205,7 @@ namespace DShotgun
             finally {
                 IsControllingCamera = false;
                 _camera.transform.position = new Vector3(_origin.x, _origin.y, -10);
-                _blurController.DeactivateBlur();
+                if(overrideBlur) _blurController.DeactivateBlur();
             }
         }
     }
