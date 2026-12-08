@@ -130,6 +130,52 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 37ceb70ae83b3d649a12ca1d995c75aa, type: 3}
   m_Name: 
   m_EditorClassIdentifier: DShotgun.Sound::DShotgun.Sound.DSoundEmitterCarAlarm
+--- !u!1 &213550274
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 213550275}
+  - component: {fileID: 213550276}
+  m_Layer: 0
+  m_Name: RaiseFlagSequence
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &213550275
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 213550274}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 547807305}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &213550276
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 213550274}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b896da633a456f64fb9d8b0e0f07ab8e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun::DShotgun.RaiseFlagSequence
+  _flag:
+    _flagName: HasSpokenToSally
 --- !u!1 &261444899
 GameObject:
   m_ObjectHideFlags: 0
@@ -524,6 +570,11 @@ Transform:
 Transform:
   m_CorrespondingSourceObject: {fileID: 8400585901530517012, guid: f9c321fcdc9e06ef88d04ce64ee74117, type: 3}
   m_PrefabInstance: {fileID: 2281018169002890412}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &547807305 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5302891540809660488, guid: f64e95f2609198f8796394ea5127e712, type: 3}
+  m_PrefabInstance: {fileID: 440701707371106557}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &697596518
 GameObject:
@@ -1669,6 +1720,38 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 202515160740743505, guid: f64e95f2609198f8796394ea5127e712, type: 3}
+      propertyPath: 'managedReferences[-2]'
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 202515160740743505, guid: f64e95f2609198f8796394ea5127e712, type: 3}
+      propertyPath: 'managedReferences[4083415952170680321]'
+      value: DShotgun DShotgun.FlagCondition
+      objectReference: {fileID: 0}
+    - target: {fileID: 202515160740743505, guid: f64e95f2609198f8796394ea5127e712, type: 3}
+      propertyPath: 'managedReferences[4083415952170680322]'
+      value: DShotgun DShotgun.Not
+      objectReference: {fileID: 0}
+    - target: {fileID: 202515160740743505, guid: f64e95f2609198f8796394ea5127e712, type: 3}
+      propertyPath: 'managedReferences[4083415952170680323]'
+      value: DShotgun DShotgun.FlagCondition
+      objectReference: {fileID: 0}
+    - target: {fileID: 202515160740743505, guid: f64e95f2609198f8796394ea5127e712, type: 3}
+      propertyPath: managedReferences[4083415952170680322]._a
+      value: 4083415952170680323
+      objectReference: {fileID: 0}
+    - target: {fileID: 202515160740743505, guid: f64e95f2609198f8796394ea5127e712, type: 3}
+      propertyPath: _interactionCases.Array.data[0]._condition
+      value: 4083415952170680322
+      objectReference: {fileID: 0}
+    - target: {fileID: 202515160740743505, guid: f64e95f2609198f8796394ea5127e712, type: 3}
+      propertyPath: managedReferences[4083415952170680321]._flag._flagName
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 202515160740743505, guid: f64e95f2609198f8796394ea5127e712, type: 3}
+      propertyPath: managedReferences[4083415952170680323]._flag._flagName
+      value: HasSpokenToSally
+      objectReference: {fileID: 0}
     - target: {fileID: 5163736768412431243, guid: f64e95f2609198f8796394ea5127e712, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -1713,9 +1796,36 @@ PrefabInstance:
       propertyPath: m_Name
       value: INTERACTABLES-TAB1
       objectReference: {fileID: 0}
+    - target: {fileID: 8257897434471596038, guid: f64e95f2609198f8796394ea5127e712, type: 3}
+      propertyPath: 'managedReferences[-2]'
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 8257897434471596038, guid: f64e95f2609198f8796394ea5127e712, type: 3}
+      propertyPath: 'managedReferences[4083415952170680324]'
+      value: DShotgun DShotgun.Not
+      objectReference: {fileID: 0}
+    - target: {fileID: 8257897434471596038, guid: f64e95f2609198f8796394ea5127e712, type: 3}
+      propertyPath: 'managedReferences[4083415952170680325]'
+      value: DShotgun DShotgun.FlagCondition
+      objectReference: {fileID: 0}
+    - target: {fileID: 8257897434471596038, guid: f64e95f2609198f8796394ea5127e712, type: 3}
+      propertyPath: managedReferences[4083415952170680324]._a
+      value: 4083415952170680325
+      objectReference: {fileID: 0}
+    - target: {fileID: 8257897434471596038, guid: f64e95f2609198f8796394ea5127e712, type: 3}
+      propertyPath: _interactionCases.Array.data[0]._condition
+      value: 4083415952170680324
+      objectReference: {fileID: 0}
+    - target: {fileID: 8257897434471596038, guid: f64e95f2609198f8796394ea5127e712, type: 3}
+      propertyPath: managedReferences[4083415952170680325]._flag._flagName
+      value: HasSpokenToSally
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 5302891540809660488, guid: f64e95f2609198f8796394ea5127e712, type: 3}
+      insertIndex: 23
+      addedObject: {fileID: 213550275}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: f64e95f2609198f8796394ea5127e712, type: 3}
 --- !u!1001 &2281018169002890412
@@ -1913,6 +2023,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 29996234886787885, guid: e3a0018479ca9b3b1b2a465e1f39e49c, type: 3}
+      propertyPath: _text._text
+      value: "Alors comme \xE7a, on se refait une beaut\xE9 ? <wait=1>C'est rat\xE9."
+      objectReference: {fileID: 0}
     - target: {fileID: 299849184590367627, guid: e3a0018479ca9b3b1b2a465e1f39e49c, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.0809045
@@ -1932,6 +2046,11 @@ PrefabInstance:
     - target: {fileID: 299849184590367627, guid: e3a0018479ca9b3b1b2a465e1f39e49c, type: 3}
       propertyPath: m_LocalPosition.y
       value: 8.193
+      objectReference: {fileID: 0}
+    - target: {fileID: 669297854423885583, guid: e3a0018479ca9b3b1b2a465e1f39e49c, type: 3}
+      propertyPath: _text._text
+      value: "Ouf, celui-ci a r\xE9sist\xE9. <wait=0,5>Sept ans de malheur de plus,
+        j'aurais pas tenu."
       objectReference: {fileID: 0}
     - target: {fileID: 1511586797999696487, guid: e3a0018479ca9b3b1b2a465e1f39e49c, type: 3}
       propertyPath: _behaviour
@@ -2066,7 +2185,9 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 328942387}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 5608632171846485480, guid: e3a0018479ca9b3b1b2a465e1f39e49c, type: 3}
+    - {fileID: 7431720831514010724, guid: e3a0018479ca9b3b1b2a465e1f39e49c, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: e3a0018479ca9b3b1b2a465e1f39e49c, type: 3}
