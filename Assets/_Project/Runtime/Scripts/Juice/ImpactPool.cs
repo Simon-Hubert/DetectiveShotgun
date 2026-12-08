@@ -9,6 +9,7 @@ namespace DShotgun
     public class ImpactPool : MonoBehaviour
     {
         [SerializeField] private GameObject _shotImpactPrefab;
+        [SerializeField] private Sprite[] _defaultSprites;
         [SerializeField] private int _maxImpact;
 
         private readonly Queue<GameObject> _inactiveShotImpactPool = new Queue<GameObject>();
@@ -37,7 +38,8 @@ namespace DShotgun
         // Le sprite et les vfx par défaut sont ceux du prefab
         private void ResetToPrefab(GameObject go)
         {
-            go.GetComponent<SpriteRenderer>().sprite = _shotImpactPrefab.GetComponent<SpriteRenderer>().sprite;
+            int rng = Random.Range(0, _defaultSprites.Length);
+            go.GetComponent<SpriteRenderer>().sprite = _defaultSprites[rng];
 
             VisualEffect[] vfxs = go.GetComponentsInChildren<VisualEffect>();
             VisualEffect[] defaults = _shotImpactPrefab.GetComponentsInChildren<VisualEffect>();
