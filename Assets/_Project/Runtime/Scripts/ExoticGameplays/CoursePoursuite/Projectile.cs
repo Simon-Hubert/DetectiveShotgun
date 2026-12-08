@@ -1,6 +1,7 @@
 using System;
 using NaughtyAttributes;
 using UnityEngine;
+using Random = UnityEngine.Random;
 
 namespace DShotgun
 {
@@ -20,6 +21,8 @@ namespace DShotgun
         [SerializeField] private float _maxheight = 4f;
         [SerializeField] private AnimationCurve _heightCurve;
         public static event Action<Vector2> OnTryHit;
+
+        private float _angularSpeed;
         
 
         public void Init(Vector2 from, Vector2 to) {
@@ -29,6 +32,8 @@ namespace DShotgun
             _duration = data.BackToFrontDuration;
             _scaleCurve = data.BackToFrontCurve;
             transform.position = _from;
+            _angularSpeed = Random.Range(-35f, 35f);
+            transform.rotation = Quaternion.Euler(0, 0, Random.Range(0, 360f));
             _isInit = true;
         }
 
@@ -39,10 +44,11 @@ namespace DShotgun
             float scaleP = _scaleCurve.Evaluate(p);
             float scale = Mathf.Lerp(_scaleRange.x, _scaleRange.y, scaleP);
             transform.localScale = new Vector3(scale, scale, scale);
+            transform.Rotate(new Vector3(0,0,1), _angularSpeed * Time.deltaTime);
             _current += Time.deltaTime;
             if (_current > _duration) {
                 TryHit();
-                Destroy(gameObject, 0.1f);
+                Destroy(gameObject);
             }
         }
 

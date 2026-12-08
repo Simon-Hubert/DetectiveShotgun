@@ -165,7 +165,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: DShotgun.Dialogs::DShotgun.Dialogs.CommentFrame
   _name: 
   _text:
-    _text: PAPAPA
+    _text: <big>BIZARRE CETTE CHEVROTINE !</big>
     _styles: []
   _dialogProfile: {fileID: 0}
 --- !u!1 &40765844
@@ -274,6 +274,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6ae090d20ca4de5cb9f2b5b5e3fd42bd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: DShotgun::DShotgun.CarState
+  _carSprite: {fileID: 1483087138}
+  _damageLevels:
+  - {fileID: 21300000, guid: 51b63e1fbc6a10644b34dbe95fb9720a, type: 3}
+  - {fileID: 21300000, guid: 8433846aefbe0414dae2196e5cb91b5e, type: 3}
+  - {fileID: 21300000, guid: 7cea32eaed2195546b85fb322bc5ace0, type: 3}
+  - {fileID: 21300000, guid: e0eaa675f4e097e4495896f2fbf9173d, type: 3}
+  - {fileID: 21300000, guid: 8e9ec72a2a95d4e49b4d0dcc2f7c22ba, type: 3}
 --- !u!4 &232777936
 Transform:
   m_ObjectHideFlags: 0
@@ -316,7 +323,7 @@ SpringJoint2D:
   m_BreakTorque: Infinity
   m_BreakAction: 3
   m_AutoConfigureConnectedAnchor: 0
-  m_Anchor: {x: 0, y: 0.97}
+  m_Anchor: {x: 0, y: 0.62}
   m_ConnectedAnchor: {x: 0, y: 0}
   m_AutoConfigureDistance: 0
   m_Distance: 0.91175574
@@ -545,7 +552,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: DShotgun.Dialogs::DShotgun.Dialogs.CommentFrame
   _name: 
   _text:
-    _text: NAAAAAAAAAAAA
+    _text: <huge>J'T'EMMERDE PATRICE !</huge>
     _styles: []
   _dialogProfile: {fileID: 0}
 --- !u!1 &674860139
@@ -621,7 +628,7 @@ Transform:
   m_GameObject: {fileID: 738171616}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0.98, z: 0}
+  m_LocalPosition: {x: -0.008, y: 0.617, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -698,7 +705,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: DShotgun.Dialogs::DShotgun.Dialogs.CommentFrame
   _name: 
   _text:
-    _text: Regarde avant de traverser
+    _text: <big>DESOLE, BALLE PERDUE !</big>
     _styles: []
   _dialogProfile: {fileID: 0}
 --- !u!1 &876244080
@@ -842,7 +849,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: DShotgun.Dialogs::DShotgun.Dialogs.CommentFrame
   _name: 
   _text:
-    _text: Obstruction a une intervention de police !
+    _text: <big>REGARDEZ DE CHAQUE COTES AVANT DE VOUS FAIRE RENVERSER</big>
     _styles: []
   _dialogProfile: {fileID: 0}
 --- !u!1 &1149165808
@@ -891,7 +898,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: DShotgun.Dialogs::DShotgun.Dialogs.CommentFrame
   _name: 
   _text:
-    _text: Yikes
+    _text: <big>ENCORE UNE BALLE QUE JE PRENDS POUR LA VEUVE ET L'ORPHELIN !</big>
     _styles: []
   _dialogProfile: {fileID: 0}
 --- !u!1 &1245238321
@@ -1012,6 +1019,18 @@ PrefabInstance:
       propertyPath: _passerbyPrefab
       value: 
       objectReference: {fileID: 4329793555458079913, guid: de2a0bf8227f989c693c8e1ca2965d23, type: 3}
+    - target: {fileID: 4484635443893955007, guid: e9def83a0370acf3e8486b563fd06a7a, type: 3}
+      propertyPath: _passerbyPrefabs.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4484635443893955007, guid: e9def83a0370acf3e8486b563fd06a7a, type: 3}
+      propertyPath: '_passerbyPrefabs.Array.data[0]'
+      value: 
+      objectReference: {fileID: 4329793555458079913, guid: de2a0bf8227f989c693c8e1ca2965d23, type: 3}
+    - target: {fileID: 4484635443893955007, guid: e9def83a0370acf3e8486b563fd06a7a, type: 3}
+      propertyPath: '_passerbyPrefabs.Array.data[1]'
+      value: 
+      objectReference: {fileID: 3078040331285997534, guid: f2ab9d8f4d98cdd41ac1ab813b37bcba, type: 3}
     - target: {fileID: 4944924139658283245, guid: e9def83a0370acf3e8486b563fd06a7a, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.60484
@@ -1056,6 +1075,22 @@ PrefabInstance:
       propertyPath: _projOriginal
       value: 
       objectReference: {fileID: 7382063541158425113, guid: 3bfbd145c51f3e7f89eb4ab332611ca5, type: 3}
+    - target: {fileID: 8197452309789852688, guid: e9def83a0370acf3e8486b563fd06a7a, type: 3}
+      propertyPath: _projOriginals.Array.size
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 8197452309789852688, guid: e9def83a0370acf3e8486b563fd06a7a, type: 3}
+      propertyPath: '_projOriginals.Array.data[0]'
+      value: 
+      objectReference: {fileID: 7382063541158425113, guid: 3bfbd145c51f3e7f89eb4ab332611ca5, type: 3}
+    - target: {fileID: 8197452309789852688, guid: e9def83a0370acf3e8486b563fd06a7a, type: 3}
+      propertyPath: '_projOriginals.Array.data[1]'
+      value: 
+      objectReference: {fileID: 7805673852189323136, guid: 5d48aacb8c21c2a40b8369a8d50d217a, type: 3}
+    - target: {fileID: 8197452309789852688, guid: e9def83a0370acf3e8486b563fd06a7a, type: 3}
+      propertyPath: '_projOriginals.Array.data[2]'
+      value: 
+      objectReference: {fileID: 8346240295264030534, guid: ae7f9c537b9ea0142bfcd37f779feea4, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1154,7 +1189,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: DShotgun.Dialogs::DShotgun.Dialogs.CommentFrame
   _name: 
   _text:
-    _text: Connard !!
+    _text: <big>OBSTRUCTION A L'EXERCICE DU POUVOIR !</big>
     _styles: []
   _dialogProfile: {fileID: 0}
 --- !u!1 &1483087136
@@ -1236,7 +1271,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 5
+  m_SortingOrder: 150
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 1591a1265ce785d439afd8a29e72a47a, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -1317,7 +1352,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8451857126543302926, guid: 903ae57aa75fd4e8dbdfb131ef1ea8aa, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: -0.82
       objectReference: {fileID: 0}
     - target: {fileID: 8451857126543302926, guid: 903ae57aa75fd4e8dbdfb131ef1ea8aa, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1572,7 +1607,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: DShotgun.Dialogs::DShotgun.Dialogs.CommentFrame
   _name: 
   _text:
-    _text: bl0bli
+    _text: <big>VOYOU, RIPOUX, TUEUR, MENTEUR, VOLEUR, VOYOU</big>
     _styles: []
   _dialogProfile: {fileID: 0}
 --- !u!1001 &2010781070
@@ -1886,7 +1921,7 @@ GameObject:
   - component: {fileID: 2117912230}
   - component: {fileID: 2117912231}
   m_Layer: 0
-  m_Name: Wait for 25 sec
+  m_Name: Wait for 90 sec
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1919,7 +1954,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1129c48e53f61f24889a822b21214186, type: 3}
   m_Name: 
   m_EditorClassIdentifier: HierarchySequences::HierarchySequences.WaitForDuration
-  _duration: 25
+  _duration: 90
 --- !u!1 &2119898596
 GameObject:
   m_ObjectHideFlags: 0
@@ -1945,7 +1980,7 @@ Transform:
   m_GameObject: {fileID: 2119898596}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -0.82, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -2005,7 +2040,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 170
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: e8f6968ce1cd6b440b2e10987f899cc5, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
