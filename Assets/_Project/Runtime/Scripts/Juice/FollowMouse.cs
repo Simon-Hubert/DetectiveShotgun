@@ -52,14 +52,14 @@ public class FollowMouse : MonoBehaviour
 
     private void OnEnable()
     {
-        DropArea.OnItemApproach += Open;
-        DropArea.OnItemLeave += Close;
+        UIItem.OnUIItemBeginDrag += Open;
+        UIItem.OnUIItemEndDrag += Close;
     }
 
     private void OnDisable()
     {
-        DropArea.OnItemApproach -= Open;
-        DropArea.OnItemLeave -= Close;
+        UIItem.OnUIItemBeginDrag -= Open;
+        UIItem.OnUIItemEndDrag -= Close;
     }
 
     private void Open() => _animator.SetBool(IS_OPEN, true);
