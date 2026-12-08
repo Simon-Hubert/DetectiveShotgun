@@ -56,7 +56,7 @@ namespace DShotgun
             
             if (_current > _duration) {
                 TryHit();
-                Destroy(gameObject, 0.1f);
+                Destroy(gameObject);
             }
         }
 
