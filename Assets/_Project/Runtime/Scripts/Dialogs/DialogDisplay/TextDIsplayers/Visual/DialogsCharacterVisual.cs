@@ -30,10 +30,12 @@ namespace DShotgun.Dialogs
             [SerializeField] private AnimationCurve _curve;
             public float GetEvaluate(float percent) => _curve.Evaluate(percent);
         }
-        
+
         [Header("Components")]
         [SerializeField] private Image _charaRdr;
         [SerializeField] private EventTrigger _charaTrigr;
+        public bool SetEventTrigger { get => _charaTrigr.enabled; set => _charaTrigr.enabled = value; }
+
         [Space(7)]
         [SerializeField, ReadOnly] private Vector2 _initPos;
         [SerializeField, ReadOnly] private Vector2 _initScale;
@@ -70,25 +72,35 @@ namespace DShotgun.Dialogs
             _charaTrigr.enabled = false;
         }
 
+        private CharaState DetermineNextState(bool a_isSpeaker, Sprite a_sprite) {
+            if (a_sprite == null) {
+                return CharaState.Hidden;
+            }
+            else {
+                return a_isSpeaker ? CharaState.Speaker : CharaState.Listener;
+            }
+        }
+
+        public void ChangeSpriteImmediate(bool a_isSpeaker, Sprite a_sprite) {
+            _currentState = DetermineNextState(a_isSpeaker, a_sprite);
+            StateInfos target = GetStateInfos(_currentState);
+            
+            _charaRdr.color = target.GetColor;
+            _charaRdr.transform.localPosition = _initPos + target.GetPosOffset;
+            _charaRdr.transform.localScale = _initScale * target.GetScale;
+            _charaRdr.sprite = a_sprite;
+        }
         public async Awaitable ChangeSpriteAsync(bool a_isSpeaker, Sprite a_sprite, float a_time, CancellationToken a_cancel) {
             try {
-                // Determine the State
-                CharaState next;
-
-                if (a_sprite == null) {
-                    next = CharaState.Hidden;
-                }
-                else {
-                    next = a_isSpeaker ? CharaState.Speaker : CharaState.Listener;
-                }
+                CharaState next = DetermineNextState(a_isSpeaker, a_sprite);
 
                 // Display sprite
-                if (next == _currentState) {
-                    _charaRdr.sprite = a_sprite;
-                    return;
+                if (next != _currentState) {
+                    await StateTransitionAsync(next, a_sprite, a_time, a_cancel);
                 }
-                
-                await StateTransitionAsync(next, a_sprite, a_time, a_cancel);
+                else {
+                    _charaRdr.sprite = a_sprite;
+                }
             }
             catch (OperationCanceledException) {
                 Debug.Log($"'{name}' : Change Sprite Async was cancelled by token", gameObject);
@@ -97,23 +109,25 @@ namespace DShotgun.Dialogs
                 Debug.LogWarning($"'{name}' : Change Sprite Async was cancelled - {e}", gameObject);
             }
             finally {
-                _charaRdr.sprite = a_sprite;
+                
             }
         }
 
-        private async Awaitable StateTransitionAsync(CharaState a_state, Sprite a_sprite, float a_time, CancellationToken a_cancel) {
+        private async Awaitable StateTransitionAsync(CharaState a_nextState, Sprite a_sprite, float a_time, CancellationToken a_cancel) {
             try {
                 StateInfos start = GetStateInfos(_currentState);
-                StateInfos target = GetStateInfos(a_state);
-                
-                if (a_state != CharaState.Hidden) _charaRdr.sprite = a_sprite;
+                StateInfos target = GetStateInfos(a_nextState);
+
+                if (a_nextState != CharaState.Hidden) _charaRdr.sprite = a_sprite;
 
                 float timer = 0;
-                while (timer < a_time) {
+                while (timer < a_time && a_time != 0) {
                     _charaRdr.color = Color.Lerp(start.GetColor, target.GetColor, target.GetEvaluate(timer / a_time));
 
-                    _charaRdr.transform.localPosition = Vector2.Lerp(_initPos + start.GetPosOffset, _initPos + target.GetPosOffset, target.GetEvaluate(timer / a_time));
-                    _charaRdr.transform.localScale = Vector2.Lerp(_initScale * start.GetScale, _initScale * target.GetScale, target.GetEvaluate(timer / a_time));
+                    _charaRdr.transform.localPosition = Vector2.Lerp(_initPos + start.GetPosOffset,
+                        _initPos + target.GetPosOffset, target.GetEvaluate(timer / a_time));
+                    _charaRdr.transform.localScale = Vector2.Lerp(_initScale * start.GetScale,
+                        _initScale * target.GetScale, target.GetEvaluate(timer / a_time));
 
                     await Awaitable.NextFrameAsync(a_cancel);
                     timer += Time.deltaTime;
@@ -123,9 +137,11 @@ namespace DShotgun.Dialogs
                 _charaRdr.transform.localPosition = _initPos + target.GetPosOffset;
                 _charaRdr.transform.localScale = _initScale * target.GetScale;
 
-                _currentState = a_state;
+                _currentState = a_nextState;
             }
-            catch {}
+            catch {
+                
+            }
             finally{
                 
             }
