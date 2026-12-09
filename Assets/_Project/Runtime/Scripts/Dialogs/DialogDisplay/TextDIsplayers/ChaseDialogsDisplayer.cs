@@ -10,11 +10,10 @@ namespace DShotgun.Dialogs
     {
         [Header("Textbox")] 
         [SerializeField] protected Image _leftNameSprite;
-        [SerializeField] protected Image _rightNameSprite;
         [Space(7)]
         [SerializeField] protected Sprite _blankNameSprite;
         
-        [SerializeField] protected TextMeshProUGUI _leftNameText, _rightNameText;
+        [SerializeField] protected TextMeshProUGUI _leftNameText;
         protected Vector2 _leftNamePos, _rightNamePos;
         [Space(7)]
         [SerializeField] protected Vector2 _nameSpriteOffset = new Vector2(0, -20.0f);
@@ -23,7 +22,6 @@ namespace DShotgun.Dialogs
 
         protected void Start() {
             _leftNamePos = _leftNameSprite.transform.position;
-            _rightNamePos = _rightNameSprite.transform.position;
         }
 
         public override async Awaitable DisplayAsync(CharacterDialogData a_dialogData, CancellationToken a_cancel)
@@ -60,40 +58,15 @@ namespace DShotgun.Dialogs
 
         protected void DisplaySpeaker(CharacterDialogData a_dialogData)
         {
-            Debug.Log("BITE");
             SOCharacterDialogProfile profile = GetProfile(a_dialogData);
             
-            _rightNameText.text = "";
             _leftNameText.text = "";
-
-            if (a_dialogData.DialogProfile == _detectiveDialogProfile) {
-                Debug.Log("BITE GAUCHE");
-                _rightNameSprite.sprite = profile.CharaNameSprite;
-                _leftNameSprite.sprite = _blankNameSprite;
-
-                _rightNameSprite.color = new Color(1.0f, 1.0f, 1.0f, 1.0f);
-                _leftNameSprite.color = new Color(0.4f, 0.4f, 0.4f, 1.0f);
-
-                _rightNameText.text = profile.NameDisplayedAsTMP ? a_dialogData.Name : "";
-
-                _leftNameSprite.transform.position = _leftNamePos + _nameSpriteOffset;
-                _rightNameSprite.transform.position = _rightNamePos;
-            }
-            else{
-                Debug.Log("BITE DROITE");
-                _leftNameSprite.sprite = profile.CharaNameSprite;
-                _rightNameSprite.sprite = _blankNameSprite;
-
-                _leftNameSprite.color = new Color(1.0f, 1.0f, 1.0f, 1.0f);
-                _rightNameSprite.color = new Color(0.4f, 0.4f, 0.4f, 1.0f);
-
-                _leftNameText.text = profile.NameDisplayedAsTMP ? a_dialogData.Name : "";
-                
-                _rightNameSprite.transform.position = _rightNamePos + _nameSpriteOffset;
-                _leftNameSprite.transform.position = _leftNamePos;
-            }
             
-            _textBox.sprite = profile.TextBoxSprite;
+            _leftNameSprite.sprite = profile.CharaNameSprite;
+            _leftNameSprite.color = new Color(1.0f, 1.0f, 1.0f, 1.0f);
+            _leftNameText.text = profile.NameDisplayedAsTMP ? a_dialogData.Name : "";
+            
+            _leftNameSprite.transform.position = _leftNamePos;
         }
 
         public override void AddNewComment(CharacterDialogData a_dialogData, int a_id)

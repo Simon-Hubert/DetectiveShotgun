@@ -38,7 +38,6 @@ namespace DShotgun.Dialogs
 
         public void StartExecution()
         {
-            DialogsManager.instance.ShowDialogUI(true);
             _ = ExecuteAsync();
         }
 

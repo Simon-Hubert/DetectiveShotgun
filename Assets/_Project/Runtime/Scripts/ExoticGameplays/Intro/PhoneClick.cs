@@ -2,6 +2,7 @@ using System;
 using NaughtyAttributes;
 using UnityEngine;
 using UnityEngine.Events;
+using UnityEngine.Serialization;
 using Random = UnityEngine.Random;
 
 namespace DShotgun
@@ -24,10 +25,12 @@ namespace DShotgun
         private bool _firstClick = true;
         private bool _simulated = false;
         private bool _stopped = false;
+        private bool _isRestarting = false;
         private Vector3 _originalPos;
 
         [SerializeField] private UnityEvent _onFirstClicked;
-        [SerializeField] private UnityEvent _onRestart;
+        [FormerlySerializedAs("_onRestart")] [SerializeField] private UnityEvent _onBeginRestart;
+        [SerializeField] private UnityEvent _onEndRestart;
 
 #if PHONE_STOP
         private bool _wasOverDialogFrame = false;
@@ -42,10 +45,17 @@ namespace DShotgun
 
         private void FixedUpdate()
         {
+            
 #if!PHONE_STOP
-            if(transform.position.x < 0) _ = ReStartAsync();
-            if(transform.position.x > 1920) _ = ReStartAsync();
-            if(transform.position.y < 0) _ = ReStartAsync();
+            if(transform.position.x < 0) {
+                _ = ReStartAsync();
+            }
+            if(transform.position.x > 1920) {
+                _ = ReStartAsync();
+            }
+            if(transform.position.y < 0) {
+                _ = ReStartAsync();
+            }
 #endif
 
 #if PHONE_STOP
@@ -77,6 +87,8 @@ namespace DShotgun
             }
             transform.position += (Vector3)_speed * Time.fixedDeltaTime;
             transform.Rotate(0,0,_angularSpeed*Time.fixedDeltaTime);
+            
+
         }
 
 
@@ -115,15 +127,17 @@ namespace DShotgun
 
         private async Awaitable ReStartAsync()
         {
-            if(_stopped) return;
-            try
-            {
-                _onRestart?.Invoke();
-                await Awaitable.WaitForSecondsAsync(1f);
+            if(_stopped || _isRestarting) return;
+            try {
+                _isRestarting = true;
+                _onBeginRestart?.Invoke();
                 _firstClick = true;
+                await Awaitable.WaitForSecondsAsync(1.5f);
                 _simulated = false;
                 transform.position = _originalPos;
                 transform.rotation = Quaternion.Euler(0, 0, 0);
+                _onEndRestart?.Invoke();
+                _isRestarting = false;
             }
             catch(Exception e)
             {

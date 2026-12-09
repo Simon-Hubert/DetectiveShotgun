@@ -37,7 +37,7 @@ namespace DShotgun.Dialogs
                 #region Init profile & TMP
                 float delay = Time.deltaTime;
 
-                if (OptionManager.instance.GetCurrentAccessFont == null)
+                if (OptionManager.instance?.GetCurrentAccessFont == null)
                     _textBox.font = profileStruct.DefaultProfile.DefaultFont;
                 
                 _textBox.color = profileStruct.DefaultProfile.DefaultTextColor(_textBox.color);
@@ -61,7 +61,7 @@ namespace DShotgun.Dialogs
                 }
                 int shown = 0;
                 #endregion
-
+                
                 // Text Reading Loop
                 for (int i = 0; i < a_text.Length; i++) {
                     _instruction.ResetLoop();
@@ -74,7 +74,7 @@ namespace DShotgun.Dialogs
                     else {
                         while (profileStruct.typingDelay > delay) {
                             await Awaitable.NextFrameAsync(a_cancel);
-                            delay += Time.deltaTime * OptionManager.instance.ReadingSpeed;
+                            delay += Time.deltaTime * (OptionManager.instance ? OptionManager.instance.ReadingSpeed : 1);
                         }
 
                         delay -= profileStruct.typingDelay;
@@ -99,7 +99,7 @@ namespace DShotgun.Dialogs
                         profileStruct.typingSpeed.AddValue(0);
                     }
                 }
-
+                
                 if (!profileStruct.DefaultProfile.EndTypingSound.IsNull)
                     SoundManager.PlayOneShot(profileStruct.DefaultProfile.EndTypingSound);
             }
@@ -198,7 +198,7 @@ namespace DShotgun.Dialogs
                 }
                 else {
                     // Si les Font forcés sont activés
-                    if (OptionManager.instance.GetCurrentAccessFont != null) {
+                    if (OptionManager.instance?.GetCurrentAccessFont != null) {
                         if (tag.StartsWith("<font") ||
                             tag.StartsWith("</font") ||
                             tag.StartsWith("<color") ||

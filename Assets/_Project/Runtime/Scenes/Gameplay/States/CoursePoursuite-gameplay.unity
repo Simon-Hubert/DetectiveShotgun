@@ -329,6 +329,20 @@ SpringJoint2D:
   m_Distance: 0.91175574
   m_DampingRatio: 1
   m_Frequency: 3
+--- !u!114 &284820234
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 284820224}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a4bdcfae61d3479a8b85211c881a5bd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun::DShotgun.ShotImpactSpriteOverride
+  _ref:
+  - {fileID: 0}
 --- !u!1 &298011546 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 8011159018015578661, guid: a02e88eb42e8a6649a7cf07266bbb89d, type: 3}
@@ -555,7 +569,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2a4bdcfae61d3479a8b85211c881a5bd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: DShotgun::DShotgun.ShotImpactSpriteOverride
-  _ref: {fileID: 0}
+  _ref:
+  - {fileID: 0}
 --- !u!114 &432097631
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -889,6 +904,25 @@ MonoBehaviour:
   _from: {fileID: 1485562809}
   _to: {fileID: 876244081}
   _sensitivity: 1.5
+--- !u!1 &835203485 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 530190002725348152, guid: 15afa71a05bcc2f36aaafbc95f56e0c1, type: 3}
+  m_PrefabInstance: {fileID: 2945656013476849253}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &835203489
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 835203485}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a4bdcfae61d3479a8b85211c881a5bd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun::DShotgun.ShotImpactSpriteOverride
+  _ref:
+  - {fileID: 0}
 --- !u!4 &865299480 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8451857126543302926, guid: 903ae57aa75fd4e8dbdfb131ef1ea8aa, type: 3}
@@ -2179,6 +2213,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 5189067299208004152, guid: e183388741e9a1d428fdf431120c8d73, type: 3}
       insertIndex: -1
       addedObject: {fileID: 284820230}
+    - targetCorrespondingSourceObject: {fileID: 5189067299208004152, guid: e183388741e9a1d428fdf431120c8d73, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 284820234}
     - targetCorrespondingSourceObject: {fileID: 5878855607756385820, guid: e183388741e9a1d428fdf431120c8d73, type: 3}
       insertIndex: -1
       addedObject: {fileID: 2122496329}
@@ -2352,7 +2389,7 @@ GameObject:
   - component: {fileID: 2117912230}
   - component: {fileID: 2117912231}
   m_Layer: 0
-  m_Name: Wait for 90 sec
+  m_Name: Wait for 75 sec
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2385,7 +2422,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1129c48e53f61f24889a822b21214186, type: 3}
   m_Name: 
   m_EditorClassIdentifier: HierarchySequences::HierarchySequences.WaitForDuration
-  _duration: 90
+  _duration: 75
 --- !u!1 &2119898596
 GameObject:
   m_ObjectHideFlags: 0
@@ -2604,6 +2641,9 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 432097629}
     m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 530190002725348152, guid: 15afa71a05bcc2f36aaafbc95f56e0c1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 835203489}
     - targetCorrespondingSourceObject: {fileID: 5573474143725459852, guid: 15afa71a05bcc2f36aaafbc95f56e0c1, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1042191344}

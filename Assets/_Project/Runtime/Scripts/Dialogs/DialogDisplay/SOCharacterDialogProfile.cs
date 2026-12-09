@@ -88,34 +88,34 @@ namespace DShotgun.Dialogs
         
         public CharacterDialogProfile ToStruct { get => new CharacterDialogProfile(this); }
 
-        public SOCharacterDialogProfile GetProfileWithDefault(SOCharacterDialogProfile a_value) {
+        public SOCharacterDialogProfile GetProfileWithDefault(SOCharacterDialogProfile a_default, bool a_overWrittenName = false) {
             SOCharacterDialogProfile result = this;
 
             if (result._textBoxBackground == null) {
-                result._textBoxBackground = a_value.TextBoxSprite;
+                result._textBoxBackground = a_default.TextBoxSprite;
             }
-            if (result._charaNameSprite == null) {
-                result._charaNameSprite = a_value.CharaNameSprite;
-                result._nameDisplayedAsTMP = a_value.NameDisplayedAsTMP;
+            if (result._charaNameSprite == null || a_overWrittenName) {
+                result._charaNameSprite = a_default.CharaNameSprite;
+                result._nameDisplayedAsTMP = a_default.NameDisplayedAsTMP || a_overWrittenName;
             }
             if (result._defaultTypingSound.IsNull) {
-                result._defaultTypingSound = a_value.DefaultTypingSound;
+                result._defaultTypingSound = a_default.DefaultTypingSound;
             }
             if (result._endTypingSound.IsNull) {
-                result._endTypingSound = a_value.EndTypingSound;
+                result._endTypingSound = a_default.EndTypingSound;
             }
 
             if (!result._hasPersonalisedColor) {
-                result.DefaultTextColor(a_value._defaultTextColor);
+                result.DefaultTextColor(a_default._defaultTextColor);
             }
             if (result._defaultFont == null) {
-                result._defaultFont = a_value.DefaultFont;
+                result._defaultFont = a_default.DefaultFont;
             }
             if (!result._hasFontStyle) {
-                result.DefaultFontStyle(a_value._fontStyle);
+                result.DefaultFontStyle(a_default._fontStyle);
             }
             if (!result._hasPersonalisedSpacing) {
-                result.DefaultSpacing(a_value._textSpacing);
+                result.DefaultSpacing(a_default._textSpacing);
             }
 
             result._hasPersonalisedColor = true;
