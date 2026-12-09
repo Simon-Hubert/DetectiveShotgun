@@ -2890,7 +2890,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: DShotgun::DShotgun.ChangeImageColorSequence
   _image: {fileID: 1617039460}
-  _color: {r: 0, g: 0, b: 0, a: 0}
+  _color: {r: 0, g: 0, b: 0, a: 1}
   _duration: 4
   _curve:
     serializedVersion: 2
@@ -4807,6 +4807,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2101121414}
   - component: {fileID: 2101121413}
+  - component: {fileID: 2101121415}
   m_Layer: 0
   m_Name: SEQUENCE
   m_TagString: Untagged
@@ -4860,6 +4861,19 @@ Transform:
   - {fileID: 244251602}
   m_Father: {fileID: 1706684719}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2101121415
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2101121412}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 447ff752794f23443b5c66b22e577850, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: HierarchySequences::HierarchySequences.PlaySequenceAtStart
+  _sequence: {fileID: 2101121413}
 --- !u!1 &2132567911
 GameObject:
   m_ObjectHideFlags: 0

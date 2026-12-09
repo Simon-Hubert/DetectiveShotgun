@@ -220,11 +220,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 24a4099385ff88d93a50a4d1d04fc9ca, type: 3}
   m_Name: 
   m_EditorClassIdentifier: DShotgun.Dialogs::DShotgun.Dialogs.EndOfDialogSequence
---- !u!4 &447667865 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 4462041302312708974, guid: 3e990a9051370c08eb30084c1dbe2c5a, type: 3}
-  m_PrefabInstance: {fileID: 7534215094065849982}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &689966824
 GameObject:
   m_ObjectHideFlags: 0
@@ -260,11 +255,6 @@ Transform:
   - {fileID: 1827232584}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 3.24}
---- !u!50 &1018925347 stripped
-Rigidbody2D:
-  m_CorrespondingSourceObject: {fileID: 8867228908573570588, guid: d1b6efa2efc8083f58efe4d728fa9610, type: 3}
-  m_PrefabInstance: {fileID: 1255507359635250247}
-  m_PrefabAsset: {fileID: 0}
 --- !u!4 &1054597771 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8451857126543302926, guid: 903ae57aa75fd4e8dbdfb131ef1ea8aa, type: 3}
@@ -749,9 +739,10 @@ PrefabInstance:
     - target: {fileID: 7067710819121630202, guid: d1b6efa2efc8083f58efe4d728fa9610, type: 3}
       propertyPath: _transformB
       value: 
-      objectReference: {fileID: 447667865}
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 840650088615170705, guid: d1b6efa2efc8083f58efe4d728fa9610, type: 3}
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 7197666315643068039, guid: d1b6efa2efc8083f58efe4d728fa9610, type: 3}
       insertIndex: -1
@@ -813,7 +804,7 @@ PrefabInstance:
     - target: {fileID: 5676949238154386878, guid: 3e990a9051370c08eb30084c1dbe2c5a, type: 3}
       propertyPath: m_ConnectedRigidBody
       value: 
-      objectReference: {fileID: 1018925347}
+      objectReference: {fileID: 0}
     - target: {fileID: 8032564760414318864, guid: 3e990a9051370c08eb30084c1dbe2c5a, type: 3}
       propertyPath: m_LocalPosition.x
       value: 7.37
@@ -857,7 +848,8 @@ PrefabInstance:
     m_RemovedComponents:
     - {fileID: 5676949238154386878, guid: 3e990a9051370c08eb30084c1dbe2c5a, type: 3}
     - {fileID: 5115687811489873586, guid: 3e990a9051370c08eb30084c1dbe2c5a, type: 3}
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 8038427056028669141, guid: 3e990a9051370c08eb30084c1dbe2c5a, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 3e990a9051370c08eb30084c1dbe2c5a, type: 3}
