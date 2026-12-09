@@ -779,6 +779,17 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 0
   m_SpriteSortPoint: 0
+--- !u!114 &553111862 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 6806683331726417732, guid: a02e88eb42e8a6649a7cf07266bbb89d, type: 3}
+  m_PrefabInstance: {fileID: 2010781070}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c7f284dc9a70b9c1a21d867cb361ffe, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun::FollowMouse
 --- !u!1 &674860139
 GameObject:
   m_ObjectHideFlags: 0
@@ -2235,6 +2246,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2113684917}
   - component: {fileID: 2113684918}
+  - component: {fileID: 2113684919}
   m_Layer: 0
   m_Name: WheelAnimation
   m_TagString: Untagged
@@ -2251,7 +2263,7 @@ Transform:
   m_GameObject: {fileID: 2113684916}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: -4.17, z: 0}
+  m_LocalPosition: {x: 0, y: -4.17, z: 10}
   m_LocalScale: {x: 0.5, y: 0.5, z: 0.5}
   m_ConstrainProportionsScale: 1
   m_Children: []
@@ -2316,6 +2328,19 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &2113684919
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2113684916}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f4436b342df028bf82912fe54faf820, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun::DShotgun.WheelAnimation
+  _shotgun: {fileID: 553111862}
 --- !u!1 &2117912229
 GameObject:
   m_ObjectHideFlags: 0
