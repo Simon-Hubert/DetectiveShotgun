@@ -198,7 +198,7 @@ namespace DShotgun.Dialogs
                 }
                 else {
                     // Si les Font forcés sont activés
-                    if (OptionManager.instance.GetCurrentAccessFont != null) {
+                    if (OptionManager.instance?.GetCurrentAccessFont != null) {
                         if (tag.StartsWith("<font") ||
                             tag.StartsWith("</font") ||
                             tag.StartsWith("<color") ||
