@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Events;
+using UnityEngine.SceneManagement;
 
 namespace DShotgun
 {
@@ -19,6 +20,46 @@ namespace DShotgun
         [SerializeField] private List<JournalEventEntry> _eventEntries = new List<JournalEventEntry>();
         
         private readonly HashSet<string> _receivedEventIDs = new HashSet<string>();
+
+        public static JournalManager Instance { get; private set; }
+
+        [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+        private static void ResetStatics()
+        {
+            Instance = null;
+        }
+
+        private void Awake()
+        {
+            if (Instance != null)
+            {
+                Destroy(gameObject);
+                return;
+            }
+            Instance = this;
+            DontDestroyOnLoad(gameObject);
+            SceneManager.sceneLoaded += HandleSceneLoaded;
+        }
+
+        private void OnDestroy()
+        {
+            if (Instance != this) return;
+            Instance = null;
+            SceneManager.sceneLoaded -= HandleSceneLoaded;
+        }
+
+        private void HandleSceneLoaded(Scene scene, LoadSceneMode mode)
+        {
+            if (mode != LoadSceneMode.Single) return;
+            Clear();
+        }
+
+        public void Clear()
+        {
+            _receivedEventIDs.Clear();
+            foreach (JournalEventEntry rule in _eventEntries) rule.IsCompleted = false;
+            LogSink.ClearJournal();
+        }
 
         private void OnEnable()
         {

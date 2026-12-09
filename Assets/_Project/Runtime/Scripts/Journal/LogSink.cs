@@ -69,6 +69,7 @@ namespace DShotgun
         public static event Action<JournalEntryData> OnNewJournalEntry;
 
         public static event Action<JournalEntryData> OnJournalEntryRaised;
+        public static event Action OnJournalCleared;
 
         //comme ça tout est clear pour de vrai
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
@@ -79,6 +80,7 @@ namespace DShotgun
             OnNewDialogEntry = null;
             OnNewJournalEntry = null;
             OnJournalEntryRaised = null;
+            OnJournalCleared = null;
         }
 
         public static void LogDialog(DialogEntryData data)
@@ -94,6 +96,12 @@ namespace DShotgun
             Debug.Log($"NewQuest => {data.Text} | ID: {data.ID}");
         }
         
+        public static void ClearJournal()
+        {
+            _journalEntries.Clear();
+            OnJournalCleared?.Invoke();
+        }
+
         public static JournalEntryData GetJournalEntryByID(string id)
         {
             return _journalEntries.Find(entry => entry.ID == id);

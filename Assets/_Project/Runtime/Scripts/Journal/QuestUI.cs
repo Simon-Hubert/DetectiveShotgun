@@ -26,12 +26,20 @@ namespace DShotgun
             }
             LogSink.OnNewJournalEntry += AddEntry;
             LogSink.OnJournalEntryRaised += CompleteEntry;
+            LogSink.OnJournalCleared += ClearEntries;
         }
 
         private void OnDestroy()
         {
             LogSink.OnNewJournalEntry -= AddEntry;
             LogSink.OnJournalEntryRaised -= CompleteEntry;
+            LogSink.OnJournalCleared -= ClearEntries;
+        }
+
+        private void ClearEntries()
+        {
+            foreach (Transform child in _entryParent) Destroy(child.gameObject);
+            _entries.Clear();
         }
 
         private void AddEntry(JournalEntryData data)
