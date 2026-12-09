@@ -110,7 +110,7 @@ public class FollowMouse : MonoBehaviour
         }
         
         // Debug.Log($"angle: {angle} | middle angle: {_rotationThreshold[Mathf.FloorToInt(_rotationThreshold.Length / 2)]}");
-        Debug.Log($"Sprite List Position (x: {j} | y: {i} | Index: {spriteIndex:D3})");
+        // Debug.Log($"Sprite List Position (x: {j} | y: {i} | Index: {spriteIndex:D3})");
         if (_animator.GetCurrentAnimatorStateInfo(0).shortNameHash != CLOSED_STATE) return;
         if (spriteIndex >= 0 && spriteIndex < _spriteList.Length) _spriteRenderer.sprite = _spriteList[spriteIndex];
     }

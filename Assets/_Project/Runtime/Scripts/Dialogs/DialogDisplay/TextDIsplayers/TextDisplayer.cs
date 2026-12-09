@@ -45,8 +45,8 @@ namespace DShotgun.Dialogs
             _dumbReader = new TextDumbReader(_mainText);
         }
         protected virtual void Start() {
-            _speakersBaseFont = _speakersName.font;
-            _mainBaseFont = _mainText.font;
+            if (_speakersName) _speakersBaseFont = _speakersName.font;
+            if (_mainText) _mainBaseFont = _mainText.font;
         }
 
         /// <summary>
@@ -58,6 +58,13 @@ namespace DShotgun.Dialogs
             throw new NotImplementedException();
         }
 
+        public virtual void ActionNextState() {
+            
+        }
+        public virtual void ActionNextStep() {
+            
+        }
+
         protected virtual void OnEnable() {
             OptionManager.OnAccessFontUpdated += UpdateFont;
         }
@@ -66,10 +73,10 @@ namespace DShotgun.Dialogs
         }
 
         protected virtual void UpdateFont() {
-            TMP_FontAsset accessFont = OptionManager.instance.GetCurrentAccessFont;
+            TMP_FontAsset accessFont = OptionManager.instance?.GetCurrentAccessFont;
             
-            _speakersName.font = accessFont == null ? _speakersBaseFont : accessFont;
-            _mainText.font = accessFont == null ? _mainBaseFont : accessFont;
+            if (_speakersName) _speakersName.font = accessFont == null ? _speakersBaseFont : accessFont;
+            if (_mainText) _mainText.font = accessFont == null ? _mainBaseFont : accessFont;
         }
     }
     
@@ -78,6 +85,7 @@ namespace DShotgun.Dialogs
         Closed = -1,
         Idle = 0,
         Writing = 1,
-        Waiting = 2
+        Waiting = 2,
+        Closing = 3
     }
 }
