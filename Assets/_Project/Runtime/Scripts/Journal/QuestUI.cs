@@ -44,7 +44,9 @@ namespace DShotgun
         private void CompleteEntry(JournalEntryData data)
         {
             if (string.IsNullOrEmpty(data.ID)) return;
-            if (_entries.TryGetValue(data.ID, out QuestEntry entry)) entry.Complete();
+            if (!_entries.TryGetValue(data.ID, out QuestEntry entry)) return;
+            entry.Complete();
+            if (_visible) entry.PlayPendingStrike();
         }
 
         public void ToggleVisible()
@@ -57,6 +59,7 @@ namespace DShotgun
         {
             _visible = true;
             gameObject.SetActive(true);
+            foreach (QuestEntry entry in _entries.Values) entry.PlayPendingStrike();
             OnShow?.Invoke();
         }
 
