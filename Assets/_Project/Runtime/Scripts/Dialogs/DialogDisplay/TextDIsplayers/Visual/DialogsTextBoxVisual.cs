@@ -9,6 +9,8 @@ using HierarchySequences;
 
 namespace DShotgun.Dialogs
 {
+    
+    [Serializable]
     public class DialogsTextBoxVisual : MonoBehaviour
     {
         [Header("TextBoxes")]
