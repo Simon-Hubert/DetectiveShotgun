@@ -69,6 +69,8 @@ namespace DShotgun.Dialogs
 
                 DialogsNametagVisual nametag = _textBoxA.PrepareNametag(a_dialogData.SpeakingCharacterID);
                 
+                Debug.Log($"DIALOG SHOW VISUAL");
+                
                 List<Awaitable> tasks = new List<Awaitable>();
                 tasks.Add(_inTransition.ExecuteAsync());
                 tasks.Add(_characters.DisplayCharactersVisualAsync(a_dialogData, a_cancel));
@@ -111,6 +113,8 @@ namespace DShotgun.Dialogs
         
         public async Awaitable DisplayDialogVisual(CharacterDialogData a_dialogData, SOCharacterDialogProfile a_profile, CancellationToken a_cancel) {
             try {
+                Debug.Log($"DIALOG CONTINUE VISUAL");
+                
                 if (_lastDialogData.DialogProfile == a_dialogData.DialogProfile &&
                     _lastDialogData.SpeakingCharacterID == a_dialogData.SpeakingCharacterID) {
                     await _characters.DisplayCharactersVisualAsync(a_dialogData, a_cancel);

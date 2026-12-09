@@ -34,6 +34,7 @@ namespace DShotgun.Dialogs
 
         public async Awaitable HideCanvasClean() {
             try {
+                _displayState = TextDisplayState.Closing;
                 await _textBoxVisual.HideDialogVisual(new CancellationTokenSource().Token);
             }
             catch (OperationCanceledException) {
@@ -50,6 +51,8 @@ namespace DShotgun.Dialogs
         public override async Awaitable DisplayAsync(CharacterDialogData a_dialogData, CancellationToken a_cancel) {
             try {
                 SOCharacterDialogProfile profile = GetProfile(a_dialogData);
+
+                while (_displayState == TextDisplayState.Closing) await Awaitable.NextFrameAsync();
                 
                 if (_displayState == TextDisplayState.Closed) {
                     ShowCanvas = true;

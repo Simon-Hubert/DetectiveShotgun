@@ -8,7 +8,10 @@ namespace DShotgun.Dialogs
     public class DialogsCharacterDisplay : MonoBehaviour
     {
         [SerializeField] protected DialogsCharacterVisual _leftChara,_middleChara,_rightChara;
-        protected DialogsCharacterVisual GetCharaVisual(CharaPos a_posing) => GetCharaVisual((int)a_posing);
+
+        protected DialogsCharacterVisual GetCharaVisual(CharaPos a_posing) {
+            return GetCharaVisual((int)a_posing);
+        }
         protected DialogsCharacterVisual GetCharaVisual(int a_posing) {
             switch (a_posing) {
                 case (int)CharaPos.LEFT:
@@ -29,9 +32,9 @@ namespace DShotgun.Dialogs
             try {
                 List<Awaitable> tasks = new List<Awaitable>();
                 
-                tasks.Add(DisplayCharacter(CharaPos.LEFT, null, false, a_cancel));
-                tasks.Add(DisplayCharacter(CharaPos.MIDDLE, null, false, a_cancel));
-                tasks.Add(DisplayCharacter(CharaPos.RIGHT, null, false, a_cancel));
+                tasks.Add(DisplayCharacterAsync(CharaPos.LEFT, null, false, a_cancel));
+                tasks.Add(DisplayCharacterAsync(CharaPos.MIDDLE, null, false, a_cancel));
+                tasks.Add(DisplayCharacterAsync(CharaPos.RIGHT, null, false, a_cancel));
 
                 await DialogsTextBoxVisual.WaitParallelAsync(tasks, a_cancel);
             }
@@ -49,13 +52,14 @@ namespace DShotgun.Dialogs
             try {
                 List<Awaitable> tasks = new List<Awaitable>();
                 
-                tasks.Add(DisplayCharacter(CharaPos.LEFT, a_dialogData.Left, a_dialogData, a_cancel));
-                tasks.Add(DisplayCharacter(CharaPos.MIDDLE, a_dialogData.Middle, a_dialogData, a_cancel));
-                tasks.Add(DisplayCharacter(CharaPos.RIGHT, a_dialogData.Right, a_dialogData, a_cancel));
+                tasks.Add(DisplayCharacterAsync(CharaPos.LEFT, a_dialogData.Left, a_dialogData, a_cancel));
+                tasks.Add(DisplayCharacterAsync(CharaPos.MIDDLE, a_dialogData.Middle, a_dialogData, a_cancel));
+                tasks.Add(DisplayCharacterAsync(CharaPos.RIGHT, a_dialogData.Right, a_dialogData, a_cancel));
 
                 await DialogsTextBoxVisual.WaitParallelAsync(tasks, a_cancel);
-                
-                GetCharaVisual(a_dialogData.SpeakingCharacterID).SetEventTrigger = true;
+
+                DialogsCharacterVisual speaker = GetCharaVisual(a_dialogData.SpeakingCharacterID);
+                if (speaker != null) speaker.SetEventTrigger = true;
             }
             catch (OperationCanceledException) {
                 Debug.Log($"'{name}' : Display Characters Visual Async was cancelled by token", gameObject);
@@ -68,17 +72,23 @@ namespace DShotgun.Dialogs
             }
         }
 
-        private async Awaitable DisplayCharacter(CharaPos a_posing, Sprite a_sprite, CharacterDialogData a_dialogData, CancellationToken a_cancel) {
-            await DisplayCharacter(a_posing, a_sprite, a_dialogData.SpeakingCharacterID == (int)a_posing ? true : false, a_cancel);
+        private async Awaitable DisplayCharacterAsync(CharaPos a_posing, Sprite a_sprite, CharacterDialogData a_dialogData, CancellationToken a_cancel) {
+            await DisplayCharacterAsync(a_posing, a_sprite, a_dialogData.SpeakingCharacterID == (int)a_posing ? true : false, a_cancel);
         }
-        private async Awaitable DisplayCharacter(CharaPos a_posing, Sprite a_sprite, bool a_isSpeaker, CancellationToken a_cancel) {
-            try {
+        private async Awaitable DisplayCharacterAsync(CharaPos a_posing, Sprite a_sprite, bool a_isSpeaker, CancellationToken a_cancel) {
+            try
+            {
                 DialogsCharacterVisual visual = GetCharaVisual(a_posing);
-                
+
                 visual.SetEventTrigger = false;
                 await visual.ChangeSpriteAsync(a_isSpeaker, a_sprite, _transitionTime, a_cancel);
             }
-            catch (OperationCanceledException) {}
+            catch (OperationCanceledException) {
+                Debug.Log($"'{name}' : Display Character Async was cancelled by token", gameObject);
+            }
+            catch (Exception e) {
+                Debug.LogError($"'{name}' : Display Character Async was cancelled - {e}", gameObject);
+            }
         }
     }
 }

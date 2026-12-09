@@ -85,6 +85,7 @@ namespace DShotgun.Dialogs
         Closed = -1,
         Idle = 0,
         Writing = 1,
-        Waiting = 2
+        Waiting = 2,
+        Closing = 3
     }
 }
