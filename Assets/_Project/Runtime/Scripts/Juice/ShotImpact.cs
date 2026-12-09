@@ -13,6 +13,10 @@ namespace DShotgun
         [SerializeField, Tooltip("Distance de l'œil virtuel du tireur devant la planche : plus elle est petite, plus les éclats partent de biais sur les bords de l'écran")]
         private float _shooterDistance = 6f;
 
+        [SerializeField] private LayerMask _depthLayer;
+        [SerializeField] private AnimationCurve _depthCurve;
+        [SerializeField] private float _depthScale;
+
         private static readonly int IMPACT_EVENT = Shader.PropertyToID("OnImpact");
         private static readonly int POSITION_ATTRIBUTE = Shader.PropertyToID("position");
         private static readonly int DIRECTION_ATTRIBUTE = Shader.PropertyToID("direction");
@@ -50,6 +54,8 @@ namespace DShotgun
 
             GameObject impact = _pool.GetShotImpact();
             impact.transform.position = position;
+            float depthScaling = GetDepth(position);
+            impact.transform.localScale = impact.transform.localScale * depthScaling;
 
             Color color = Color.white;
             if (interactableManager != null)
@@ -67,6 +73,19 @@ namespace DShotgun
             }
 
             PlayVfxs(impact, color);
+        }
+
+        private float GetDepth(Vector3 position)
+        {
+            Collider2D hit = Physics2D.OverlapPoint(position, _depthLayer);
+            if (hit) {
+                SpriteRenderer sr = hit.GetComponent<SpriteRenderer>();
+                if (sr) {
+                    return _depthCurve.Evaluate(ReadPixel(sr, position).r) * _depthScale;
+                }
+            }
+
+            return 1;
         }
 
         public void ShootOverride(ShootOverride shootOverrider)
