@@ -21,7 +21,7 @@ namespace DShotgun
 
             if (_pannelList.Length >= 1) {
                 for (int i = 0; i < _pannelList.Length; i++) {
-                    if (i == 0) _pannelList[i].PannelLoader.Activate();
+                    if (i == 0) _pannelList[i].PannelLoader.ActivateAndShow();
                     else _pannelList[i].PannelLoader.Deactivate();
                 }
                 
