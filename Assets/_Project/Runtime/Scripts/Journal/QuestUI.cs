@@ -1,0 +1,70 @@
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.Events;
+
+namespace DShotgun
+{
+    public class QuestUI : MonoBehaviour
+    {
+        [SerializeField] private Transform _entryParent;
+        [SerializeField] private QuestEntry _entryPrefab;
+
+        private readonly Dictionary<string, QuestEntry> _entries = new Dictionary<string, QuestEntry>();
+
+        private bool _visible;
+        public UnityEvent OnShow;
+        public UnityEvent OnHide;
+
+        private void Awake()
+        {
+            Hide();
+            // Quêtes loguées avant que QUEST existe
+            foreach (JournalEntryData data in LogSink.JournalEntries)
+            {
+                AddEntry(data);
+                if (data.Flag) CompleteEntry(data);
+            }
+            LogSink.OnNewJournalEntry += AddEntry;
+            LogSink.OnJournalEntryRaised += CompleteEntry;
+        }
+
+        private void OnDestroy()
+        {
+            LogSink.OnNewJournalEntry -= AddEntry;
+            LogSink.OnJournalEntryRaised -= CompleteEntry;
+        }
+
+        private void AddEntry(JournalEntryData data)
+        {
+            QuestEntry entry = Instantiate(_entryPrefab, _entryParent);
+            entry.Init(data);
+            if (!string.IsNullOrEmpty(data.ID)) _entries[data.ID] = entry;
+        }
+
+        private void CompleteEntry(JournalEntryData data)
+        {
+            if (string.IsNullOrEmpty(data.ID)) return;
+            if (_entries.TryGetValue(data.ID, out QuestEntry entry)) entry.Complete();
+        }
+
+        public void ToggleVisible()
+        {
+            if (_visible) Hide();
+            else Show();
+        }
+
+        public void Show()
+        {
+            _visible = true;
+            gameObject.SetActive(true);
+            OnShow?.Invoke();
+        }
+
+        public void Hide()
+        {
+            _visible = false;
+            gameObject.SetActive(false);
+            OnHide?.Invoke();
+        }
+    }
+}
