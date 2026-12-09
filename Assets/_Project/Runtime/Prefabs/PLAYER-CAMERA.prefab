@@ -211,7 +211,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 8219939717306436932, guid: 431f79f4ea0a0b84e9a0692a9b381cc3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6230591632765636202}
   m_SourcePrefab: {fileID: 100100000, guid: 431f79f4ea0a0b84e9a0692a9b381cc3, type: 3}
 --- !u!4 &3611250085749795232 stripped
 Transform:
@@ -223,7 +226,7 @@ MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 2156265992210069774, guid: 431f79f4ea0a0b84e9a0692a9b381cc3, type: 3}
   m_PrefabInstance: {fileID: 2906647264145560541}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
+  m_GameObject: {fileID: 6504723805014662809}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: f149e698d18086942a76a49c0476ef4d, type: 3}
@@ -234,12 +237,36 @@ MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 8836601799099958187, guid: 431f79f4ea0a0b84e9a0692a9b381cc3, type: 3}
   m_PrefabInstance: {fileID: 2906647264145560541}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
+  m_GameObject: {fileID: 6504723805014662809}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: d52afe4aa63f45647a2ed5e8466a7677, type: 3}
   m_Name: 
   m_EditorClassIdentifier: DShotgun::DShotgun.PlayerInventory
+--- !u!1 &6504723805014662809 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8219939717306436932, guid: 431f79f4ea0a0b84e9a0692a9b381cc3, type: 3}
+  m_PrefabInstance: {fileID: 2906647264145560541}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &6230591632765636202
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6504723805014662809}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 133b5651c4847423db7a6f535c7c4539, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun::DShotgun.MuzzleFlash
+  _muzzlePoint: {fileID: 9003079598520550394}
+  _vfx: {fileID: 7835294990032994038}
+--- !u!2083052967 &7835294990032994038 stripped
+VisualEffect:
+  m_CorrespondingSourceObject: {fileID: 4966048784301796651, guid: 431f79f4ea0a0b84e9a0692a9b381cc3, type: 3}
+  m_PrefabInstance: {fileID: 2906647264145560541}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &8811613083949831240
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -364,3 +391,14 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 2264849956926330540, guid: 70a720b48d158981ea93a20c9cd3969f, type: 3}
   m_PrefabInstance: {fileID: 8811613083949831240}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &9003079598520550394 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 484275877394372530, guid: 70a720b48d158981ea93a20c9cd3969f, type: 3}
+  m_PrefabInstance: {fileID: 8811613083949831240}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c7f284dc9a70b9c1a21d867cb361ffe, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun::FollowMouse
