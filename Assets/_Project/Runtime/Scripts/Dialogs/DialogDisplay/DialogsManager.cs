@@ -29,8 +29,8 @@ namespace DShotgun.Dialogs
             instance = this;
         }
         private void Start() {
-            ShowDialogUI(false);
-            ShowCommentUI(false);
+            _dialogsDisplayer.ShowCanvas = false;
+            _commentDisplayer.ShowCanvas = false;
         }
         
         #if UNITY_EDITOR
@@ -52,7 +52,8 @@ namespace DShotgun.Dialogs
         #endif
         
         public void ShowDialogUI(bool a_state) {
-            _dialogsDisplayer.ShowCanvas = a_state;
+            if (a_state) _dialogsDisplayer.ShowCanvas = a_state;
+            else _dialogsDisplayer.HideCanvasClean();
             
             if (!a_state) {
                 if (!_dialogCancellationTokenSource.IsCancellationRequested)

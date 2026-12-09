@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Threading;
+using System.Collections.Generic;
 using UnityEngine;
 
 namespace DShotgun.Dialogs
@@ -7,18 +8,7 @@ namespace DShotgun.Dialogs
     public class DialogsCharacterDisplay : MonoBehaviour
     {
         [SerializeField] protected DialogsCharacterVisual _leftChara,_middleChara,_rightChara;
-        protected DialogsCharacterVisual GetCharaVisual(CharaPos a_posing) {
-            switch (a_posing) {
-                case CharaPos.LEFT:
-                    return _leftChara;
-                case CharaPos.MIDDLE:
-                    return _middleChara;
-                case CharaPos.RIGHT:
-                    return _rightChara;
-                default :
-                    return null;
-            }
-        }
+        protected DialogsCharacterVisual GetCharaVisual(CharaPos a_posing) => GetCharaVisual((int)a_posing);
         protected DialogsCharacterVisual GetCharaVisual(int a_posing) {
             switch (a_posing) {
                 case (int)CharaPos.LEFT:
@@ -35,14 +25,36 @@ namespace DShotgun.Dialogs
         [SerializeField, Min(0)] private float _transitionTime = 1f;
 
 
+        public async Awaitable HideCharactersVisualAsync(CancellationToken a_cancel) {
+            try {
+                List<Awaitable> tasks = new List<Awaitable>();
+                
+                tasks.Add(DisplayCharacter(CharaPos.LEFT, null, false, a_cancel));
+                tasks.Add(DisplayCharacter(CharaPos.MIDDLE, null, false, a_cancel));
+                tasks.Add(DisplayCharacter(CharaPos.RIGHT, null, false, a_cancel));
+
+                await DialogsTextBoxVisual.WaitParallelAsync(tasks, a_cancel);
+            }
+            catch (OperationCanceledException) {
+                Debug.Log($"'{name}' : Hide Characters Visual Async was cancelled by token", gameObject);
+            }
+            catch (Exception e) {
+                Debug.LogError($"'{name}' : Hide Characters Visual Async was cancelled - {e}", gameObject);
+            }
+            finally {
+                
+            }
+        }
         public async Awaitable DisplayCharactersVisualAsync(CharacterDialogData a_dialogData, CancellationToken a_cancel) {
             try {
-                DisplayCharacter(CharaPos.LEFT, a_dialogData.Left, a_dialogData, a_cancel);
-                DisplayCharacter(CharaPos.MIDDLE, a_dialogData.Middle, a_dialogData, a_cancel);
-                DisplayCharacter(CharaPos.RIGHT, a_dialogData.Right, a_dialogData, a_cancel);
+                List<Awaitable> tasks = new List<Awaitable>();
+                
+                tasks.Add(DisplayCharacter(CharaPos.LEFT, a_dialogData.Left, a_dialogData, a_cancel));
+                tasks.Add(DisplayCharacter(CharaPos.MIDDLE, a_dialogData.Middle, a_dialogData, a_cancel));
+                tasks.Add(DisplayCharacter(CharaPos.RIGHT, a_dialogData.Right, a_dialogData, a_cancel));
 
-                await Awaitable.WaitForSecondsAsync(_transitionTime);
-
+                await DialogsTextBoxVisual.WaitParallelAsync(tasks, a_cancel);
+                
                 GetCharaVisual(a_dialogData.SpeakingCharacterID).SetEventTrigger = true;
             }
             catch (OperationCanceledException) {
@@ -56,11 +68,17 @@ namespace DShotgun.Dialogs
             }
         }
 
-        private void DisplayCharacter(CharaPos a_posing, Sprite a_sprite, CharacterDialogData a_dialogData, CancellationToken a_cancel) {
-            DialogsCharacterVisual visual = GetCharaVisual(a_posing);
-            
-            visual.SetEventTrigger = false;
-            _ = visual.ChangeSpriteAsync(a_dialogData.SpeakingCharacterID == (int)a_posing ? true : false, a_sprite, _transitionTime, a_cancel);
+        private async Awaitable DisplayCharacter(CharaPos a_posing, Sprite a_sprite, CharacterDialogData a_dialogData, CancellationToken a_cancel) {
+            await DisplayCharacter(a_posing, a_sprite, a_dialogData.SpeakingCharacterID == (int)a_posing ? true : false, a_cancel);
+        }
+        private async Awaitable DisplayCharacter(CharaPos a_posing, Sprite a_sprite, bool a_isSpeaker, CancellationToken a_cancel) {
+            try {
+                DialogsCharacterVisual visual = GetCharaVisual(a_posing);
+                
+                visual.SetEventTrigger = false;
+                await visual.ChangeSpriteAsync(a_isSpeaker, a_sprite, _transitionTime, a_cancel);
+            }
+            catch (OperationCanceledException) {}
         }
     }
 }

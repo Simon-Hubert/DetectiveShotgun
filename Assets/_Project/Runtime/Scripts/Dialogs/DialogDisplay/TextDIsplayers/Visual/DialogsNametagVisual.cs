@@ -1,5 +1,6 @@
 using System;
 using System.Threading;
+using HierarchySequences;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
@@ -11,45 +12,46 @@ namespace DShotgun.Dialogs
         [SerializeField] private Image _nametagRdr;
         public Sprite SetNametagSprite { set => _nametagRdr.sprite = value; }
         [SerializeField] private TextMeshProUGUI _nameText;
+        
+        [Header("Transition")]
+        [SerializeField] private Sequence _transition;
         [Space(10)]
-        [SerializeField] private Vector2 _startPosOffset;
-        [SerializeField] private AnimationCurve _curve;
-
-        private Vector2 _initPos;
+        [SerializeField] private Transform _displayPos;
+        [SerializeField] private Transform _startPos;
+        [Space(7)]
+        [SerializeField] private Transform _frontParent;
+        [SerializeField] private Transform _backParent;
 
         
         private void Start() {
-            _initPos = _nametagRdr.transform.localPosition;
-
             HideNametagImmediate();
         }
 
         public void HideNametagImmediate() {
-            _nametagRdr.transform.localPosition = _initPos + _startPosOffset;
+            _nametagRdr.transform.position = _startPos.position;
+            transform.SetParent(_backParent);
+            
             _nametagRdr.gameObject.SetActive(false);
         }
         public void ShowNametagImmediate(Sprite a_sprite, string a_name) {
             _nametagRdr.gameObject.SetActive(true);
             _nametagRdr.sprite = a_sprite;
             _nameText.text = a_name;
-            _nametagRdr.transform.localPosition = _initPos;
+            _nametagRdr.transform.position = _displayPos.position;
+            
+            transform.SetParent(_frontParent);
         }
         
-        public async Awaitable ShowNametagAsync(Sprite a_sprite, string a_name, float a_time, CancellationToken a_cancel) {
+        public async Awaitable ShowNametagAsync(Sprite a_sprite, string a_name, CancellationToken a_cancel) {
             try {
                 _nametagRdr.gameObject.SetActive(true);
+                _nametagRdr.transform.position = _startPos.position;
                 _nametagRdr.sprite = a_sprite;
                 _nameText.text = a_name;
 
-                float timer = 0;
-                while (timer < a_time && a_time != 0) {
-                    _nametagRdr.transform.localPosition = Vector2.Lerp(_initPos + _startPosOffset, _initPos, _curve.Evaluate(timer / a_time));
-
-                    await Awaitable.NextFrameAsync(a_cancel);
-                    timer += Time.deltaTime;
-                }
+                await _transition.ExecuteAsync();
                 
-                _nametagRdr.transform.localPosition = _initPos;
+                _nametagRdr.transform.position = _displayPos.position;
             }
             catch (OperationCanceledException) {
                 Debug.Log($"'{name}' : Show Nametag Async was cancelled by token", gameObject);

@@ -1,47 +1,54 @@
 using UnityEngine;
 using UnityEngine.UI;
 using HierarchySequences;
+using TMPro;
 
 namespace DShotgun.Dialogs
 {
     public class TextBoxesVisual : MonoBehaviour
     {
-        [SerializeField] public Image _background, _textZone;
-        [SerializeField] private DialogsNametagVisual _nametagLeft, _nametagRight;
+        [SerializeField] private Transform _textBoxParent;
+        [Space(10)]
+        [SerializeField] public Image backgroundImg;
+        [SerializeField] public Image textZoneImg;
+        [Space(7)]
+        [SerializeField] private DialogsNametagVisual _nametagLeft;
+        [SerializeField] private DialogsNametagVisual _nametagRight;
         
         [Header("Transition")]
-        [SerializeField] private Sequence _OutTransition;
-        [SerializeField] private Sequence _InTransition;
+        [SerializeField] public Sequence outTransition;
+        [SerializeField] public Sequence inTransition;
         [Space(7)]
-        [SerializeField] private float _nametagTransiTime = 1f;
-
+        [SerializeField] private Transform _OutTarget;
+        public void OutPosImmediate() {
+            _textBoxParent.localPosition = _OutTarget.localPosition;
+            _textBoxParent.localScale = _OutTarget.localScale;
+            _textBoxParent.localRotation = _OutTarget.localRotation;
+        }
+        [SerializeField] private Transform _InTarget;
+        public void InPosImmediate() {
+            _textBoxParent.localPosition = _InTarget.localPosition;
+            _textBoxParent.localScale = _InTarget.localScale;
+            _textBoxParent.localRotation = _InTarget.localRotation;
+        }
+        
         /// <summary>
         /// 
         /// </summary>
-        /// <param name="a_posing"></param>
         /// <returns>The prepared Nametag</returns>
-        public DialogsNametagVisual PrepareNametag(CharaPos a_posing) {
+        public DialogsNametagVisual PrepareNametag(CharaPos a_posing) => PrepareNametag((int)a_posing);
+        public DialogsNametagVisual PrepareNametag(int a_posing) {
             switch (a_posing) {
-                case CharaPos.RIGHT :
-                case CharaPos.MIDDLE :
+                case (int)CharaPos.RIGHT :
+                case (int)CharaPos.MIDDLE :
                     _nametagLeft.HideNametagImmediate();
                     return _nametagRight;
                 
-                case CharaPos.LEFT :
+                case (int)CharaPos.LEFT :
                 default :
                     _nametagRight.HideNametagImmediate();
                     return _nametagLeft;
             }
-        }
-
-        public void SetDecoyParent(Image a_decoy) {
-            a_decoy.transform.SetParent(_background.transform.parent);
-            
-            a_decoy.transform.localPosition = _background.transform.localPosition;
-            a_decoy.transform.localScale = _background.transform.localScale;
-            a_decoy.transform.localRotation = _background.transform.localRotation;
-
-            a_decoy.sprite = _background.sprite;
         }
     }
 }
