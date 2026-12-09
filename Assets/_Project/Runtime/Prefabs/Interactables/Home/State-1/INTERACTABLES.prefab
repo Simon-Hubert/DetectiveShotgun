@@ -1,51 +1,5 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
---- !u!1 &2345485174361618
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 8357049585461117993}
-  - component: {fileID: 4998731839712498424}
-  m_Layer: 0
-  m_Name: RaiseFlagSequence
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &8357049585461117993
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2345485174361618}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 7061268942554603136}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &4998731839712498424
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2345485174361618}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b896da633a456f64fb9d8b0e0f07ab8e, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: DShotgun::DShotgun.RaiseFlagSequence
-  _flag:
-    _flagName: TVOn
 --- !u!1 &15707812480037396
 GameObject:
   m_ObjectHideFlags: 0
@@ -94,147 +48,6 @@ MonoBehaviour:
   _text:
     _text: "Tant que c\u2019est pas le Commissaire, tout va bien, je suis crev\xE9
       l\xE0."
-    _styles: []
-  _dialogProfile: {fileID: 11400000, guid: 9452b6d7898d6504db4569b36c47db86, type: 2}
---- !u!1 &1051535175043329670
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 3528381357574344752}
-  - component: {fileID: 4223864371493411471}
-  m_Layer: 0
-  m_Name: Activate Visuals
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &3528381357574344752
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1051535175043329670}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 7061268942554603136}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &4223864371493411471
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1051535175043329670}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 06887433ba2fc1247a29057828736437, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: HierarchySequences::HierarchySequences.ActivateObject
-  _object: {fileID: 1931004383660988302}
-  _active: 1
---- !u!1 &1351507554330667505
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 5747791985820583624}
-  - component: {fileID: 4311238577392030542}
-  m_Layer: 0
-  m_Name: RaiseFlagSequence
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &5747791985820583624
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1351507554330667505}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 2.0900002, y: 0.75, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 4699064032686050074}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &4311238577392030542
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1351507554330667505}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b896da633a456f64fb9d8b0e0f07ab8e, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: DShotgun::DShotgun.RaiseFlagSequence
-  _flag:
-    _flagName: GlassFilled
---- !u!1 &1370633746721405796
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 5413258979775766933}
-  - component: {fileID: 4523519563953454964}
-  m_Layer: 0
-  m_Name: CommentFrame (1)
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &5413258979775766933
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1370633746721405796}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 3148604388040341513}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &4523519563953454964
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1370633746721405796}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1377d340553a30803855780b85012371, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: DShotgun.Dialogs::DShotgun.Dialogs.CommentFrame
-  _name: Detective Shotgun
-  _text:
-    _text: Tout cet argent qui finirait mieux en whisky tient...
     _styles: []
   _dialogProfile: {fileID: 11400000, guid: 9452b6d7898d6504db4569b36c47db86, type: 2}
 --- !u!1 &1759631135347814376
@@ -341,77 +154,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6a8a3882457b01e438e4a1d24cc811e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: HierarchySequences::HierarchySequences.Sequence
---- !u!1 &5885974417330368166
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 3151797982280418155}
-  - component: {fileID: 5327066329564228447}
-  m_Layer: 0
-  m_Name: Invoke Event with 2 binds
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &3151797982280418155
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5885974417330368166}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 4699064032686050074}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &5327066329564228447
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5885974417330368166}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 69bcb5ae2dda1d84585899ae21a338d1, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: HierarchySequences::HierarchySequences.UnityEventSequence
-  _event:
-    m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 3844172125284745231}
-        m_TargetAssemblyTypeName: DShotgun.ScreenShaker, DShotgun
-        m_MethodName: Shake
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: DShotgun.PlayerInventory, DShotgun
-        m_MethodName: ConsumeItemLoaded
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
 --- !u!1 &7680937904036636248
 GameObject:
   m_ObjectHideFlags: 0
@@ -605,76 +347,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 3467327900786850807, guid: bafdc99f2659560b6856fd03701bd178, type: 3}
-      propertyPath: 'managedReferences[9141532207282389078]'
-      value: DShotgun DShotgun.Always
-      objectReference: {fileID: 0}
-    - target: {fileID: 3467327900786850807, guid: bafdc99f2659560b6856fd03701bd178, type: 3}
-      propertyPath: _interactionCases.Array.data[1]._condition
-      value: 9141532207282389078
-      objectReference: {fileID: 0}
-    - target: {fileID: 3467327900786850807, guid: bafdc99f2659560b6856fd03701bd178, type: 3}
-      propertyPath: _interactionCases.Array.data[0]._action.m_PersistentCalls.m_Calls.Array.data[0].m_Target
-      value: 
-      objectReference: {fileID: 2564429535674345384}
-    - target: {fileID: 3984647345810897065, guid: bafdc99f2659560b6856fd03701bd178, type: 3}
-      propertyPath: _text._text
-      value: "C\u2019est pas sale si de toutes fa\xE7ons je bois toujours le m\xEAme
-        whisky dedans..?"
-      objectReference: {fileID: 0}
     - target: {fileID: 4746299415024080067, guid: bafdc99f2659560b6856fd03701bd178, type: 3}
       propertyPath: m_Name
       value: Verre
       objectReference: {fileID: 0}
-    - target: {fileID: 7708220314185691348, guid: bafdc99f2659560b6856fd03701bd178, type: 3}
-      propertyPath: _impactVfx
-      value: 
-      objectReference: {fileID: 8926484042661614526, guid: d1eb60a719f45884d96949c54029cfe8, type: 3}
-    - target: {fileID: 7947742531192711778, guid: bafdc99f2659560b6856fd03701bd178, type: 3}
-      propertyPath: _text._text
-      value: "J\u2019ai bien fait de claquer ma prime dans ce verre en diamant !"
-      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects:
-    - targetCorrespondingSourceObject: {fileID: 4738036892681977063, guid: bafdc99f2659560b6856fd03701bd178, type: 3}
-      insertIndex: 0
-      addedObject: {fileID: 3151797982280418155}
-    - targetCorrespondingSourceObject: {fileID: 4738036892681977063, guid: bafdc99f2659560b6856fd03701bd178, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 5747791985820583624}
+    m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: bafdc99f2659560b6856fd03701bd178, type: 3}
---- !u!114 &2564429535674345384 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 2549074460186742869, guid: bafdc99f2659560b6856fd03701bd178, type: 3}
-  m_PrefabInstance: {fileID: 69399680035862525}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6a8a3882457b01e438e4a1d24cc811e9, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: HierarchySequences::HierarchySequences.Sequence
 --- !u!4 &3386453747377503673 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 3317348736726321732, guid: bafdc99f2659560b6856fd03701bd178, type: 3}
-  m_PrefabInstance: {fileID: 69399680035862525}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &3844172125284745231 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 3868504712007284722, guid: bafdc99f2659560b6856fd03701bd178, type: 3}
-  m_PrefabInstance: {fileID: 69399680035862525}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2c6e1a5d5bff0ed919060c960b142b76, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: DShotgun::DShotgun.ScreenShaker
---- !u!4 &4699064032686050074 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 4738036892681977063, guid: bafdc99f2659560b6856fd03701bd178, type: 3}
   m_PrefabInstance: {fileID: 69399680035862525}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &207389887117974471
@@ -982,62 +666,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 5306945967338398399}
     m_Modifications:
-    - target: {fileID: 310074050930475095, guid: 82a32ea302437b3598a87f8213e9d7e7, type: 3}
-      propertyPath: m_fontColor.b
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 310074050930475095, guid: 82a32ea302437b3598a87f8213e9d7e7, type: 3}
-      propertyPath: m_fontColor.g
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 310074050930475095, guid: 82a32ea302437b3598a87f8213e9d7e7, type: 3}
-      propertyPath: m_fontColor.r
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2476680492123576221, guid: 82a32ea302437b3598a87f8213e9d7e7, type: 3}
-      propertyPath: m_LocalScale.x
-      value: 0.68
-      objectReference: {fileID: 0}
-    - target: {fileID: 2476680492123576221, guid: 82a32ea302437b3598a87f8213e9d7e7, type: 3}
-      propertyPath: m_LocalScale.y
-      value: 0.68
-      objectReference: {fileID: 0}
-    - target: {fileID: 2476680492123576221, guid: 82a32ea302437b3598a87f8213e9d7e7, type: 3}
-      propertyPath: m_LocalScale.z
-      value: 0.68
-      objectReference: {fileID: 0}
-    - target: {fileID: 2476680492123576221, guid: 82a32ea302437b3598a87f8213e9d7e7, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0.22
-      objectReference: {fileID: 0}
-    - target: {fileID: 2476680492123576221, guid: 82a32ea302437b3598a87f8213e9d7e7, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0.06
-      objectReference: {fileID: 0}
-    - target: {fileID: 2476680492123576221, guid: 82a32ea302437b3598a87f8213e9d7e7, type: 3}
-      propertyPath: m_ConstrainProportionsScale
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 3214382606564051410, guid: 82a32ea302437b3598a87f8213e9d7e7, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4032191186021286382, guid: 82a32ea302437b3598a87f8213e9d7e7, type: 3}
-      propertyPath: _text._text
-      value: "Faudrait que je revoie mon budget t\xE9l\xE9vision."
-      objectReference: {fileID: 0}
-    - target: {fileID: 5701574578301208119, guid: 82a32ea302437b3598a87f8213e9d7e7, type: 3}
-      propertyPath: m_Size.y
-      value: 3.7516906
-      objectReference: {fileID: 0}
-    - target: {fileID: 5701574578301208119, guid: 82a32ea302437b3598a87f8213e9d7e7, type: 3}
-      propertyPath: m_Offset.y
-      value: 0.017415881
-      objectReference: {fileID: 0}
-    - target: {fileID: 6551364029283720959, guid: 82a32ea302437b3598a87f8213e9d7e7, type: 3}
-      propertyPath: _text._text
-      value: "Plus de pile dans la t\xE9l\xE9commande !"
-      objectReference: {fileID: 0}
     - target: {fileID: 7093286874740735719, guid: 82a32ea302437b3598a87f8213e9d7e7, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.71
@@ -1078,81 +706,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 7601143047949243632, guid: 82a32ea302437b3598a87f8213e9d7e7, type: 3}
-      propertyPath: m_Size.x
-      value: 9.07
-      objectReference: {fileID: 0}
-    - target: {fileID: 7601143047949243632, guid: 82a32ea302437b3598a87f8213e9d7e7, type: 3}
-      propertyPath: m_Size.y
-      value: 6.91
-      objectReference: {fileID: 0}
-    - target: {fileID: 7601143047949243632, guid: 82a32ea302437b3598a87f8213e9d7e7, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: 21300000, guid: d6d55dd73f1879a1781f49e0cead5488, type: 3}
-    - target: {fileID: 7601143047949243632, guid: 82a32ea302437b3598a87f8213e9d7e7, type: 3}
-      propertyPath: m_WasSpriteAssigned
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 8913685100112190864, guid: 82a32ea302437b3598a87f8213e9d7e7, type: 3}
       propertyPath: m_Name
       value: Television
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects:
-    - targetCorrespondingSourceObject: {fileID: 6316618445468401884, guid: 82a32ea302437b3598a87f8213e9d7e7, type: 3}
-      insertIndex: 0
-      addedObject: {fileID: 3528381357574344752}
-    - targetCorrespondingSourceObject: {fileID: 6316618445468401884, guid: 82a32ea302437b3598a87f8213e9d7e7, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 8357049585461117993}
-    - targetCorrespondingSourceObject: {fileID: 2154302479557551701, guid: 82a32ea302437b3598a87f8213e9d7e7, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 5413258979775766933}
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 8913685100112190864, guid: 82a32ea302437b3598a87f8213e9d7e7, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1810730486738289427}
+    m_AddedGameObjects: []
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 82a32ea302437b3598a87f8213e9d7e7, type: 3}
---- !u!1 &1931004383660988302 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 3214382606564051410, guid: 82a32ea302437b3598a87f8213e9d7e7, type: 3}
-  m_PrefabInstance: {fileID: 3915749801700105820}
-  m_PrefabAsset: {fileID: 0}
---- !u!4 &3148604388040341513 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 2154302479557551701, guid: 82a32ea302437b3598a87f8213e9d7e7, type: 3}
-  m_PrefabInstance: {fileID: 3915749801700105820}
-  m_PrefabAsset: {fileID: 0}
---- !u!1 &5612695618956100556 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 8913685100112190864, guid: 82a32ea302437b3598a87f8213e9d7e7, type: 3}
-  m_PrefabInstance: {fileID: 3915749801700105820}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1810730486738289427
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5612695618956100556}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 030e9ed0bd7d6d239a23037a95df0114, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: DShotgun::DShotgun.ShotImpactVFXOverride
-  _ref:
-  - {fileID: 8926484042661614526, guid: d1eb60a719f45884d96949c54029cfe8, type: 3}
-  - {fileID: 8926484042661614526, guid: cdb350d23bcbe364ba92ea4a7e5f9eb3, type: 3}
 --- !u!4 &6064065450998276283 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7093286874740735719, guid: 82a32ea302437b3598a87f8213e9d7e7, type: 3}
-  m_PrefabInstance: {fileID: 3915749801700105820}
-  m_PrefabAsset: {fileID: 0}
---- !u!4 &7061268942554603136 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 6316618445468401884, guid: 82a32ea302437b3598a87f8213e9d7e7, type: 3}
   m_PrefabInstance: {fileID: 3915749801700105820}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &4199270929980491445
