@@ -84,17 +84,48 @@ namespace DShotgun
             for (int i = 0; i < _tableaux.Count && i < MAX_TABLEAUX; i++)
             {
                 Entry entry = _tableaux[i];
-                string stateScene = $"{entry.Lieu}-State-{entry.State}";
-                if (!buildIndexes.TryGetValue(entry.Lieu, out int lieuIndex) || !buildIndexes.TryGetValue(stateScene, out int stateIndex))
+                Tableau tableau = new Tableau();
+
+                if (!buildIndexes.TryGetValue(entry.Lieu, out int lieuIndex))
                 {
-                    Debug.LogWarning($"[TableauHotkeys] Touche {DigitKey(i)} ignorée : scène \"{entry.Lieu}\" ou \"{stateScene}\" absente des Build Settings");
-                    _resolved.Add(default);
-                    continue;
+                    Debug.LogWarning($"[TableauHotkeys] Touche {DigitKey(i)} ignorée : décor \"{entry.Lieu}\" absent des Build Settings");
+                }
+                else if (!TryGetState(buildIndexes, entry, out string stateScene, out int stateIndex))
+                {
+                    Debug.LogWarning($"[TableauHotkeys] Touche {DigitKey(i)} ignorée : aucune scène d'état pour \"{entry.Lieu}\" état {entry.State}");
+                }
+                else
+                {
+                    tableau.Name = $"{entry.Lieu} + {stateScene}";
+                    tableau.LieuIndex = lieuIndex;
+                    tableau.StateIndex = stateIndex;
+                    Debug.Log($"[TableauHotkeys] Touche {DigitKey(i)} : {tableau.Name}");
                 }
 
-                _resolved.Add(new Tableau { Name = $"{entry.Lieu} - State {entry.State}", LieuIndex = lieuIndex, StateIndex = stateIndex });
-                Debug.Log($"[TableauHotkeys] Touche {DigitKey(i)} : {_resolved[i].Name}");
+                _resolved.Add(tableau);
             }
+        }
+        private static bool TryGetState(Dictionary<string, int> buildIndexes, Entry entry, out string stateScene, out int stateIndex)
+        {
+            string[] candidates =
+            {
+                $"{entry.Lieu}-State-{entry.State}",
+                $"ScriptedScene_{entry.State}",
+                $"{entry.Lieu}-gameplay",
+            };
+
+            foreach (string candidate in candidates)
+            {
+                if (buildIndexes.TryGetValue(candidate, out stateIndex))
+                {
+                    stateScene = candidate;
+                    return true;
+                }
+            }
+
+            stateScene = null;
+            stateIndex = -1;
+            return false;
         }
 
         private static void Load(Tableau tableau)
