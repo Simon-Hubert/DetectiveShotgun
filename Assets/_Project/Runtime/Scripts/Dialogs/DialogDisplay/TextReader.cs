@@ -30,6 +30,9 @@ namespace DShotgun.Dialogs
             _textUI.text = "";
         }
 
+        public void ComputeText(string text) {
+            _ = ComputeTextAsync(text, destroyCancellationToken);
+        }
         public override async Awaitable ComputeTextAsync(string text, CancellationToken cancel)
         {
             await DumbReader.ComputeTextAsync(text, _dialogProfile, cancel);
