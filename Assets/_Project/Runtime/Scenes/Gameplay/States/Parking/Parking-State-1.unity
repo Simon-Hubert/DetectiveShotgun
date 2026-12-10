@@ -196,7 +196,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 413559757}
+  m_Father: {fileID: 1435933151}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &90609671
 MonoBehaviour:
@@ -541,11 +541,6 @@ Transform:
   - {fileID: 261560320}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!4 &413559757 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 61506758036909842, guid: f64e95f2609198f8796394ea5127e712, type: 3}
-  m_PrefabInstance: {fileID: 440701707371106557}
-  m_PrefabAsset: {fileID: 0}
 --- !u!4 &427178098 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7954761280415254476, guid: ab778f9076274a1f3b6108be248a96a8, type: 3}
@@ -1039,6 +1034,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!4 &1435933151 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5163736768412431243, guid: f64e95f2609198f8796394ea5127e712, type: 3}
+  m_PrefabInstance: {fileID: 440701707371106557}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1436076298
 GameObject:
   m_ObjectHideFlags: 0
@@ -1764,51 +1764,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: DShotgun::DShotgun.TransitionSequence
   _transition: {fileID: 11400000, guid: 6a99e638292ff612aad04d6d41b37feb, type: 2}
   _to: {fileID: 697596520}
---- !u!1 &1723454843
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1723454844}
-  - component: {fileID: 1723454845}
-  m_Layer: 0
-  m_Name: Wait for 3 sec
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &1723454844
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1723454843}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 2083050790}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1723454845
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1723454843}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1129c48e53f61f24889a822b21214186, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: HierarchySequences::HierarchySequences.WaitForDuration
-  _duration: 3
 --- !u!1 &1903518640 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 4637201475682791260, guid: f9c321fcdc9e06ef88d04ce64ee74117, type: 3}
@@ -1981,7 +1936,6 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 2132379484}
-  - {fileID: 1723454844}
   - {fileID: 1647394692}
   - {fileID: 2046266067}
   - {fileID: 70330921}
@@ -2178,7 +2132,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects:
-    - targetCorrespondingSourceObject: {fileID: 61506758036909842, guid: f64e95f2609198f8796394ea5127e712, type: 3}
+    - targetCorrespondingSourceObject: {fileID: 5163736768412431243, guid: f64e95f2609198f8796394ea5127e712, type: 3}
       insertIndex: -1
       addedObject: {fileID: 90609670}
     - targetCorrespondingSourceObject: {fileID: 5302891540809660488, guid: f64e95f2609198f8796394ea5127e712, type: 3}

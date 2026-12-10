@@ -150,6 +150,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 428177206}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &59816776 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1417428357819349079, guid: 04ee12cd6fbb266439d18dd0713eb896, type: 3}
+  m_PrefabInstance: {fileID: 722442364070130370}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &65302391
 GameObject:
   m_ObjectHideFlags: 0
@@ -535,7 +540,7 @@ GameObject:
   - component: {fileID: 165086740}
   - component: {fileID: 165086741}
   m_Layer: 0
-  m_Name: Wait for 2,2 sec
+  m_Name: Wait for 2.2 sec
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1434,7 +1439,7 @@ GameObject:
   - component: {fileID: 692039509}
   - component: {fileID: 692039510}
   m_Layer: 0
-  m_Name: Wait for 43 sec
+  m_Name: Wait for 46 sec
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1467,7 +1472,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1129c48e53f61f24889a822b21214186, type: 3}
   m_Name: 
   m_EditorClassIdentifier: HierarchySequences::HierarchySequences.WaitForDuration
-  _duration: 43
+  _duration: 46
 --- !u!1 &700968494
 GameObject:
   m_ObjectHideFlags: 0
@@ -1799,7 +1804,7 @@ GameObject:
   - component: {fileID: 1035325326}
   - component: {fileID: 1035325327}
   m_Layer: 0
-  m_Name: Wait for 0,7 sec
+  m_Name: Wait for 0.7 sec
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2226,7 +2231,7 @@ VideoPlayer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1356352862}
   m_Enabled: 1
-  m_VideoClip: {fileID: 32900000, guid: 466365fce44269f4e995c28618aaf1e9, type: 3}
+  m_VideoClip: {fileID: 32900000, guid: 06b25a71603fedcffba23aef37bad225, type: 3}
   m_TargetCameraAlpha: 1
   m_TargetCamera3DLayout: 0
   m_TargetCamera: {fileID: 0}
@@ -2663,7 +2668,7 @@ GameObject:
   - component: {fileID: 1833951718}
   - component: {fileID: 1833951719}
   m_Layer: 0
-  m_Name: Wait for 1,5 sec
+  m_Name: Wait for 1.5 sec
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2970,19 +2975,47 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4606078851658263455, guid: 04ee12cd6fbb266439d18dd0713eb896, type: 3}
+      propertyPath: OnButtonQuit.m_PersistentCalls.m_Calls.Array.size
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 4606078851658263455, guid: 04ee12cd6fbb266439d18dd0713eb896, type: 3}
+      propertyPath: OnButtonQuit.m_PersistentCalls.m_Calls.Array.data[3].m_Mode
+      value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 4606078851658263455, guid: 04ee12cd6fbb266439d18dd0713eb896, type: 3}
       propertyPath: OnButtonPlay.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
       objectReference: {fileID: 2038136016}
+    - target: {fileID: 4606078851658263455, guid: 04ee12cd6fbb266439d18dd0713eb896, type: 3}
+      propertyPath: OnButtonQuit.m_PersistentCalls.m_Calls.Array.data[3].m_Target
+      value: 
+      objectReference: {fileID: 59816776}
+    - target: {fileID: 4606078851658263455, guid: 04ee12cd6fbb266439d18dd0713eb896, type: 3}
+      propertyPath: OnButtonQuit.m_PersistentCalls.m_Calls.Array.data[3].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4606078851658263455, guid: 04ee12cd6fbb266439d18dd0713eb896, type: 3}
+      propertyPath: OnButtonQuit.m_PersistentCalls.m_Calls.Array.data[3].m_MethodName
+      value: SetActive
+      objectReference: {fileID: 0}
+    - target: {fileID: 4606078851658263455, guid: 04ee12cd6fbb266439d18dd0713eb896, type: 3}
+      propertyPath: OnButtonQuit.m_PersistentCalls.m_Calls.Array.data[3].m_TargetAssemblyTypeName
+      value: UnityEngine.GameObject, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 4606078851658263455, guid: 04ee12cd6fbb266439d18dd0713eb896, type: 3}
+      propertyPath: OnButtonQuit.m_PersistentCalls.m_Calls.Array.data[3].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
     - target: {fileID: 4810561804580850586, guid: 04ee12cd6fbb266439d18dd0713eb896, type: 3}
       propertyPath: m_text
-      value: '<b>Produceur</b>
+      value: '<b>Producers</b>
 
 
 
 
 
 
-        <b>Game Designeur</b>
+        <b>Game Designers</b>
 
 
 
@@ -3006,7 +3039,7 @@ PrefabInstance:
 
 
         <b>Sound
-        Designeur | Musique</b>
+        Designer | Musique</b>
 
 
 
@@ -3064,6 +3097,26 @@ PrefabInstance:
     - target: {fileID: 7872030462683110676, guid: 04ee12cd6fbb266439d18dd0713eb896, type: 3}
       propertyPath: m_Name
       value: CRT_TV
+      objectReference: {fileID: 0}
+    - target: {fileID: 8783581950000885346, guid: 04ee12cd6fbb266439d18dd0713eb896, type: 3}
+      propertyPath: m_VideoClip
+      value: 
+      objectReference: {fileID: 32900000, guid: c90a1ea88da86cfdb91637994ac97c09, type: 3}
+    - target: {fileID: 9027732198599967869, guid: 04ee12cd6fbb266439d18dd0713eb896, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 920
+      objectReference: {fileID: 0}
+    - target: {fileID: 9027732198599967869, guid: 04ee12cd6fbb266439d18dd0713eb896, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 980
+      objectReference: {fileID: 0}
+    - target: {fileID: 9027732198599967869, guid: 04ee12cd6fbb266439d18dd0713eb896, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 285
+      objectReference: {fileID: 0}
+    - target: {fileID: 9027732198599967869, guid: 04ee12cd6fbb266439d18dd0713eb896, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
