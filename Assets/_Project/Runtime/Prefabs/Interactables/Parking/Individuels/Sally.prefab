@@ -497,14 +497,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: DShotgun::DShotgun.ChangeSceneSequence
   _data:
-    Date: 
-    Heure: 
-    Lieu: 
-    Ville: 
-    Background: {fileID: 0}
+    Date: 23 Octobre 1987
+    Heure: 14h32
+    Lieu: Boutique de Damas
+    Ville: Saint-Ouen-sur-Seine
+    Background: {fileID: 1606281779052174325, guid: 8c25b5c5f4c8af572bbcc2283e6b7724, type: 3}
   _tableau: 8
   _state: 13
-  _useData: 0
+  _useData: 1
 --- !u!1 &3343196737220521068
 GameObject:
   m_ObjectHideFlags: 0
@@ -550,6 +550,7 @@ Transform:
   - {fileID: 4063527555068912148}
   - {fileID: 9190009489626519559}
   - {fileID: 3721318430181009981}
+  - {fileID: 5260026947253505226}
   - {fileID: 236271332059708254}
   - {fileID: 7711964462002480302}
   - {fileID: 3156982231711047371}
@@ -805,10 +806,8 @@ MonoBehaviour:
     _spriteId: 19
   _speakingCharacterID: 2
   _text:
-    _text: "Un meurtre au couteau. Un expert en couteaux.<br><wait=0.5>J'ai vraiment
-      besoin de t'expliquer ?<br>Et tu crois que c'est un hasard si la victime est
-      un armurier ?<br>Il cherche \xE0 faire passer un message... et \xE0 se jouer
-      de toi."
+    _text: Un meurtre au couteau. Un expert en couteaux.<br><wait=0.5>J'ai vraiment
+      besoin de t'expliquer ?
     _styles: []
   _moveNextAutomatically: 0
   _useCustomName: 0
@@ -932,7 +931,7 @@ MonoBehaviour:
     _spriteId: 18
   _speakingCharacterID: 0
   _text:
-    _text: "Sally ! <wait=0,5>Toujours un plaisir de te voir.. tu devrais pas \xEAtre
+    _text: "Sally ! <wait=0,5>Toujours un plaisir de t'voir.. tu devrais pas \xEAtre
       au lit \xE0 cette heure-ci ? Les cernes ne t'ont jamais r\xE9ussi."
     _styles: []
   _moveNextAutomatically: 0
@@ -1551,8 +1550,8 @@ MonoBehaviour:
     _spriteId: 18
   _speakingCharacterID: 0
   _text:
-    _text: "Ca me para\xEEt tir\xE9 par les cartouches tout \xE7a. <wait=0,5>J\u2019irai
-      voir sa boutique demain pour me faire <gold>ma propre opinion</gold>."
+    _text: "Ca m'para\xEEt tir\xE9 par les cartouches tout \xE7a. <wait=0,5>J\u2019irai
+      voir sa boutique demain pour m'faire <gold>ma propre opinion</gold>."
     _styles: []
   _moveNextAutomatically: 0
   _useCustomName: 0
@@ -2023,7 +2022,7 @@ MonoBehaviour:
   _speakingCharacterID: 2
   _text:
     _text: "D'accord. Retrouve-moi demain soir au bar, apr\xE8s ton service. Histoire
-      de v\xE9rifier que tu n'as pas encore tout compris de travers."
+      de v\xE9rifier que t'as pas encore tout compris de travers."
     _styles: []
   _moveNextAutomatically: 0
   _useCustomName: 0
@@ -2141,6 +2140,69 @@ MonoBehaviour:
   _name: 
   _useCustomDialogProfile: 0
   _characterDialogProfile: {fileID: 0}
+--- !u!1 &7489456162970210589
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5260026947253505226}
+  - component: {fileID: 6689431514959870971}
+  m_Layer: 0
+  m_Name: Sniper Sally Speaking (5)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5260026947253505226
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7489456162970210589}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2744869909411467770}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6689431514959870971
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7489456162970210589}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bda3114c086f2c47bc6c89832dc4511, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun.Dialogs::DShotgun.Dialogs.DialogFrame
+  _leftRef:
+    _characterId: 3
+    _spriteId: 7
+  _middleRef:
+    _characterId: 0
+    _spriteId: 0
+  _rightRef:
+    _characterId: 7
+    _spriteId: 19
+  _speakingCharacterID: 2
+  _text:
+    _text: "Et tu crois que c'est un hasard si la victime est un armurier ?<br>Il
+      cherche \xE0 faire passer un message... et \xE0 se jouer de toi."
+    _styles: []
+  _moveNextAutomatically: 0
+  _useCustomName: 0
+  _name: 
+  _useCustomDialogProfile: 0
+  _characterDialogProfile: {fileID: 0}
 --- !u!1 &7601594385496566602
 GameObject:
   m_ObjectHideFlags: 0
@@ -2246,8 +2308,8 @@ MonoBehaviour:
     _spriteId: 18
   _speakingCharacterID: 2
   _text:
-    _text: "Shotgun...<wait=0.7> tu pourrais faire attention, tu n\u2019y es pas
-      all\xE9 de main morte sur la sc\xE8ne de crime, il ne me reste rien \xE0 photographier
+    _text: "Shotgun...<wait=0.7> tu pourrais faire attention, t\u2019y es pas all\xE9
+      de main morte sur la sc\xE8ne de crime, il ne me reste rien \xE0 photographier
       pour le journal."
     _styles: []
   _moveNextAutomatically: 0

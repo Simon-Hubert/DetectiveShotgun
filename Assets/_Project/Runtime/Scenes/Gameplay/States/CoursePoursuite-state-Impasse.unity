@@ -129,8 +129,9 @@ GameObject:
   m_Component:
   - component: {fileID: 148187065}
   - component: {fileID: 148187066}
+  - component: {fileID: 148187067}
   m_Layer: 0
-  m_Name: Invoke Event with 1 binds
+  m_Name: Invoke Event with 2 binds
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -178,6 +179,37 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 148187067}
+        m_TargetAssemblyTypeName: DShotgun.Sound.DSoundEmitter, DShotgun.Sound
+        m_MethodName: SoundPlay
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+--- !u!114 &148187067
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 148187064}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 349838ade9826b44fbb84b53b52fb7fb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun.Sound::DShotgun.Sound.DSoundEmitter
+  soundEvent:
+    Guid:
+      Data1: -497046917
+      Data2: 1112459819
+      Data3: -1256289859
+      Data4: 1622851328
+    Path: event:/SFX/Props/SFX_Phone_Ring_LP
 --- !u!1001 &155472541
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -496,6 +528,69 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 8451857126543302926, guid: 903ae57aa75fd4e8dbdfb131ef1ea8aa, type: 3}
   m_PrefabInstance: {fileID: 155472541}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1152931607
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1152931608}
+  - component: {fileID: 1152931609}
+  m_Layer: 0
+  m_Name: DialogFrame (6)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1152931608
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1152931607}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0.028270576, w: 0.9996003}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1.0000001, y: 1.0000001, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1255507359635250248}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1152931609
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1152931607}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bda3114c086f2c47bc6c89832dc4511, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun.Dialogs::DShotgun.Dialogs.DialogFrame
+  _leftRef:
+    _characterId: 3
+    _spriteId: 7
+  _middleRef:
+    _characterId: 0
+    _spriteId: 0
+  _rightRef:
+    _characterId: 13
+    _spriteId: 36
+  _speakingCharacterID: 2
+  _text:
+    _text: "ET CAUS\xC9 UNE <b>DIZAINE D\u2019ACCIDENTS</b> DE LA ROUTE DANS TOUTES
+      LES PUCES DE <b>SAINT-OUEN !!!</b> "
+    _styles: []
+  _moveNextAutomatically: 0
+  _useCustomName: 0
+  _name: 
+  _useCustomDialogProfile: 0
+  _characterDialogProfile: {fileID: 0}
 --- !u!1 &1213473290
 GameObject:
   m_ObjectHideFlags: 0
@@ -978,7 +1073,7 @@ GameObject:
   - component: {fileID: 1734280144}
   - component: {fileID: 1734280145}
   m_Layer: 0
-  m_Name: Invoke Event with 1 binds
+  m_Name: Invoke Event with 2 binds
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1017,6 +1112,18 @@ MonoBehaviour:
       - m_Target: {fileID: 1780929363}
         m_TargetAssemblyTypeName: DShotgun.PhoneAnimation, DShotgun
         m_MethodName: StopRing
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 148187067}
+        m_TargetAssemblyTypeName: DShotgun.Sound.DSoundEmitter, DShotgun.Sound
+        m_MethodName: SoundStop
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -1163,8 +1270,16 @@ PrefabInstance:
       propertyPath: m_Enabled
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2085962302365907988, guid: d1b6efa2efc8083f58efe4d728fa9610, type: 3}
+      propertyPath: _moveNextAutomatically
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2856984713301267264, guid: d1b6efa2efc8083f58efe4d728fa9610, type: 3}
       propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3039848518570245718, guid: d1b6efa2efc8083f58efe4d728fa9610, type: 3}
+      propertyPath: _moveNextAutomatically
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3625396182494643566, guid: d1b6efa2efc8083f58efe4d728fa9610, type: 3}
@@ -1271,6 +1386,15 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -78.831
       objectReference: {fileID: 0}
+    - target: {fileID: 6789788518218659866, guid: d1b6efa2efc8083f58efe4d728fa9610, type: 3}
+      propertyPath: _text._text
+      value: "TU AS PRIS EN CHASSE LE PR\xC9SENTATEUR LE PLUS <big>C\xD4T\xC9</big>
+        DU MOMENT "
+      objectReference: {fileID: 0}
+    - target: {fileID: 6789788518218659866, guid: d1b6efa2efc8083f58efe4d728fa9610, type: 3}
+      propertyPath: _moveNextAutomatically
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7067710819121630202, guid: d1b6efa2efc8083f58efe4d728fa9610, type: 3}
       propertyPath: _transformB
       value: 
@@ -1303,6 +1427,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 7197666315643068039, guid: d1b6efa2efc8083f58efe4d728fa9610, type: 3}
       insertIndex: 0
       addedObject: {fileID: 1734280144}
+    - targetCorrespondingSourceObject: {fileID: 7197666315643068039, guid: d1b6efa2efc8083f58efe4d728fa9610, type: 3}
+      insertIndex: 7
+      addedObject: {fileID: 1152931608}
     - targetCorrespondingSourceObject: {fileID: 7197666315643068039, guid: d1b6efa2efc8083f58efe4d728fa9610, type: 3}
       insertIndex: -1
       addedObject: {fileID: 250560898}
