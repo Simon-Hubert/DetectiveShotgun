@@ -19,6 +19,7 @@ namespace DShotgun
         public static Blackboard Instance { get; private set; }
         
         public static event Action OnFlagRaised;
+        public event Action<string> OnFlagRaisedString; //pardon désolé j'avais pas pensé à mettre le blaz du flag et je veux pas tout changer d'où le second event vraiment pardon. 
 
         private void Awake()
         {
@@ -55,6 +56,7 @@ namespace DShotgun
             }
             _flags[flagName] = true;
             OnFlagRaised?.Invoke();
+            OnFlagRaisedString?.Invoke(flagName);
         }
     }
 }
