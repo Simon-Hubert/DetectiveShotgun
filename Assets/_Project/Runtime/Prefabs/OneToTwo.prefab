@@ -81,7 +81,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 10
   m_MaskInteraction: 0
   m_Sprite: {fileID: -886267571113497612, guid: 475ec43061b8d662e97f6466f9173a23, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -105,6 +105,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f19cdf00c6cdccc71aa62d024c89ae70, type: 3}
   m_Name: 
   m_EditorClassIdentifier: DShotgun::DShotgun.HoverArrows
+  _onClickedEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  blinkCount: 3
+  totalDuration: 5
+  stateChangesPerBlink: 2
 --- !u!61 &2096181949472367225
 BoxCollider2D:
   m_ObjectHideFlags: 0

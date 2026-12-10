@@ -263,13 +263,17 @@ MonoBehaviour:
   - Lieu: Parking
     State: 1
   - Lieu: Damas
-    State: 1
-  - Lieu: PoliceStation
-    State: 1
-  - Lieu: House
-    State: 2
-  - Lieu: House
     State: 3
+  - Lieu: CoursePoursuite
+    State: 1
+  - Lieu: PoliceStationScripted
+    State: 5
+  - Lieu: Bar
+    State: 6
+  - Lieu: House
+    State: 7
+  - Lieu: Damas
+    State: 8
 --- !u!4 &1278826419
 Transform:
   m_ObjectHideFlags: 0
@@ -280,57 +284,6 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 4.37137, y: 2.74553, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &1349339767
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1349339769}
-  - component: {fileID: 1349339768}
-  m_Layer: 0
-  m_Name: JournalManager
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &1349339768
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1349339767}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 83fc4080774089e46adc9be8ef1728cb, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: DShotgun::DShotgun.JournalManager
-  _eventEntries:
-  - RequiredEventIDs:
-    - Whisky
-    - Television
-    NewEntries:
-    - Text: "D\xE9crocher le t\xE9l\xE9phone"
-      _id: Telephone
---- !u!4 &1349339769
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1349339767}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.7226, y: -0.57977, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -462,4 +415,3 @@ SceneRoots:
   - {fileID: 1993314779}
   - {fileID: 1901632859}
   - {fileID: 1278826419}
-  - {fileID: 1349339769}
