@@ -776,6 +776,25 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f19cdf00c6cdccc71aa62d024c89ae70, type: 3}
   m_Name: 
   m_EditorClassIdentifier: DShotgun::DShotgun.HoverArrows
+--- !u!1 &992695727 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4693603855110720260, guid: e3a0018479ca9b3b1b2a465e1f39e49c, type: 3}
+  m_PrefabInstance: {fileID: 4688224764354385326}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &992695734
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 992695727}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a4bdcfae61d3479a8b85211c881a5bd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun::DShotgun.ShotImpactSpriteOverride
+  _ref:
+  - {fileID: 0}
 --- !u!1 &1000001578
 GameObject:
   m_ObjectHideFlags: 0
@@ -2603,7 +2622,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 4693603855110720260, guid: e3a0018479ca9b3b1b2a465e1f39e49c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 992695734}
   m_SourcePrefab: {fileID: 100100000, guid: e3a0018479ca9b3b1b2a465e1f39e49c, type: 3}
 --- !u!1001 &4957500155546340382
 PrefabInstance:

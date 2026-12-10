@@ -2340,7 +2340,7 @@ GameObject:
   - component: {fileID: 1107273835394263131}
   - component: {fileID: 3152213338921808532}
   m_Layer: 0
-  m_Name: Wait for 1,5 sec
+  m_Name: Wait for 1.5 sec
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2936,7 +2936,7 @@ GameObject:
   - component: {fileID: 1841671490235209990}
   - component: {fileID: 5703349523093509166}
   m_Layer: 0
-  m_Name: Wait for 0,5 sec
+  m_Name: Wait for 0.5 sec
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5891,13 +5891,35 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6966356134055296283, guid: 9bb982c173e007664ad3853ebecf17d1, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8709283299565570432}
   m_SourcePrefab: {fileID: 100100000, guid: 9bb982c173e007664ad3853ebecf17d1, type: 3}
 --- !u!4 &2603613332506253467 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2687261726305321248, guid: 9bb982c173e007664ad3853ebecf17d1, type: 3}
   m_PrefabInstance: {fileID: 102165269391022523}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &7045742236529960096 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6966356134055296283, guid: 9bb982c173e007664ad3853ebecf17d1, type: 3}
+  m_PrefabInstance: {fileID: 102165269391022523}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &8709283299565570432
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7045742236529960096}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a4bdcfae61d3479a8b85211c881a5bd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun::DShotgun.ShotImpactSpriteOverride
+  _ref:
+  - {fileID: 0}
 --- !u!1001 &3204070757272852189
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6041,10 +6063,32 @@ PrefabInstance:
       insertIndex: 2
       addedObject: {fileID: 1841671490235209990}
     m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 196150377872740654, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5670734622775266251}
     - targetCorrespondingSourceObject: {fileID: 5177873028499583391, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
       insertIndex: -1
       addedObject: {fileID: 6305767555984789693}
   m_SourcePrefab: {fileID: 100100000, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
+--- !u!1 &3373188261141727219 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 196150377872740654, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
+  m_PrefabInstance: {fileID: 3204070757272852189}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &5670734622775266251
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3373188261141727219}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a4bdcfae61d3479a8b85211c881a5bd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun::DShotgun.ShotImpactSpriteOverride
+  _ref:
+  - {fileID: 0}
 --- !u!4 &4688553903580164740 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7883044889571468377, guid: 70f65bc8ccd375413ba5c4fd712da200, type: 3}
@@ -7974,8 +8018,30 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6979707265416085668, guid: d8cb2184bb50166da927dc1040341786, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1200610954098863339}
   m_SourcePrefab: {fileID: 100100000, guid: d8cb2184bb50166da927dc1040341786, type: 3}
+--- !u!1 &874231933995826633 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6979707265416085668, guid: d8cb2184bb50166da927dc1040341786, type: 3}
+  m_PrefabInstance: {fileID: 7853437212053568877}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1200610954098863339
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 874231933995826633}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a4bdcfae61d3479a8b85211c881a5bd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun::DShotgun.ShotImpactSpriteOverride
+  _ref:
+  - {fileID: 0}
 --- !u!4 &1876875929961740318 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8570635131466859891, guid: d8cb2184bb50166da927dc1040341786, type: 3}
