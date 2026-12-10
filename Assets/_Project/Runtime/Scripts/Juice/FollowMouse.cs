@@ -101,8 +101,8 @@ public class FollowMouse : MonoBehaviour
         _index = spriteIndex;
 
         _vfxSpawnPos = (Vector2)_vfxMinSpawnPos.position + 
-                       new Vector2(GetSpawnPosThreshold.x * (_invertWidth ? (_widthThreshold - j) : j), 
-                           GetSpawnPosThreshold.y * (_invertHeight ? i : (_widthThreshold - i)));
+                       new Vector2(GetSpawnPosThreshold.x * (_invertWidth ? (_widthThreshold - j) : j) - GetSpawnPosThreshold.x - 0.5f, 
+                           GetSpawnPosThreshold.y * (_invertHeight ? i : (_widthThreshold - i)) - GetSpawnPosThreshold.y - 0.5f);
 
         if (_test) {
             _test.position = _vfxSpawnPos;

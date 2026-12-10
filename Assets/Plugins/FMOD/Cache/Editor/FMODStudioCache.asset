@@ -269,7 +269,34 @@ MonoBehaviour:
   Parameters: []
   MinDistance: 1
   MaxDistance: 20
-  Length: 0
+  Length: 50886
+--- !u!114 &-4305915911866096736
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Music/MUS_Transition
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Music/MUS_Transition
+  Guid:
+    Data1: 614942987
+    Data2: 1118758614
+    Data3: 301279665
+    Data4: -1477227909
+  Banks:
+  - {fileID: 5249210330089907727}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 330213
 --- !u!114 &-4046012719270254422
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -297,6 +324,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &-3445522908797516131
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Music/MUS_Parking_Scene
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Music/MUS_Parking_Scene
+  Guid:
+    Data1: 1416266070
+    Data2: 1089373982
+    Data3: 997256873
+    Data4: -273282979
+  Banks:
+  - {fileID: 5249210330089907727}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 212349
 --- !u!114 &-3423712999139948947
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -584,13 +638,16 @@ MonoBehaviour:
   - {fileID: -4764847500021507314}
   - {fileID: -8564226013024441726}
   - {fileID: 7221665775737034794}
+  - {fileID: -4305915911866096736}
+  - {fileID: 2401587305748836880}
+  - {fileID: -3445522908797516131}
   EditorParameters: []
   MasterBanks:
   - {fileID: 5249210330089907727}
   StringsBanks:
   - {fileID: 423755967197646914}
   cacheVersion: 131861
-  cacheTime: 639319744211962760
+  cacheTime: 639325149823753676
   SerializableEventsDict:
   - key: event:/UI/Writing/UI_Typewriter_End_OS
     index: 0
@@ -646,6 +703,12 @@ MonoBehaviour:
     index: 25
   - key: event:/Music/MUS_Sound_Test_OS
     index: 26
+  - key: event:/Music/MUS_Transition
+    index: 27
+  - key: event:/Music/MUS_Chase_Scene
+    index: 28
+  - key: event:/Music/MUS_Parking_Scene
+    index: 29
 --- !u!114 &423755967197646914
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -661,11 +724,38 @@ MonoBehaviour:
   Path: FMODDetectiveShotgun/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639319744211962760
+  lastModified: 639325149823753676
   FileSizes:
   - Name: Desktop
-    Value: 2320
+    Value: 2448
   Exists: 1
+--- !u!114 &2401587305748836880
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Music/MUS_Chase_Scene
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Music/MUS_Chase_Scene
+  Guid:
+    Data1: 1350579741
+    Data2: 1197417613
+    Data3: -1707779189
+    Data4: 2089211557
+  Banks:
+  - {fileID: 5249210330089907727}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 75337
 --- !u!114 &2479840902819247651
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -692,7 +782,7 @@ MonoBehaviour:
   Parameters: []
   MinDistance: 1
   MaxDistance: 20
-  Length: 7000
+  Length: 9000
 --- !u!114 &2847679376995307989
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -789,10 +879,10 @@ MonoBehaviour:
   Path: FMODDetectiveShotgun/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639319744211961216
+  lastModified: 639325149823733682
   FileSizes:
   - Name: Desktop
-    Value: 1795040
+    Value: 8763424
   Exists: 1
 --- !u!114 &6526121589849775858
 MonoBehaviour:
