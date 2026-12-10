@@ -7,6 +7,7 @@ namespace DShotgun
 {
     public class FalseVideoTimer : MonoBehaviour {
         [SerializeField] private TextMeshProUGUI _timerText;
+        [SerializeField] private TextMeshProUGUI[] _duplicateText;
         [SerializeField] private float _multiplier = 1.0f;
         public float Multiplier { get => _multiplier; set => _multiplier = value; }
 
@@ -20,7 +21,12 @@ namespace DShotgun
         [SerializeField] private bool _show = true;
         public bool IsShown { get => _show; }
         
-        private void SetTimerText() => _timerText.text = _show ? $"{GetHoursDisplay}:{_minutes.ToString("D2")}:{_seconds.ToString("D2")}" : string.Empty;
+        private void SetTimerText()
+        { 
+            _timerText.text = _show ? $"{GetHoursDisplay}:{_minutes.ToString("D2")}:{_seconds.ToString("D2")}" : string.Empty;
+            
+            foreach (var text in _duplicateText) text.text = _timerText.text;
+        }
         private string GetHoursDisplay { get => _hours > 99 ? _hours.ToString() : _hours.ToString("D2"); }
 
         private void Start() {
