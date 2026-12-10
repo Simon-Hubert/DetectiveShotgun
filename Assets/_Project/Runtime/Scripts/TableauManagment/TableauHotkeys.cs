@@ -88,13 +88,23 @@ namespace DShotgun
                 if (!buildIndexes.TryGetValue(entry.Lieu, out int lieuIndex) || !buildIndexes.TryGetValue(stateScene, out int stateIndex))
                 {
                     Debug.LogWarning($"[TableauHotkeys] Touche {DigitKey(i)} ignorée : scène \"{entry.Lieu}\" ou \"{stateScene}\" absente des Build Settings");
-                    _resolved.Add(default);
+                    stateScene = $"ScriptedScene_{entry.State}";
+                    Debug.Log($"[TableauHotkeys] Touche {DigitKey(i)} : tentative de chargement de la scène \"{stateScene}\"");
+                    if (buildIndexes.TryGetValue(stateScene, out int buildIndex))
+                    {
+                        _resolved.Add(new Tableau { Name = stateScene, LieuIndex = lieuIndex, StateIndex = buildIndex });
+                    }
+                    stateScene = $"CoursePoursuite-gameplay";
+                    _resolved.Add(new Tableau { Name = stateScene, LieuIndex = lieuIndex, StateIndex = buildIndex });
+                    Debug.Log($"[TableauHotkeys] Touche {DigitKey(i)} : {_resolved[i].Name}");
+
                     continue;
                 }
 
                 _resolved.Add(new Tableau { Name = $"{entry.Lieu} - State {entry.State}", LieuIndex = lieuIndex, StateIndex = stateIndex });
                 Debug.Log($"[TableauHotkeys] Touche {DigitKey(i)} : {_resolved[i].Name}");
             }
+            
         }
 
         private static void Load(Tableau tableau)
