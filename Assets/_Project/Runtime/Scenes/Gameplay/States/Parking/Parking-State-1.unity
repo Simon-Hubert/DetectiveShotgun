@@ -119,6 +119,70 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!4 &25688183 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7993506189229936972, guid: e3a0018479ca9b3b1b2a465e1f39e49c, type: 3}
+  m_PrefabInstance: {fileID: 4688224764354385326}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &90609669
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 90609670}
+  - component: {fileID: 90609671}
+  m_Layer: 0
+  m_Name: Invoke Event with 1 binds
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &90609670
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 90609669}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 413559757}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &90609671
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 90609669}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 69bcb5ae2dda1d84585899ae21a338d1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: HierarchySequences::HierarchySequences.UnityEventSequence
+  _event:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 1903518646}
+        m_TargetAssemblyTypeName: DShotgun.HoverArrows, DShotgun
+        m_MethodName: Blink
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!1 &261444899
 GameObject:
   m_ObjectHideFlags: 0
@@ -173,10 +237,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 385885138}
     m_Modifications:
-    - target: {fileID: 1197732385247340930, guid: f9c321fcdc9e06ef88d04ce64ee74117, type: 3}
-      propertyPath: m_SortingOrder
-      value: 1
-      objectReference: {fileID: 0}
     - target: {fileID: 2096181949472367225, guid: f9c321fcdc9e06ef88d04ce64ee74117, type: 3}
       propertyPath: m_Size.x
       value: 27.152264
@@ -388,6 +448,16 @@ Transform:
   - {fileID: 261560320}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!4 &413559757 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 61506758036909842, guid: f64e95f2609198f8796394ea5127e712, type: 3}
+  m_PrefabInstance: {fileID: 440701707371106557}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &427178098 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7954761280415254476, guid: ab778f9076274a1f3b6108be248a96a8, type: 3}
+  m_PrefabInstance: {fileID: 4957500155546340382}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &436214059
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -514,6 +584,65 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 8400585901530517012, guid: f9c321fcdc9e06ef88d04ce64ee74117, type: 3}
   m_PrefabInstance: {fileID: 2281018169002890412}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &607269319
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 607269320}
+  - component: {fileID: 607269321}
+  m_Layer: 0
+  m_Name: Invoke Event with 1 binds
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &607269320
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 607269319}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 25688183}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &607269321
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 607269319}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 69bcb5ae2dda1d84585899ae21a338d1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: HierarchySequences::HierarchySequences.UnityEventSequence
+  _event:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 1579014175}
+        m_TargetAssemblyTypeName: DShotgun.HoverArrows, DShotgun
+        m_MethodName: Blink
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!1 &697596518
 GameObject:
   m_ObjectHideFlags: 0
@@ -607,6 +736,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6a8a3882457b01e438e4a1d24cc811e9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: HierarchySequences::HierarchySequences.Sequence
+--- !u!114 &796569778 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 9035252301592992398, guid: f9c321fcdc9e06ef88d04ce64ee74117, type: 3}
+  m_PrefabInstance: {fileID: 261560319}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f19cdf00c6cdccc71aa62d024c89ae70, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun::DShotgun.HoverArrows
 --- !u!1 &1000001578
 GameObject:
   m_ObjectHideFlags: 0
@@ -1211,11 +1351,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2096181949472367225, guid: f9c321fcdc9e06ef88d04ce64ee74117, type: 3}
       propertyPath: m_Size.x
-      value: 27.152264
+      value: 21.817537
       objectReference: {fileID: 0}
     - target: {fileID: 2096181949472367225, guid: f9c321fcdc9e06ef88d04ce64ee74117, type: 3}
       propertyPath: m_Offset.x
-      value: 0.25466967
+      value: 2.9220324
       objectReference: {fileID: 0}
     - target: {fileID: 2096181949472367225, guid: f9c321fcdc9e06ef88d04ce64ee74117, type: 3}
       propertyPath: m_Offset.y
@@ -1364,6 +1504,17 @@ MonoBehaviour:
       data:
         _flag:
           _flagName: StyletDiscovered
+--- !u!114 &1579014175 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 9035252301592992398, guid: f9c321fcdc9e06ef88d04ce64ee74117, type: 3}
+  m_PrefabInstance: {fileID: 1579014170}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1579014172}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f19cdf00c6cdccc71aa62d024c89ae70, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun::DShotgun.HoverArrows
 --- !u!1 &1647394691
 GameObject:
   m_ObjectHideFlags: 0
@@ -1545,6 +1696,17 @@ MonoBehaviour:
       data:
         _flag:
           _flagName: Rubalise_Destroyed
+--- !u!114 &1903518646 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 9035252301592992398, guid: f9c321fcdc9e06ef88d04ce64ee74117, type: 3}
+  m_PrefabInstance: {fileID: 2281018169002890412}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1903518640}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f19cdf00c6cdccc71aa62d024c89ae70, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun::DShotgun.HoverArrows
 --- !u!1 &1955021951
 GameObject:
   m_ObjectHideFlags: 0
@@ -1696,6 +1858,65 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: HierarchySequences::HierarchySequences.PlaySequenceAtStart
   _sequence: {fileID: 2083050789}
+--- !u!1 &2102496083
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2102496084}
+  - component: {fileID: 2102496085}
+  m_Layer: 0
+  m_Name: Invoke Event with 1 binds
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2102496084
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2102496083}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 427178098}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2102496085
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2102496083}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 69bcb5ae2dda1d84585899ae21a338d1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: HierarchySequences::HierarchySequences.UnityEventSequence
+  _event:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 796569778}
+        m_TargetAssemblyTypeName: DShotgun.HoverArrows, DShotgun
+        m_MethodName: Blink
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!1001 &440701707371106557
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1750,7 +1971,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 61506758036909842, guid: f64e95f2609198f8796394ea5127e712, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 90609670}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: f64e95f2609198f8796394ea5127e712, type: 3}
 --- !u!1001 &2281018169002890412
@@ -2032,14 +2256,6 @@ PrefabInstance:
       propertyPath: _behaviour
       value: 
       objectReference: {fileID: 3985363364643086026}
-    - target: {fileID: 8213711463611000965, guid: e3a0018479ca9b3b1b2a465e1f39e49c, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 13.621
-      objectReference: {fileID: 0}
-    - target: {fileID: 8213711463611000965, guid: e3a0018479ca9b3b1b2a465e1f39e49c, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -4.083
-      objectReference: {fileID: 0}
     - target: {fileID: 8318617408757443496, guid: e3a0018479ca9b3b1b2a465e1f39e49c, type: 3}
       propertyPath: _behaviour
       value: 
@@ -2050,7 +2266,10 @@ PrefabInstance:
       objectReference: {fileID: 328942387}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 7993506189229936972, guid: e3a0018479ca9b3b1b2a465e1f39e49c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 607269320}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: e3a0018479ca9b3b1b2a465e1f39e49c, type: 3}
 --- !u!1001 &4957500155546340382
@@ -2107,7 +2326,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 7954761280415254476, guid: ab778f9076274a1f3b6108be248a96a8, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2102496084}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: ab778f9076274a1f3b6108be248a96a8, type: 3}
 --- !u!1001 &5800156871171535252
