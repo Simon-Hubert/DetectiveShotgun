@@ -14,6 +14,7 @@ GameObject:
   - component: {fileID: 5379423804491752133}
   - component: {fileID: 5020643652657253705}
   - component: {fileID: 9201005055362449357}
+  - component: {fileID: 1412850097137647462}
   m_Layer: 0
   m_Name: Proj
   m_TagString: Untagged
@@ -131,7 +132,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9ba8adc89f54b814d974909c13324ec5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: DShotgun::DShotgun.InteractableManager
-  _priority: 0
+  _priority: 25
   _interactionCases: []
   _aimCases: []
   _onInteracted:
@@ -228,3 +229,17 @@ MonoBehaviour:
   m_EditorClassIdentifier: DShotgun::DShotgun.ShotImpactSpriteOverride
   _ref:
   - {fileID: 0}
+--- !u!114 &1412850097137647462
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6590282265702914317}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 030e9ed0bd7d6d239a23037a95df0114, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun::DShotgun.ShotImpactVFXOverride
+  _ref:
+  - {fileID: 8926484042661614526, guid: cdb350d23bcbe364ba92ea4a7e5f9eb3, type: 3}

@@ -532,6 +532,7 @@ GameObject:
   - component: {fileID: 432097632}
   - component: {fileID: 432097631}
   - component: {fileID: 432097630}
+  - component: {fileID: 432097633}
   m_Layer: 0
   m_Name: ANY
   m_TagString: Untagged
@@ -641,6 +642,20 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 20.663464, y: 13.289665}
   m_EdgeRadius: 0
+--- !u!114 &432097633
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 432097628}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 030e9ed0bd7d6d239a23037a95df0114, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun::DShotgun.ShotImpactVFXOverride
+  _ref:
+  - {fileID: 0}
 --- !u!1 &509888537
 GameObject:
   m_ObjectHideFlags: 0
@@ -904,6 +919,22 @@ MonoBehaviour:
   _from: {fileID: 1485562809}
   _to: {fileID: 876244081}
   _sensitivity: 1.5
+--- !u!114 &781704066 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 316684542396503290, guid: a02e88eb42e8a6649a7cf07266bbb89d, type: 3}
+  m_PrefabInstance: {fileID: 2010781070}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 298011546}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c88f5cead0c0b2a4eb05b5900433f8d1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.2D.Runtime::UnityEngine.Rendering.Universal.PixelPerfectCamera
+--- !u!20 &781704068 stripped
+Camera:
+  m_CorrespondingSourceObject: {fileID: 3968176808971563817, guid: a02e88eb42e8a6649a7cf07266bbb89d, type: 3}
+  m_PrefabInstance: {fileID: 2010781070}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &835203485 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 530190002725348152, guid: 15afa71a05bcc2f36aaafbc95f56e0c1, type: 3}
@@ -1760,19 +1791,27 @@ PrefabInstance:
     - target: {fileID: 3871657757642746579, guid: 903ae57aa75fd4e8dbdfb131ef1ea8aa, type: 3}
       propertyPath: _camera
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 781704068}
     - target: {fileID: 5596344800992167579, guid: 903ae57aa75fd4e8dbdfb131ef1ea8aa, type: 3}
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 6230591632765636202, guid: 903ae57aa75fd4e8dbdfb131ef1ea8aa, type: 3}
+      propertyPath: _muzzlePoint
+      value: 
+      objectReference: {fileID: 553111862}
     - target: {fileID: 6630338075472350369, guid: 903ae57aa75fd4e8dbdfb131ef1ea8aa, type: 3}
       propertyPath: _camera
       value: 
+      objectReference: {fileID: 781704066}
+    - target: {fileID: 7788855788650248204, guid: 903ae57aa75fd4e8dbdfb131ef1ea8aa, type: 3}
+      propertyPath: m_SortingOrder
+      value: 1500
       objectReference: {fileID: 0}
     - target: {fileID: 8350584973167210311, guid: 903ae57aa75fd4e8dbdfb131ef1ea8aa, type: 3}
       propertyPath: _camera
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 781704068}
     - target: {fileID: 8451857126543302926, guid: 903ae57aa75fd4e8dbdfb131ef1ea8aa, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -2260,7 +2299,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9217677527080033374, guid: a02e88eb42e8a6649a7cf07266bbb89d, type: 3}
       propertyPath: _defaultTimeToHide
-      value: 2
+      value: 0.5
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
