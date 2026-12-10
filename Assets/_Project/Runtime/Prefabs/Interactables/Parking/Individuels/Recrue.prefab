@@ -310,7 +310,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: DShotgun.Dialogs::DShotgun.Dialogs.DialogFrame
   _leftRef:
     _characterId: 3
-    _spriteId: 7
+    _spriteId: 44
   _middleRef:
     _characterId: 0
     _spriteId: 0
@@ -379,7 +379,7 @@ MonoBehaviour:
     _spriteId: 0
   _rightRef:
     _characterId: 5
-    _spriteId: 12
+    _spriteId: 13
   _speakingCharacterID: 2
   _text:
     _text: "<bounce><gold><size=280%>D\xC9TECTIVE SHOTGUN ?!</size>"
@@ -441,7 +441,7 @@ MonoBehaviour:
     _spriteId: 0
   _rightRef:
     _characterId: 5
-    _spriteId: 12
+    _spriteId: 14
   _speakingCharacterID: 2
   _text:
     _text: " Je suis votre plus grand fan !<wait=0,5> J\u2019ai d\xE9coup\xE9 tous
@@ -533,7 +533,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: 49364d7ee626ae1459a8719548df2812, type: 3}
+  m_Sprite: {fileID: 21300000, guid: a25cc56ec95e07d43856cf3ffe9f05df, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -541,7 +541,7 @@ SpriteRenderer:
   m_Size: {x: 6.37, y: 10.91}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
-  m_WasSpriteAssigned: 0
+  m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
 --- !u!1 &3091948625494206067
 GameObject:
@@ -784,7 +784,8 @@ MonoBehaviour:
     _spriteId: 12
   _speakingCharacterID: 0
   _text:
-    _text: "Tir de sommation. <wait=0,25>Elle sait ce qu\u2019elle a fait."
+    _text: "T'inqui\xE8te pas, je l'ai rat\xE9e expr\xE8s. <wait=0,25>On g\xE2che
+      pas une Kronenballe."
     _styles: []
   _moveNextAutomatically: 0
   _useCustomName: 0
@@ -1622,6 +1623,51 @@ MonoBehaviour:
       \xE0 lui, aucune poubelle ne br\xFBlera ce soir."
     _styles: []
   _dialogProfile: {fileID: 11400000, guid: 9452b6d7898d6504db4569b36c47db86, type: 2}
+--- !u!1 &7420638726374603142
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6905889945246650675}
+  - component: {fileID: 5306436173084849070}
+  m_Layer: 0
+  m_Name: RaiseJournalSequence
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6905889945246650675
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7420638726374603142}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 6185012547545206635}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5306436173084849070
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7420638726374603142}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c39907d5df77afb42933b3e6ae6cdf0d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun::DShotgun.RaiseJournalSequence
+  _JournalEntryID: Recrue
 --- !u!1 &7860552766902529592
 GameObject:
   m_ObjectHideFlags: 0
@@ -1901,7 +1947,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: DShotgun.Dialogs::DShotgun.Dialogs.DialogFrame
   _leftRef:
     _characterId: 3
-    _spriteId: 7
+    _spriteId: 8
   _middleRef:
     _characterId: 0
     _spriteId: 0
@@ -2007,6 +2053,7 @@ Transform:
   - {fileID: 2111037174897474274}
   - {fileID: 5148541217618276881}
   - {fileID: 1935857666184007585}
+  - {fileID: 6905889945246650675}
   m_Father: {fileID: 8570635131466859891}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &3739547032281315777
