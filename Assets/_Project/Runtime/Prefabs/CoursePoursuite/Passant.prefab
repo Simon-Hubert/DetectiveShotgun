@@ -16,6 +16,7 @@ GameObject:
   - component: {fileID: 5789028628814176587}
   - component: {fileID: 184674073571764401}
   - component: {fileID: 7604964918407364977}
+  - component: {fileID: 6185320945611087342}
   m_Layer: 0
   m_Name: Passant
   m_TagString: Untagged
@@ -88,7 +89,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: DShotgun::DShotgun.Passerby
   _maxPercentRange: {x: 0.16842106, y: 1}
   _scaleRange: {x: 0.2, y: 2}
-  _hitVfxPrefab: {fileID: 0}
+  _hitVfxPrefab: {fileID: 8066500611793641941, guid: cae8b4aaf89f814498c31b0d9310a736, type: 3}
   _hitVfxHeight: -1.6
 --- !u!212 &2691577553489126634
 SpriteRenderer:
@@ -236,3 +237,16 @@ MonoBehaviour:
   _accelFrequency: 1.5
   _spinAngle: 40
   _spinFrequency: 2
+--- !u!114 &6185320945611087342
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1163881243995248946}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4492d19e61ac45738a24b192e3f97dd1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun::DShotgun.PasserbyVisual
+  _revealDuration: 0.8

@@ -9,6 +9,7 @@ namespace DShotgun
         [SerializeField] private Perspective _persp;
         [SerializeField] private float _spawnInterval;
         [SerializeField] private Passerby[] _passerbyPrefabs;
+        [SerializeField] private SpriteRenderer _occluder;
 
         private void Start() {
             _ = ExecuteAsync();
@@ -34,7 +35,7 @@ namespace DShotgun
             int rng = Random.Range(0, _passerbyPrefabs.Length);
             Passerby passerby = Instantiate(_passerbyPrefabs[rng]);
             float p = Random.value;
-            passerby.Init(p > 0.5f, _persp);
+            passerby.Init(p > 0.5f, _persp, _occluder);
         }
     }
 }

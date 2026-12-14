@@ -37,7 +37,9 @@ namespace DShotgun
             _skid = GetComponent<PasserbySkid>();
         }
 
-        public void Init(bool fromLeft, Perspective persp) {
+        public void Init(bool fromLeft, Perspective persp, SpriteRenderer occluder) {
+            PasserbyVisual visual = GetComponent<PasserbyVisual>();
+            if (visual != null) visual.Init(occluder);
             CoursePoursuiteData data = Resources.Load<CoursePoursuiteData>("CoursePoursuiteData");
             _duration = data.BackToFrontDuration;
             _backToFrontCurve = data.BackToFrontCurve;
