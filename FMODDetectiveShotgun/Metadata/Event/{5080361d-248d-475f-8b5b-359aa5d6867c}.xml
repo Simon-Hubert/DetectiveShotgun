@@ -60,7 +60,7 @@
 	<object class="MarkerTrack" id="{78b9bd49-f0a9-4ca1-a6e6-7ca9d560856e}" />
 	<object class="GroupTrack" id="{85553d79-0d0f-4c26-9385-8980795ef573}">
 		<relationship name="modules">
-			<destination>{612031cf-c370-46ec-bac9-27fe31db7d4e}</destination>
+			<destination>{cfa0e0e2-09e0-4955-aade-ac0a6adaea70}</destination>
 		</relationship>
 		<relationship name="mixerGroup">
 			<destination>{6b4741e5-3b70-41b2-a8d2-3b635ae2cc64}</destination>
@@ -68,13 +68,16 @@
 	</object>
 	<object class="Timeline" id="{484f02c1-5264-4663-a5ef-31c53b913d9a}">
 		<relationship name="modules">
-			<destination>{612031cf-c370-46ec-bac9-27fe31db7d4e}</destination>
+			<destination>{cfa0e0e2-09e0-4955-aade-ac0a6adaea70}</destination>
 		</relationship>
 		<relationship name="markers">
 			<destination>{523e8058-6fc2-4ed5-b7df-683aacc8af32}</destination>
 		</relationship>
 	</object>
 	<object class="EventMixerMaster" id="{5403e251-f9c8-485c-86ab-3344966a62e4}">
+		<property name="volume">
+			<value>1</value>
+		</property>
 		<relationship name="modulators">
 			<destination>{ecf41e49-da94-4019-bcb0-efc39178b92b}</destination>
 		</relationship>
@@ -94,18 +97,15 @@
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{831a51f7-67b4-4631-9aeb-1b8442c87b00}" />
-	<object class="SingleSound" id="{612031cf-c370-46ec-bac9-27fe31db7d4e}">
+	<object class="SingleSound" id="{cfa0e0e2-09e0-4955-aade-ac0a6adaea70}">
 		<property name="length">
-			<value>75.337142857142851</value>
+			<value>104.67265306122449</value>
 		</property>
 		<relationship name="audioFile">
-			<destination>{a16188f8-6efe-44dc-9fbd-53469c50580d}</destination>
+			<destination>{9f68ff80-9619-4f94-8b59-97f4d8d78eb4}</destination>
 		</relationship>
 	</object>
 	<object class="EventMixerGroup" id="{6b4741e5-3b70-41b2-a8d2-3b635ae2cc64}">
-		<property name="volume">
-			<value>-1.5</value>
-		</property>
 		<property name="name">
 			<value>Audio 1</value>
 		</property>
@@ -124,7 +124,7 @@
 			<value>0</value>
 		</property>
 		<property name="length">
-			<value>75.337142857142851</value>
+			<value>104.67265306122449</value>
 		</property>
 		<relationship name="timeline">
 			<destination>{484f02c1-5264-4663-a5ef-31c53b913d9a}</destination>
