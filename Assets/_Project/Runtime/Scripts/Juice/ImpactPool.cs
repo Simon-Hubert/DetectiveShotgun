@@ -41,6 +41,7 @@ namespace DShotgun
             int rng = Random.Range(0, _defaultSprites.Length);
             go.GetComponent<SpriteRenderer>().sprite = _defaultSprites[rng];
             go.transform.localScale = _shotImpactPrefab.transform.localScale;
+            ShotImpactVFXAboveBlurOverride.SetLayer(go, _shotImpactPrefab.layer);
 
             VisualEffect[] vfxs = go.GetComponentsInChildren<VisualEffect>();
             VisualEffect[] defaults = _shotImpactPrefab.GetComponentsInChildren<VisualEffect>();

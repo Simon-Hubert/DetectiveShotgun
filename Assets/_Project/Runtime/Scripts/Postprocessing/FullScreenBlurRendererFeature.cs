@@ -39,6 +39,9 @@ public sealed class FullScreenBlurRendererFeature : ScriptableRendererFeature
 	/// <param name="renderingData"></param>
 	public override void AddRenderPasses(ScriptableRenderer renderer, ref RenderingData renderingData)
 	{
+		// La caméra overlay dessine par-dessus le flou : on ne la floute pas
+		if (renderingData.cameraData.renderType == CameraRenderType.Overlay) return;
+
 		bool isPostProcessEnabled = renderingData.postProcessingEnabled && renderingData.cameraData.postProcessEnabled;
 		bool shouldAddRenderPass = isPostProcessEnabled && ShouldAddRenderPass(renderingData.cameraData.cameraType);
 
