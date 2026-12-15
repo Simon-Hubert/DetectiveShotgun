@@ -119,6 +119,11 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1 &8859565 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3724879678758812243, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
+  m_PrefabInstance: {fileID: 7418589119839522801}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &19262246
 GameObject:
   m_ObjectHideFlags: 0
@@ -1268,7 +1273,7 @@ GameObject:
   - component: {fileID: 426788421}
   - component: {fileID: 426788422}
   m_Layer: 0
-  m_Name: Invoke Event with 1 binds
+  m_Name: Invoke Event with 2 binds
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1308,6 +1313,18 @@ MonoBehaviour:
         m_TargetAssemblyTypeName: FMODUnity.StudioEventEmitter, FMODUnity
         m_MethodName: Play
         m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 2104774926}
+        m_TargetAssemblyTypeName: UnityEngine.BoxCollider2D, UnityEngine
+        m_MethodName: set_enabled
+        m_Mode: 6
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
@@ -2472,7 +2489,7 @@ GameObject:
   - component: {fileID: 1056067418}
   - component: {fileID: 1056067419}
   m_Layer: 0
-  m_Name: Invoke Event with 1 binds
+  m_Name: Invoke Event with 2 binds
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2519,6 +2536,18 @@ MonoBehaviour:
           m_FloatArgument: 0
           m_StringArgument: 
           m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 2104774926}
+        m_TargetAssemblyTypeName: UnityEngine.BoxCollider2D, UnityEngine
+        m_MethodName: set_enabled
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 1
         m_CallState: 2
 --- !u!1 &1063296533
 GameObject:
@@ -2626,6 +2655,19 @@ BoxCollider2D:
   m_CorrespondingSourceObject: {fileID: 6447386764583995263, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
   m_PrefabInstance: {fileID: 7418589119839522801}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1156002896
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8859565}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a4bdcfae61d3479a8b85211c881a5bd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun::DShotgun.ShotImpactSpriteOverride
+  _ref: []
 --- !u!1 &1178777124
 GameObject:
   m_ObjectHideFlags: 0
@@ -3415,6 +3457,19 @@ MonoBehaviour:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &1349476448
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7418589119839522804}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7176cfeb2edacd31fb4620834cb0a30d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun.Sound::DShotgun.Sound.ShotImpactSoundOverride
+  _ref: 4
 --- !u!1 &1409240608
 GameObject:
   m_ObjectHideFlags: 0
@@ -4834,6 +4889,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: DShotgun::DShotgun.SwitchStateSequence
   _state: 0
+--- !u!114 &2031894396
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7418589119839522802}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7176cfeb2edacd31fb4620834cb0a30d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun.Sound::DShotgun.Sound.ShotImpactSoundOverride
+  _ref: 4
 --- !u!1 &2068244360
 GameObject:
   m_ObjectHideFlags: 0
@@ -4993,6 +5061,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: HierarchySequences::HierarchySequences.PlaySequenceAtStart
   _sequence: {fileID: 2083050789}
+--- !u!61 &2104774926 stripped
+BoxCollider2D:
+  m_CorrespondingSourceObject: {fileID: 8752612200837716075, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
+  m_PrefabInstance: {fileID: 7418589119839522801}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &2136929848
 GameObject:
   m_ObjectHideFlags: 0
@@ -5151,13 +5224,217 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6527932726419884519, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7418589119839522814}
+    - targetCorrespondingSourceObject: {fileID: 6527932726419884519, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7418589119839522819}
+    - targetCorrespondingSourceObject: {fileID: 3521038714754471164, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7418589119839522813}
+    - targetCorrespondingSourceObject: {fileID: 3521038714754471164, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7418589119839522818}
+    - targetCorrespondingSourceObject: {fileID: 3724879678758812243, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1156002896}
+    - targetCorrespondingSourceObject: {fileID: 5612695618956100556, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7418589119839522812}
+    - targetCorrespondingSourceObject: {fileID: 5612695618956100556, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7418589119839522817}
+    - targetCorrespondingSourceObject: {fileID: 4695196743690068798, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7418589119839522811}
+    - targetCorrespondingSourceObject: {fileID: 4695196743690068798, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7418589119839522816}
+    - targetCorrespondingSourceObject: {fileID: 7470630698579434634, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7418589119839522810}
+    - targetCorrespondingSourceObject: {fileID: 7470630698579434634, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7418589119839522815}
+    - targetCorrespondingSourceObject: {fileID: 2492643120786399525, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1349476448}
+    - targetCorrespondingSourceObject: {fileID: 4755874471566611555, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2031894396}
   m_SourcePrefab: {fileID: 100100000, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
+--- !u!1 &7418589119839522802 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4755874471566611555, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
+  m_PrefabInstance: {fileID: 7418589119839522801}
+  m_PrefabAsset: {fileID: 0}
 --- !u!212 &7418589119839522803 stripped
 SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 3848901412177048188, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
   m_PrefabInstance: {fileID: 7418589119839522801}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &7418589119839522804 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2492643120786399525, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
+  m_PrefabInstance: {fileID: 7418589119839522801}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &7418589119839522805 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7470630698579434634, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
+  m_PrefabInstance: {fileID: 7418589119839522801}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &7418589119839522806 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4695196743690068798, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
+  m_PrefabInstance: {fileID: 7418589119839522801}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &7418589119839522807 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5612695618956100556, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
+  m_PrefabInstance: {fileID: 7418589119839522801}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &7418589119839522808 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3521038714754471164, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
+  m_PrefabInstance: {fileID: 7418589119839522801}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &7418589119839522809 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6527932726419884519, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
+  m_PrefabInstance: {fileID: 7418589119839522801}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &7418589119839522810
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7418589119839522805}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7176cfeb2edacd31fb4620834cb0a30d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun.Sound::DShotgun.Sound.ShotImpactSoundOverride
+  _ref: 2
+--- !u!114 &7418589119839522811
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7418589119839522806}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7176cfeb2edacd31fb4620834cb0a30d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun.Sound::DShotgun.Sound.ShotImpactSoundOverride
+  _ref: 2
+--- !u!114 &7418589119839522812
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7418589119839522807}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7176cfeb2edacd31fb4620834cb0a30d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun.Sound::DShotgun.Sound.ShotImpactSoundOverride
+  _ref: 5
+--- !u!114 &7418589119839522813
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7418589119839522808}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7176cfeb2edacd31fb4620834cb0a30d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun.Sound::DShotgun.Sound.ShotImpactSoundOverride
+  _ref: 6
+--- !u!114 &7418589119839522814
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7418589119839522809}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7176cfeb2edacd31fb4620834cb0a30d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun.Sound::DShotgun.Sound.ShotImpactSoundOverride
+  _ref: 4
+--- !u!114 &7418589119839522815
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7418589119839522805}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a4bdcfae61d3479a8b85211c881a5bd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun::DShotgun.ShotImpactSpriteOverride
+  _ref: []
+--- !u!114 &7418589119839522816
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7418589119839522806}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a4bdcfae61d3479a8b85211c881a5bd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun::DShotgun.ShotImpactSpriteOverride
+  _ref: []
+--- !u!114 &7418589119839522817
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7418589119839522807}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a4bdcfae61d3479a8b85211c881a5bd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun::DShotgun.ShotImpactSpriteOverride
+  _ref: []
+--- !u!114 &7418589119839522818
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7418589119839522808}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a4bdcfae61d3479a8b85211c881a5bd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun::DShotgun.ShotImpactSpriteOverride
+  _ref: []
+--- !u!114 &7418589119839522819
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7418589119839522809}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a4bdcfae61d3479a8b85211c881a5bd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun::DShotgun.ShotImpactSpriteOverride
+  _ref: []
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

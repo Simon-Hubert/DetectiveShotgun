@@ -29,10 +29,12 @@ namespace DShotgun
             transform.position = _target.position;
         }
         
-        private void CheckPasserbyHit(Vector2 hitPos)
+        private void CheckPasserbyHit(Passerby passerby)
         {
+            Vector2 hitPos = passerby.transform.position;
             if(hitPos.x > transform.position.x + _size) return;
             if(hitPos.x < transform.position.x - _size) return;
+            passerby.PlayHitVfx();
             _onPasserbyHit?.Invoke();
         }
         

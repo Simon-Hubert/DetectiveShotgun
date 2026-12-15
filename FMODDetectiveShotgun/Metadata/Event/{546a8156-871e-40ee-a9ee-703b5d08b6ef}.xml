@@ -60,7 +60,7 @@
 	<object class="MarkerTrack" id="{4ea041ab-630b-4647-ba37-5d3a8814fe20}" />
 	<object class="GroupTrack" id="{e909a289-ad9c-447b-90a2-fe8119156c95}">
 		<relationship name="modules">
-			<destination>{181726d1-2ed4-4d8d-ae5b-d39a97eb42e4}</destination>
+			<destination>{f7c1f3cc-9791-4352-9f1c-e81d55fcf750}</destination>
 		</relationship>
 		<relationship name="mixerGroup">
 			<destination>{39dff288-1897-4a71-8c04-4518c9dd0464}</destination>
@@ -68,7 +68,7 @@
 	</object>
 	<object class="Timeline" id="{6cafa4dc-e37a-4cd0-abe8-1a5f120cc957}">
 		<relationship name="modules">
-			<destination>{181726d1-2ed4-4d8d-ae5b-d39a97eb42e4}</destination>
+			<destination>{f7c1f3cc-9791-4352-9f1c-e81d55fcf750}</destination>
 		</relationship>
 		<relationship name="markers">
 			<destination>{f06bb541-ce51-4498-b24f-36e32c1ee92a}</destination>
@@ -94,17 +94,23 @@
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{36d2a50e-ab1b-43ca-8aa0-856d24bb40df}" />
-	<object class="SingleSound" id="{181726d1-2ed4-4d8d-ae5b-d39a97eb42e4}">
+	<object class="SingleSound" id="{f7c1f3cc-9791-4352-9f1c-e81d55fcf750}">
+		<property name="start">
+			<value>0.20000000000000284</value>
+		</property>
 		<property name="length">
-			<value>212.34938775510204</value>
+			<value>223.10530612244901</value>
+		</property>
+		<property name="timelockedOffset">
+			<value>72</value>
 		</property>
 		<relationship name="audioFile">
-			<destination>{f48ce48f-d28f-4088-95ec-4fc50e6fae57}</destination>
+			<destination>{85fc2e2b-ffd4-4c26-ba95-96e280e03b87}</destination>
 		</relationship>
 	</object>
 	<object class="EventMixerGroup" id="{39dff288-1897-4a71-8c04-4518c9dd0464}">
 		<property name="volume">
-			<value>-12</value>
+			<value>-10</value>
 		</property>
 		<property name="name">
 			<value>Audio 1</value>
@@ -121,7 +127,7 @@
 	</object>
 	<object class="LoopRegion" id="{f06bb541-ce51-4498-b24f-36e32c1ee92a}">
 		<property name="position">
-			<value>0.20000000000000001</value>
+			<value>0.20000000000000284</value>
 		</property>
 		<property name="length">
 			<value>199.72000000000003</value>
