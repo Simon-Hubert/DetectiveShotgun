@@ -16,7 +16,7 @@ namespace DShotgun.Sound
             SoundManager.CreateSoundInstance(soundEvent);
         }
         public void CreateInstance(EventReference a_ref) {
-            SoundManager.CreateSoundInstance(soundEvent);
+            SoundManager.CreateSoundInstance(a_ref);
         }
         
         /// <summary>

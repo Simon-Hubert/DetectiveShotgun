@@ -108,6 +108,34 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &-4456027067918985961
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFX/SFX_Car_Accel_OS
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/SFX/SFX_Car_Accel_OS
+  Guid:
+    Data1: 425542684
+    Data2: 1296489549
+    Data3: -1015754827
+    Data4: 397140278
+  Banks:
+  - {fileID: 5249210330089907727}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters:
+  - {fileID: 569935905291926765}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 13688
 --- !u!114 &-3391672393547860970
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -135,6 +163,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &-3333338050359991161
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFX/CarCrash/SFX_Drifting_Car_OS
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/SFX/CarCrash/SFX_Drifting_Car_OS
+  Guid:
+    Data1: -2136530073
+    Data2: 1130825196
+    Data3: 692236435
+    Data4: -1460131624
+  Banks:
+  - {fileID: 5249210330089907727}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 2000
 --- !u!114 &-2312111635315682992
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -243,6 +298,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &-935190965651943254
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFX/CarCrash/SFX_Car_Explosion_OS
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/SFX/CarCrash/SFX_Car_Explosion_OS
+  Guid:
+    Data1: 2091562778
+    Data2: 1197630263
+    Data3: -255606617
+    Data4: -683107750
+  Banks:
+  - {fileID: 5249210330089907727}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 3000
 --- !u!114 &-524263231863913287
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -343,13 +425,18 @@ MonoBehaviour:
   - {fileID: 5488505695260841839}
   - {fileID: 6049518673426034136}
   - {fileID: 2435634295534857496}
+  - {fileID: -935190965651943254}
+  - {fileID: -3333338050359991161}
+  - {fileID: 5931778717172211431}
+  - {fileID: 1234223311757149602}
+  - {fileID: -4456027067918985961}
   EditorParameters: []
   MasterBanks:
   - {fileID: 5249210330089907727}
   StringsBanks:
   - {fileID: 423755967197646914}
   cacheVersion: 131861
-  cacheTime: 639325363246968550
+  cacheTime: 639329290265020612
   SerializableEventsDict:
   - key: event:/SFX/TV/SFX_VHS_Eject_OS
     index: 0
@@ -411,6 +498,16 @@ MonoBehaviour:
     index: 28
   - key: event:/UI/Shotgun/UI_Shotgun_Aim_OS
     index: 29
+  - key: event:/SFX/CarCrash/SFX_Car_Explosion_OS
+    index: 30
+  - key: event:/SFX/CarCrash/SFX_Drifting_Car_OS
+    index: 31
+  - key: event:/SFX/CarCrash/SFX_Baby_OS
+    index: 32
+  - key: event:/SFX/CarCrash/SFX_Car_Impact_OS
+    index: 33
+  - key: event:/SFX/SFX_Car_Accel_OS
+    index: 34
 --- !u!114 &423755967197646914
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -426,10 +523,34 @@ MonoBehaviour:
   Path: FMODDetectiveShotgun/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639325254516753346
+  lastModified: 639329290265020612
   FileSizes:
   - Name: Desktop
-    Value: 2448
+    Value: 2762
+  Exists: 1
+--- !u!114 &569935905291926765
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/SFX_Car_Accel_OS/CrossFade
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorParamRef
+  Name: CrossFade
+  StudioPath: 
+  Min: 0
+  Max: 1
+  Default: 0
+  ID:
+    data1: 3293468840
+    data2: 2722678296
+  Type: 0
+  IsGlobal: 0
+  Labels: []
   Exists: 1
 --- !u!114 &882480541566220847
 MonoBehaviour:
@@ -486,6 +607,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 212349
+--- !u!114 &1234223311757149602
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFX/CarCrash/SFX_Car_Impact_OS
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/SFX/CarCrash/SFX_Car_Impact_OS
+  Guid:
+    Data1: 92246486
+    Data2: 1236726520
+    Data3: 1255962023
+    Data4: -1946223729
+  Banks:
+  - {fileID: 5249210330089907727}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 1307
 --- !u!114 &1344441197300374479
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -698,7 +846,7 @@ MonoBehaviour:
   Parameters: []
   MinDistance: 1
   MaxDistance: 20
-  Length: 75337
+  Length: 104701
 --- !u!114 &5249210330089907727
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -714,10 +862,10 @@ MonoBehaviour:
   Path: FMODDetectiveShotgun/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639325363246968550
+  lastModified: 639329290265003690
   FileSizes:
   - Name: Desktop
-    Value: 8764000
+    Value: 9532544
   Exists: 1
 --- !u!114 &5323691832204475233
 MonoBehaviour:
@@ -773,6 +921,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &5931778717172211431
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFX/CarCrash/SFX_Baby_OS
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/SFX/CarCrash/SFX_Baby_OS
+  Guid:
+    Data1: 683154372
+    Data2: 1326516883
+    Data3: 1461014919
+    Data4: 755853970
+  Banks:
+  - {fileID: 5249210330089907727}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 2000
 --- !u!114 &6049518673426034136
 MonoBehaviour:
   m_ObjectHideFlags: 0

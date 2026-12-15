@@ -1,12 +1,13 @@
+using FMODUnity;
 using UnityEngine;
 
 namespace DShotgun.Sound
 {
-    public class ShotImpactSoundOverride : AShotImpactOverride<ShootSurfaces>
+    public class ShotImpactSoundOverride : AShotImpactOverride<EventReference>
     {
         public override void Override(GameObject shotImpact)
         {
-            throw new System.NotImplementedException(); //TODO FIX ICI TITOUAN
+            SoundManager.PlayOneShot(_ref);
         }
     }
 }

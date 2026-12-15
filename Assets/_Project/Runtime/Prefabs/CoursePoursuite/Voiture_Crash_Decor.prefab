@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 7481202024991157700}
   - component: {fileID: 8808373504547102193}
   - component: {fileID: 7517371191587055686}
+  - component: {fileID: -2809756136132200138}
   m_Layer: 0
   m_Name: Voiture_Crash_Decor
   m_TagString: Untagged
@@ -132,3 +133,34 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: DShotgun::DShotgun.OneShotVfx
   _maxLifetime: 5
+--- !u!114 &-2809756136132200138
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 639145848578501310}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a6610d2e704f1648819acc8d7460285, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: FMODUnity::FMODUnity.StudioEventEmitter
+  CollisionTag: 
+  EventReference:
+    Guid:
+      Data1: 2091562778
+      Data2: 1197630263
+      Data3: -255606617
+      Data4: -683107750
+    Path: event:/SFX/CarCrash/SFX_Car_Explosion_OS
+  Event: 
+  EventPlayTrigger: 1
+  EventStopTrigger: 2
+  AllowFadeout: 1
+  TriggerOnce: 0
+  Preload: 0
+  NonRigidbodyVelocity: 0
+  Params: []
+  OverrideAttenuation: 0
+  OverrideMinDistance: 1
+  OverrideMaxDistance: 20

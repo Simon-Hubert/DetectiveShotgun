@@ -255,6 +255,7 @@ GameObject:
   m_Component:
   - component: {fileID: 232777936}
   - component: {fileID: 232777935}
+  - component: {fileID: 232777937}
   m_Layer: 3
   m_Name: Car
   m_TagString: Untagged
@@ -298,6 +299,27 @@ Transform:
   - {fileID: 377398441}
   m_Father: {fileID: 781704054}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &232777937
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 232777934}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0677defddc6ac65f3b410a093b2f6696, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun.Sound::DSoundEmitterCarAccel
+  soundEvent:
+    Guid:
+      Data1: 425542684
+      Data2: 1296489549
+      Data3: -1015754827
+      Data4: 397140278
+    Path: event:/SFX/SFX_Car_Accel_OS
+  _param: CrossFade
+  _nbOfStates: 5
 --- !u!1 &284820224 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 5189067299208004152, guid: e183388741e9a1d428fdf431120c8d73, type: 3}
@@ -1258,7 +1280,7 @@ GameObject:
   - component: {fileID: 1121237161}
   - component: {fileID: 1121237162}
   m_Layer: 0
-  m_Name: Invoke Event with 1 binds
+  m_Name: Invoke Event with 2 binds
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1296,6 +1318,18 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 890806515}
         m_TargetAssemblyTypeName: DShotgun.Sound.DSoundEmitter, DShotgun.Sound
+        m_MethodName: SoundPlay
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 232777937}
+        m_TargetAssemblyTypeName: DSoundEmitterCarAccel, DShotgun.Sound
         m_MethodName: SoundPlay
         m_Mode: 1
         m_Arguments:
@@ -1365,6 +1399,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1245238323}
   - component: {fileID: 1245238322}
+  - component: {fileID: 1245238324}
   m_Layer: 0
   m_Name: CAMERA HITBOX
   m_TagString: Untagged
@@ -1412,6 +1447,30 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 1245238324}
+        m_TargetAssemblyTypeName: DShotgun.Sound.DSoundEmitter, DShotgun.Sound
+        m_MethodName: SoundPlay
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 232777937}
+        m_TargetAssemblyTypeName: DSoundEmitterCarAccel, DShotgun.Sound
+        m_MethodName: NextStage
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   _onProjectileHit:
     m_PersistentCalls:
       m_Calls:
@@ -1439,6 +1498,30 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 1245238324}
+        m_TargetAssemblyTypeName: DShotgun.Sound.DSoundEmitter, DShotgun.Sound
+        m_MethodName: SoundPlay
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+      - m_Target: {fileID: 232777937}
+        m_TargetAssemblyTypeName: DSoundEmitterCarAccel, DShotgun.Sound
+        m_MethodName: NextStage
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   _size: 6.7
 --- !u!4 &1245238323
 Transform:
@@ -1457,6 +1540,25 @@ Transform:
   - {fileID: 1415979946}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1245238324
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1245238321}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 349838ade9826b44fbb84b53b52fb7fb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun.Sound::DShotgun.Sound.DSoundEmitter
+  soundEvent:
+    Guid:
+      Data1: 92246486
+      Data2: 1236726520
+      Data3: 1255962023
+      Data4: -1946223729
+    Path: event:/SFX/CarCrash/SFX_Car_Impact_OS
 --- !u!1001 &1410886137
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1470,13 +1572,13 @@ PrefabInstance:
       value: Factory
       objectReference: {fileID: 0}
     - target: {fileID: 4484635443893955007, guid: e9def83a0370acf3e8486b563fd06a7a, type: 3}
-      propertyPath: _passerbyPrefab
-      value: 
-      objectReference: {fileID: 4329793555458079913, guid: de2a0bf8227f989c693c8e1ca2965d23, type: 3}
-    - target: {fileID: 4484635443893955007, guid: e9def83a0370acf3e8486b563fd06a7a, type: 3}
       propertyPath: _occluder
       value: 
       objectReference: {fileID: 1798195714}
+    - target: {fileID: 4484635443893955007, guid: e9def83a0370acf3e8486b563fd06a7a, type: 3}
+      propertyPath: _passerbyPrefab
+      value: 
+      objectReference: {fileID: 4329793555458079913, guid: de2a0bf8227f989c693c8e1ca2965d23, type: 3}
     - target: {fileID: 4484635443893955007, guid: e9def83a0370acf3e8486b563fd06a7a, type: 3}
       propertyPath: _passerbyPrefabs.Array.size
       value: 2
