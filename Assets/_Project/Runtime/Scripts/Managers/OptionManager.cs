@@ -2,6 +2,7 @@ using System;
 using NaughtyAttributes;
 using TMPro;
 using UnityEngine;
+using Random = UnityEngine.Random;
 
 namespace DShotgun
 {
@@ -35,6 +36,16 @@ namespace DShotgun
 
             return labels;
         }
+        #if UNITY_EDITOR
+        [Button("Next Font")]
+        public void Editor_ChangeFont() {
+            SetAccessFont(_fontList[Random.Range(1, _fontList.Length)].label);
+        }
+        [Button("Reset Font")]
+        public void Editor_ResetFont() {
+            SetAccessFont(_fontList[0].label);
+        }
+        #endif
 
         [Space(5)]
         [SerializeField, ReadOnly] private TMP_FontAsset _currentAccessFont = null;

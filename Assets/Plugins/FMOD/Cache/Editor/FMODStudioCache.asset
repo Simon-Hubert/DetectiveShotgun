@@ -430,13 +430,14 @@ MonoBehaviour:
   - {fileID: 5931778717172211431}
   - {fileID: 1234223311757149602}
   - {fileID: -4456027067918985961}
+  - {fileID: 6747378565035397448}
   EditorParameters: []
   MasterBanks:
   - {fileID: 5249210330089907727}
   StringsBanks:
   - {fileID: 423755967197646914}
   cacheVersion: 131861
-  cacheTime: 639329325594321000
+  cacheTime: 639329461228259444
   SerializableEventsDict:
   - key: event:/SFX/TV/SFX_VHS_Eject_OS
     index: 0
@@ -508,6 +509,8 @@ MonoBehaviour:
     index: 33
   - key: event:/SFX/SFX_Car_Accel_OS
     index: 34
+  - key: event:/SFX/TV/SFX_Turn-Off_OS
+    index: 35
 --- !u!114 &423755967197646914
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -523,10 +526,10 @@ MonoBehaviour:
   Path: FMODDetectiveShotgun/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639329325594321000
+  lastModified: 639329461228259444
   FileSizes:
   - Name: Desktop
-    Value: 2762
+    Value: 2804
   Exists: 1
 --- !u!114 &569935905291926765
 MonoBehaviour:
@@ -862,10 +865,10 @@ MonoBehaviour:
   Path: FMODDetectiveShotgun/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639329325594312849
+  lastModified: 639329461228236238
   FileSizes:
   - Name: Desktop
-    Value: 10184960
+    Value: 10190048
   Exists: 1
 --- !u!114 &5323691832204475233
 MonoBehaviour:
@@ -975,6 +978,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &6747378565035397448
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFX/TV/SFX_Turn-Off_OS
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/SFX/TV/SFX_Turn-Off_OS
+  Guid:
+    Data1: -646384580
+    Data2: 1224025786
+    Data3: -1181062478
+    Data4: -805333532
+  Banks:
+  - {fileID: 5249210330089907727}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 320
 --- !u!114 &6815739231775462825
 MonoBehaviour:
   m_ObjectHideFlags: 0
