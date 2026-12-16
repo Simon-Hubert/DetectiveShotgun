@@ -1,8 +1,7 @@
 using System.Collections.Generic;
-using NaughtyAttributes;
 using UnityEngine;
 using UnityEngine.Video;
-using NaughtyAttributes;
+using UnityEngine.Events;
 
 namespace DShotgun
 {
@@ -17,6 +16,10 @@ namespace DShotgun
         
         [SerializeField] private GameObject[] _associatedGameobjectsAtShow;
         private GameObject[] AssociatedGameObjectsAtShow { get => _associatedGameobjectsAtShow; }
+
+        [Space(10)] 
+        [SerializeField] private UnityEvent OnShow;
+        [SerializeField] private UnityEvent OnHide;
 
         public bool IsReadyToShow {
             get {
@@ -82,6 +85,8 @@ namespace DShotgun
                     item.SetActive(false);
                 }
             }
+            
+            OnHide?.Invoke();
         }
 
         public void Show() {
@@ -96,6 +101,7 @@ namespace DShotgun
                     item.SetActive(true);
                 }
             }
+            OnShow?.Invoke();
         }
         public void ActivateAndShow() {
             Activate();

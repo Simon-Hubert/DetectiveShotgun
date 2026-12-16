@@ -7,6 +7,8 @@ namespace DShotgun
     public class BeginPlayEvent : MonoBehaviour
     {
         [SerializeField] private UnityEvent _OnBeginPlayUnityEvent;
+        public bool _called = false;
+        
         private void OnEnable()
         {
             GameManager.OnStateChange += HandleOnStateChanged;
@@ -19,9 +21,10 @@ namespace DShotgun
         
         private void HandleOnStateChanged(GameState state)
         {
-            if (state == GameState.Playing)
+            if (!_called && state == GameState.Playing) // was (state == GameState.Playing) before, but caused a bug
             {
                 _OnBeginPlayUnityEvent?.Invoke();
+                _called = true;
             }
         }
     }

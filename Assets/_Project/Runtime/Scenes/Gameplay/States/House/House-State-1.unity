@@ -368,6 +368,53 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: HierarchySequences::HierarchySequences.WaitForDuration
   _duration: 4
+--- !u!1 &112059077
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 112059078}
+  - component: {fileID: 112059079}
+  m_Layer: 0
+  m_Name: SetCamOriginSequence
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &112059078
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 112059077}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2083050790}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &112059079
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 112059077}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4cf76220ea8d5bbe4a8fed410738bcc7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun::DShotgun.SetCamOriginSequence
+  _aimController: {fileID: 762506947}
+  _useTransform: 1
+  _transform: {fileID: 1437710574}
 --- !u!1 &145961323 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6728665179922725009, guid: 903ae57aa75fd4e8dbdfb131ef1ea8aa, type: 3}
@@ -649,6 +696,7 @@ MonoBehaviour:
       Data3: -199066728
       Data4: 845489691
     Path: event:/Music/MUS_House_Scene_LP
+  _dontStopOnDestroy: 0
 --- !u!1 &360854574
 GameObject:
   m_ObjectHideFlags: 0
@@ -1033,6 +1081,7 @@ MonoBehaviour:
       Data3: -1256289859
       Data4: 1622851328
     Path: event:/SFX/Props/SFX_Phone_Ring_LP
+  _dontStopOnDestroy: 0
 --- !u!114 &360854585
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1141,6 +1190,7 @@ MonoBehaviour:
       Data3: -1256289859
       Data4: 1622851328
     Path: event:/SFX/Props/SFX_Phone_Ring_LP
+  _dontStopOnDestroy: 0
 --- !u!1 &382021772
 GameObject:
   m_ObjectHideFlags: 0
@@ -1940,6 +1990,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d52afe4aa63f45647a2ed5e8466a7677, type: 3}
   m_Name: 
   m_EditorClassIdentifier: DShotgun::DShotgun.PlayerInventory
+--- !u!114 &762506947 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 6630338075472350369, guid: 903ae57aa75fd4e8dbdfb131ef1ea8aa, type: 3}
+  m_PrefabInstance: {fileID: 762506944}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 74e4c00c0a615e4939289984354997b5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: DShotgun::DShotgun.AimController
 --- !u!114 &798737433 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 9029866788232272295, guid: e4eddc8dbc01308aabeeb27841b5ff6d, type: 3}
@@ -4054,11 +4115,11 @@ MonoBehaviour:
   CollisionTag: 
   EventReference:
     Guid:
-      Data1: -646384580
-      Data2: 1224025786
-      Data3: -1181062478
-      Data4: -805333532
-    Path: event:/SFX/TV/SFX_Turn-Off_OS
+      Data1: -750610979
+      Data2: 1314321807
+      Data3: -571288938
+      Data4: 271282914
+    Path: event:/SFX/TV/SFX_TV_Shutdown_OS
   Event: 
   EventPlayTrigger: 0
   EventStopTrigger: 0
@@ -4183,6 +4244,7 @@ MonoBehaviour:
       Data3: -199066728
       Data4: 845489691
     Path: event:/Music/MUS_House_Scene_LP
+  _dontStopOnDestroy: 0
 --- !u!1 &1807095959
 GameObject:
   m_ObjectHideFlags: 0
@@ -5120,6 +5182,7 @@ Transform:
   - {fileID: 825103637}
   - {fileID: 1674738033}
   - {fileID: 1982577351}
+  - {fileID: 112059078}
   - {fileID: 599297530}
   - {fileID: 84323833}
   m_Father: {fileID: 0}
