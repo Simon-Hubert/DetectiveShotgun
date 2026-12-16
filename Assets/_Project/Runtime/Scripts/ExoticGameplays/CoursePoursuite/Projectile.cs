@@ -13,6 +13,7 @@ namespace DShotgun
 
         private float _current = 0f;
         private bool _isInit = false;
+        private bool _wasShot = false;
 
         [SerializeField, MinMaxSlider(0.02f, 10f)]
         private Vector2 _scaleRange;
@@ -23,6 +24,9 @@ namespace DShotgun
         public static event Action<Vector2> OnTryHit;
 
         private float _angularSpeed;
+
+        private float _upForce;
+        private float _sideForce;
         
 
         public void Init(Vector2 from, Vector2 to) {
@@ -39,21 +43,32 @@ namespace DShotgun
 
         private void Update() {
             if (!_isInit) return;
-            float p = _current / _duration;
-            transform.position = Vector2.Lerp(_from, _to, p) + new Vector2(0, _maxheight*_heightCurve.Evaluate(p));
-            float scaleP = _scaleCurve.Evaluate(p);
-            float scale = Mathf.Lerp(_scaleRange.x, _scaleRange.y, scaleP);
-            transform.localScale = new Vector3(scale, scale, scale);
-            transform.Rotate(new Vector3(0,0,1), _angularSpeed * Time.deltaTime);
-            _current += Time.deltaTime;
-            if (_current > _duration) {
-                TryHit();
-                Destroy(gameObject);
+            if (!_wasShot) {
+                float p = _current / _duration;
+                transform.position = Vector2.Lerp(_from, _to, p) + new Vector2(0, _maxheight*_heightCurve.Evaluate(p));
+                float scaleP = _scaleCurve.Evaluate(p);
+                float scale = Mathf.Lerp(_scaleRange.x, _scaleRange.y, scaleP);
+                transform.localScale = new Vector3(scale, scale, scale);
+                transform.Rotate(new Vector3(0,0,1), _angularSpeed * Time.deltaTime);
+                _current += Time.deltaTime;
+                if (_current > _duration) {
+                    TryHit();
+                    Destroy(gameObject);
+                }
+            }
+            else {
+                transform.position += new Vector3(_sideForce, _upForce, 0) * Time.deltaTime;
+                transform.Rotate(new Vector3(0,0,1), _angularSpeed * Time.deltaTime);
             }
         }
 
-        public void WasShot() {
-            Destroy(gameObject);
+        public void WasShot()
+        {
+            _wasShot = true;
+            _upForce = Random.Range(5,10);
+            _sideForce = Random.Range(-10,10);
+            _angularSpeed = Random.value > 0.5 ? -1500 : 1500;
+            Destroy(gameObject, 1f);
         }
         
         private void TryHit()
