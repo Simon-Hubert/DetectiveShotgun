@@ -120,7 +120,7 @@ namespace DShotgun
             GameManager.OnStateChange -= OnGameStateChanged;
         }
         
-        void SetOrigin(Vector2 newOrigin)
+        public void SetOrigin(Vector2 newOrigin)
         {
             Debug.Log("Setted origin");
             _origin = newOrigin;
