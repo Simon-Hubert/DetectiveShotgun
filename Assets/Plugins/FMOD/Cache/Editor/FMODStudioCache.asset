@@ -1,5 +1,32 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-8884131625533166726
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Music/CliffHanger/MUS_CliffHanger_Tension_OS
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Music/CliffHanger/MUS_CliffHanger_Tension_OS
+  Guid:
+    Data1: 1819122205
+    Data2: 1132389310
+    Data3: 480800919
+    Data4: -1243043120
+  Banks:
+  - {fileID: 5249210330089907727}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 14991
 --- !u!114 &-7014764144509584557
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -135,7 +162,7 @@ MonoBehaviour:
   - {fileID: 569935905291926765}
   MinDistance: 1
   MaxDistance: 20
-  Length: 13688
+  Length: 16663
 --- !u!114 &-3391672393547860970
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -217,6 +244,60 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 50886
+--- !u!114 &-2139838174921346967
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFX/CarCrash/SFX_Car_Crashed_LP
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/SFX/CarCrash/SFX_Car_Crashed_LP
+  Guid:
+    Data1: 1067441769
+    Data2: 1286984140
+    Data3: 1201719219
+    Data4: -2102064411
+  Banks:
+  - {fileID: 5249210330089907727}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 5228
+--- !u!114 &-1928042701147057880
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFX/CarCrash/SFX_Car_Crash_OS
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/SFX/CarCrash/SFX_Car_Crash_OS
+  Guid:
+    Data1: -2140481279
+    Data2: 1120936158
+    Data3: -1401684567
+    Data4: -231479598
+  Banks:
+  - {fileID: 5249210330089907727}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 4091
 --- !u!114 &-1911842503578191306
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -430,14 +511,20 @@ MonoBehaviour:
   - {fileID: 5931778717172211431}
   - {fileID: 1234223311757149602}
   - {fileID: -4456027067918985961}
-  - {fileID: 6747378565035397448}
+  - {fileID: -1928042701147057880}
+  - {fileID: 7769940192210422524}
+  - {fileID: -8884131625533166726}
+  - {fileID: 1363092350174080810}
+  - {fileID: 5219068902369034238}
+  - {fileID: -2139838174921346967}
+  - {fileID: 1514696405089770703}
   EditorParameters: []
   MasterBanks:
   - {fileID: 5249210330089907727}
   StringsBanks:
   - {fileID: 423755967197646914}
   cacheVersion: 131861
-  cacheTime: 639330212060294495
+  cacheTime: 639330456657360388
   SerializableEventsDict:
   - key: event:/SFX/TV/SFX_VHS_Eject_OS
     index: 0
@@ -509,8 +596,20 @@ MonoBehaviour:
     index: 33
   - key: event:/SFX/SFX_Car_Accel_OS
     index: 34
-  - key: event:/SFX/TV/SFX_Turn-Off_OS
+  - key: event:/SFX/CarCrash/SFX_Car_Crash_OS
     index: 35
+  - key: event:/Music/CliffHanger/MUS_CliffHanger_BigBoom_OS
+    index: 36
+  - key: event:/Music/CliffHanger/MUS_CliffHanger_Tension_OS
+    index: 37
+  - key: event:/Music/MUS_Credits_LP
+    index: 38
+  - key: event:/SFX/Radio/SFX_Radio_Static_LP
+    index: 39
+  - key: event:/SFX/CarCrash/SFX_Car_Crashed_LP
+    index: 40
+  - key: event:/Music/CliffHanger/MUS_CliffHanger_Boom_OS
+    index: 41
 --- !u!114 &423755967197646914
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -526,10 +625,10 @@ MonoBehaviour:
   Path: FMODDetectiveShotgun/Build/Desktop/Master.strings.bank
   Name: Master.strings
   StudioPath: bank:/Master.strings
-  lastModified: 639330212060294495
+  lastModified: 639330456657360388
   FileSizes:
   - Name: Desktop
-    Value: 2804
+    Value: 3140
   Exists: 1
 --- !u!114 &569935905291926765
 MonoBehaviour:
@@ -664,6 +763,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 83500
+--- !u!114 &1363092350174080810
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Music/MUS_Credits_LP
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Music/MUS_Credits_LP
+  Guid:
+    Data1: 1105069109
+    Data2: 1266424741
+    Data3: -787875194
+    Data4: -752437860
+  Banks:
+  - {fileID: 5249210330089907727}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 113500
 --- !u!114 &1510981358442482449
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -691,6 +817,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
+--- !u!114 &1514696405089770703
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Music/CliffHanger/MUS_CliffHanger_Boom_OS
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Music/CliffHanger/MUS_CliffHanger_Boom_OS
+  Guid:
+    Data1: -1960320344
+    Data2: 1079775458
+    Data3: -1837098599
+    Data4: 1348090443
+  Banks:
+  - {fileID: 5249210330089907727}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 14991
 --- !u!114 &2435634295534857496
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -850,6 +1003,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 104701
+--- !u!114 &5219068902369034238
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/SFX/Radio/SFX_Radio_Static_LP
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/SFX/Radio/SFX_Radio_Static_LP
+  Guid:
+    Data1: 102826084
+    Data2: 1105524994
+    Data3: 2073669806
+    Data4: -1869347959
+  Banks:
+  - {fileID: 5249210330089907727}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 18000
 --- !u!114 &5249210330089907727
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -865,10 +1045,10 @@ MonoBehaviour:
   Path: FMODDetectiveShotgun/Build/Desktop/Master.bank
   Name: Master
   StudioPath: bank:/Master
-  lastModified: 639330212060261162
+  lastModified: 639330456657332450
   FileSizes:
   - Name: Desktop
-    Value: 10190048
+    Value: 13098176
   Exists: 1
 --- !u!114 &5323691832204475233
 MonoBehaviour:
@@ -978,33 +1158,6 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 0
---- !u!114 &6747378565035397448
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
-  m_Name: event:/SFX/TV/SFX_Turn-Off_OS
-  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
-  Path: event:/SFX/TV/SFX_Turn-Off_OS
-  Guid:
-    Data1: -646384580
-    Data2: 1224025786
-    Data3: -1181062478
-    Data4: -805333532
-  Banks:
-  - {fileID: 5249210330089907727}
-  IsStream: 0
-  Is3D: 0
-  IsOneShot: 1
-  Parameters: []
-  MinDistance: 1
-  MaxDistance: 20
-  Length: 320
 --- !u!114 &6815739231775462825
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1086,6 +1239,33 @@ MonoBehaviour:
   MinDistance: 1
   MaxDistance: 20
   Length: 9000
+--- !u!114 &7769940192210422524
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Music/CliffHanger/MUS_CliffHanger_BigBoom_OS
+  m_EditorClassIdentifier: FMODUnityEditor::FMODUnity.EditorEventRef
+  Path: event:/Music/CliffHanger/MUS_CliffHanger_BigBoom_OS
+  Guid:
+    Data1: -386436606
+    Data2: 1221902029
+    Data3: -238586449
+    Data4: -58564066
+  Banks:
+  - {fileID: 5249210330089907727}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 14991
 --- !u!114 &8639707360867820524
 MonoBehaviour:
   m_ObjectHideFlags: 0

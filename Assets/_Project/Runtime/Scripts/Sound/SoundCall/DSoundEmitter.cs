@@ -11,6 +11,8 @@ namespace DShotgun.Sound
     {
         [SerializeField] public EventReference soundEvent;
         public EventInstance soundInstance { get; protected set; }
+        [Tooltip("Warning - Setting this to true may cause unstoppable sound issues and reference loss, especially on looping sounds")]
+        [SerializeField] private bool _dontStopOnDestroy = false;
 
         public void CreateInstance() {
             SoundManager.CreateSoundInstance(soundEvent);
@@ -46,6 +48,8 @@ namespace DShotgun.Sound
         }
         
         public virtual void SoundPause() {
+            if (!soundInstance.isValid()) SoundPlay();
+            
             soundInstance.getPaused(out bool paused);
             soundInstance.setPaused(!paused);
         }
@@ -71,10 +75,7 @@ namespace DShotgun.Sound
         }
 
         protected void OnDestroy() {
-            SoundStop();
-        }
-        protected void OnDisable() {
-            SoundStop();
+            if (!_dontStopOnDestroy) SoundStop();
         }
     }
     }
